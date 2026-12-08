@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Achados — Saúde de Colatina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="pagina-achados">
+  <a class="skip-link" href="#conteudo">Ir ao conteúdo</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <p class="brand-kicker">Página local · achados</p>
+        <h1>Achados documentados</h1>
+        <p class="brand-sub">Casos com documentos de origem, valores rastreados e situação do apontamento.</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="index.html">Voltar ao painel</a>
+        <a class="btn btn-secondary" href="mpes.html">Dossiês para o MPES</a>
+        <label class="btn btn-ghost file-btn">
+          Abrir JSON local
+          <input type="file" id="file-input" accept="application/json,.json" hidden />
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="layout">
+    <section class="painel-estado" id="estado-carga" aria-live="polite">
+      <p id="estado-mensagem">Carregando achados…</p>
+      <p class="meta-fonte" id="meta-fonte" hidden></p>
+    </section>
+
+    <nav aria-label="Visões da investigação">
+      <button type="button" class="btn btn-secondary" id="ver-casos" aria-pressed="true">Achados</button>
+      <button type="button" class="btn btn-secondary" id="ver-cobertura" aria-pressed="false">Cobertura</button>
+    </nav>
+
+    <section id="cobertura" hidden><h2>Cobertura</h2><div id="cobertura-dados"></div></section>
+    <section class="filtros" id="secao-filtros" hidden>
+      <h2>Filtros</h2>
+      <form id="form-filtros" class="filtros-grid">
+        <label>
+          Tipo
+          <select id="filtro-tipo">
+            <option value="">Todos</option>
+            <option value="empenho_lacuna">Empenho / lacuna</option>
+            <option value="contratacao_direta_indicio">Contratação direta (indício)</option>
+            <option value="irregularidade_confirmada">Irregularidade apontada por órgão de controle</option>
+            
+            <option value="outro">Outro</option>
+          </select>
+        </label>
+        <label>
+          Fase do caso
+          <select id="filtro-status">
+            <option value="">Todos</option>
+            <option value="pendente">Pendente</option>
+            <option value="em_conferencia">Em conferência</option>
+            <option value="investigacao_publica">Investigação pública</option>
+            <option value="decisao_recorrivel">Decisão recorrível</option>
+            <option value="decisao_definitiva">Decisão definitiva</option>
+            <option value="desfecho_nao_verificado">Desfecho não verificado</option>
+            <option value="confirmado_oficialmente">Confirmado oficialmente</option>
+            <option value="arquivado">Arquivado</option>
+            <option value="encerrado">Encerrado</option>
+          </select>
+        </label>
+        <label>
+          Situação
+          <select id="filtro-classificacao">
+            <option value="">Todas</option>
+            
+            <option value="indicio">Indício documentado</option>
+            <option value="divergencia_documentada">Divergência confirmada nos documentos</option>
+            
+            <option value="irregularidade_confirmada">Irregularidade apontada por órgão de controle</option>
+            
+          </select>
+        </label>
+        <label>
+          Ano
+          <select id="filtro-ano">
+            <option value="">Todos</option>
+          </select>
+        </label>
+        <label>Órgão <select id="filtro-orgao"></select></label>
+        <label>Fonte da verba <select id="filtro-fonte"></select></label>
+        <label>Fornecedor <select id="filtro-fornecedor"></select></label>
+        <label>Competência inicial <input type="month" id="filtro-inicio"></label>
+        <label>Competência final <input type="month" id="filtro-fim"></label>
+        <label>
+          Texto
+          <input type="search" id="filtro-texto" placeholder="título, resumo, empenho…" autocomplete="off" />
+        </label>
+        <div class="filtros-acoes">
+          <button type="submit" class="btn btn-primary">Aplicar</button>
+          <button type="reset" class="btn btn-ghost">Limpar</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="secao-lista" hidden>
+      <div class="secao-cabecalho">
+        <h2>Casos</h2>
+        <p class="hint" id="contagem"></p>
+      </div>
+      <p id="totais-achados"></p>
+      <div id="lista-achados" class="achados-tabela"></div>
+    </section>
+      <dialog id="detalhe-achado" aria-label="Detalhes do achado">
+        <form method="dialog"><button class="btn btn-secondary">Fechar</button></form>
+        <div id="detalhe-conteudo"></div>
+      </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <p>MVP local · <code>achados-base.json</code> + opcional <code>achados-oficiais.json</code> · não publica.</p>
+  </footer>
+
+  <script src="achados.js"></script>
+</body>
+</html>

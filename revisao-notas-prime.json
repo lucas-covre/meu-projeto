@@ -1,0 +1,761 @@
+{
+  "meta": {
+    "titulo": "Revisão documental independente de notas fiscais, faturas e documentos de abastecimento — Empenho 0000812/2026 (Prime Consultoria / FMS Colatina)",
+    "arquivo_entregue": "revisao-notas-prime.json",
+    "data_geracao_utc": "2026-12-08T14:07:36Z",
+    "base_reutilizada": "revisao-execucao-samarco.json (caso rev-exec-samarco-0000812-2026)",
+    "escopo_exato": {
+      "unidade_gestora": "FUNDO MUNICIPAL DE SAUDE DE COLATINA",
+      "cnpj_unidade_gestora": "14.578.805/0001-21",
+      "empenho": "0000812/2026",
+      "credor": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA EPP",
+      "cnpj_credor": "05.340.639/0001-30",
+      "fonte_recurso": "189902000001 -  ACORDO SAMARCO - SAUDE",
+      "liquidacoes_alvo": [
+        "0001398/2026",
+        "0001688/2026"
+      ],
+      "pagamentos_alvo": [
+        "0002216/2026",
+        "0003548/2026"
+      ],
+      "recolhimentos_irrf_associados": [
+        "0002217/2026",
+        "0003549/2026"
+      ]
+    },
+    "restricoes_metodologicas": [
+      "Somente fontes públicas abertas acessadas de forma independente (PortalTP Colatina APIs e páginas públicas de detalhe, TCE-ES CidadES / dados.es.gov.br, DOM-ES/AMUNES, RDQA/RAG/PCA e página pública estática da Prefeitura de Barueri/SP).",
+      "Nenhum CAPTCHA foi resolvido ou contornado; nenhum login ou acesso restrito foi utilizado.",
+      "Nenhum documento foi solicitado, nenhum protocolo foi aberto, nenhum órgão ou fornecedor foi contatado e nenhum dado pessoal ou conta do usuário foi utilizado.",
+      "Nenhuma edição foi realizada no painel ou em outros arquivos do repositório; entregue apenas revisao-notas-prime.json.",
+      "Ausência pública de PDF/XML da nota fiscal ou de extratos de abastecimento é registrada estritamente como lacuna de transparência ativa, sem imputação de irregularidade ou prova de não entrega."
+    ],
+    "atualizacao_frente_a_revisao_anterior": {
+      "status_anterior_nota_fiscal_revisao_execucao_samarco": "nao_localizada (vinculo: ausente)",
+      "status_atual_revisao_independente": "identificacao_validada_por_chave_exata; inteiro_teor_danfse_conferido_em_2026-12-08; atestes_e_relatorios_de_abastecimento_ausentes_em_acesso_aberto",
+      "principais_descobertas_independentes": [
+        "As páginas públicas de detalhe do PortalTP (consultas/detalhes/liquidacao.aspx, empenho.aspx e pagamento.aspx — não consultadas pelas APIs JSON básicas) identificam por chave exata as duas notas fiscais ligadas ao Empenho 0000812/2026: NFe/NFS-e nº 39110 (Chave 108R.1264.7921.6864199-X, 07/02/2026, R$ 3.698,66, Processo nº 5738/2026, ref. janeiro/2026) na Liquidação 0001398/2026 e NFe/NFS-e nº 81564 (Chave 517Q.6047.5513.3622999-W, 26/02/2026, R$ 48.284,76, Processo nº 5723/2026, ref. 01 a 25/02/2026) na Liquidação 0001688/2026.",
+        "A soma das duas notas fiscais identificadas (R$ 3.698,66 + R$ 48.284,76 = R$ 51.983,42) fecha ao centavo 100% do valor empenhado líquido, liquidado líquido e pago bruto no TCE-ES, reconciliado com os pagamentos líquidos 0002216/2026 (R$ 3.689,77) e 0003548/2026 (R$ 48.168,56) mais as retenções de IRRF (R$ 8,89 + R$ 116,20 = R$ 125,09).",
+        "O vínculo contratual evolui de 'provavel_reforcado_por_rdqa' para 'verificavel_por_chave_exata': as páginas de detalhe do empenho, das duas liquidações e dos dois pagamentos trazem nos campos estruturados e no histórico o Contrato 0000010ADS/2025 (Processo 0002158/2025, assinatura 26/02/2025, vigência 26/02/2025 a 25/02/2027), também confirmado no TCE-ES (tcees-contratacoes, ChaveInstrumento 019E0500002-2025.019E0700001.16.0002-000001-2024-000010-ADS-2025) e no DOM-ES Edição nº 2.715 (28/02/2025, p. 136).",
+        "As páginas de detalhe dos pagamentos revelam as contas bancárias e relações bancárias: Pagamento 0002216/2026 debitado na Conta 90.903-3 (FMS REPRBF-EST), Relação Bancária RB Nº 145; Pagamento 0003548/2026 debitado na Conta 90.902-5 (FMS REPRBF-MAN), Relação Bancária RB Nº 230.",
+        "As chaves publicadas (108R.1264.7921.6864199-X e 517Q.6047.5513.3622999-W) correspondem ao padrão de Código de Autenticidade da NFS-e da Prefeitura Municipal de Barueri/SP (sede do CNPJ 05.340.639/0001-30), e não a chave numérica de 44 dígitos de NF-e modelo 55. O link oficial de consulta pública sem login foi localizado (https://www.barueri.sp.gov.br/nfe/app/wfConsultaNotaPorAutenticidade.aspx), mas exige CAPTCHA de imagem (txtImagemSeguranca), motivo pelo qual não houve consulta automatizada nem obtenção da nota integral.",
+        "Nas abas de anexos das duas liquidações no PortalTP, constam expressamente: 'Esta liquidação ainda não possui nota fiscal.' (aba Notas Fiscais) e 'Até o momento, nenhum documento foi anexado.' (aba Nota Fiscal Eletrônica de Compras Públicas - Documentos). Tampouco há publicação aberta dos relatórios de abastecimento por cartão RFID/NFC, cupons fiscais ou autos dos Processos 5738/2026 e 5723/2026.",
+        "Em 08/12/2026 o inteiro teor (DANFSe Barueri) das NFS-e 39110 e 81564 foi conferido. Número, código de autenticidade, data, tomador FMS 14.578.805/0001-21, emitente Prime 05.340.639/0001-30, período e valor total batem ao centavo com o PortalTP. A linha de serviço é R$ 0,01 (agenciamento/corretagem, código 100501220); o restante é 'valores de repasse a terceiros' de crédito eletrônico de abastecimento. Comissão declarada zero; não-incidência de ISSQN alegada (parecer 144/2018, O.S. 87/2018). Bruto menos 0,25% = valor total. NFS-e declara IRRF/PIS/COFINS/CSLL = 0,00; Colatina reteve IRRF de R$ 8,89 e R$ 116,20. A consulta de autenticidade de Barueri recusa o valor total porque o campo compara o serviço tributável (R$ 0,01)."
+      ]
+    },
+    "revalidacao_independente_deste_worker": {
+      "dispatch_id": "ctx_a1b821c04451",
+      "task_id": "task_b80052027f1e",
+      "data_utc": "2026-12-08T14:04:20Z",
+      "metodo": "Busca pública independente (sem login, sem CAPTCHA contornado): refetch das páginas de detalhe PortalTP do empenho/liquidações/pagamentos; APIs json_liquidacoes, json_transf_extraorcamentarias, json_ordem_cronologica e json_documentos?tipoElementoId=76&ano=2026; pdftotext nos 10 PDFs FMS Jan–Out/2026; portal Barueri NFS-e; exclusividade spot-check de NFs da mesma data em outras liquidações FMS; RDQA 1Q/2Q 2026.",
+      "confirmacoes": [
+        "Liq. 0001398/2026: NFe Nº 39110 - Chave Nº 108R.1264.7921.6864199-X - 07/02/2026 de 3.698,66; emitente 05.340.639/0001-30; empenho 0000812/2026; contrato 0000010ADS/2025; desconto IRRF R$ 8,89; pagamento 0002216/2026 R$ 3.689,77; abas de anexo vazias.",
+        "Liq. 0001688/2026: NFe Nº 81564 - Chave Nº 517Q.6047.5513.3622999-W - 26/02/2026 de 48.284,76; emitente 05.340.639/0001-30; empenho 0000812/2026; contrato 0000010ADS/2025; desconto IRRF R$ 116,20; pagamento 0003548/2026 R$ 48.168,56; abas de anexo vazias.",
+        "Pag. 0002216/2026: conta 90.903-3 FMS REPRBF-EST, RB Nº 145; Pag. 0003548/2026: conta 90.902-5 FMS REPRBF-MAN, RB Nº 230.",
+        "IRRF: Liquidacao/Desconto 0001398/2026 R$ 8,89 (20/03) -> Pagamento/Banco 0002217/2026 (25/03); Liquidacao/Desconto 0001688/2026 R$ 116,20 (30/03) -> Pagamento/Banco 0003549/2026 (13/05).",
+        "json_ordem_cronologica?ano=2026: 0 registros com VLR_LIQUIDACAO 3698.66 ou 48284.76; 10/10 PDFs FMS Jan–Out/2026 sem 0000812/39110/81564/PRIME CONSULTORIA.",
+        "Barueri wfConsultaNotaPorAutenticidade.aspx: campo txtImagemSeguranca (CAPTCHA) presente; consulta automatizada não executada.",
+        "Exclusividade: NFs 39101/39102/39109/39122 (07/02/2026) ligadas a empenhos 0000815/0000818/0000814/0000816 — distintas de 39110."
+      ]
+    },
+    "arquivo_complementar_preservado": {
+      "arquivo": "revisao-prime-identificadores-fiscais.json",
+      "natureza": "verificacao_independente_cursor_nao_editada",
+      "tamanho_bytes_preservado": 30177,
+      "uso": "Remissão cruzada: confirma a mesma cadeia de identificadores (empenho/liquidações/pagamentos/NFs/chaves) e a ausência nas APIs/PDFs de Ordem Cronológica; este entregável permanece revisao-notas-prime.json."
+    },
+    "retomada_apos_quota": {
+      "task_id": "task_03076369593a",
+      "dispatch_id": "ctx_73d79d47885a",
+      "instrucao_coordenador": "msg_c2fe23160a74 — Retomar do arquivo existente; validar evidência; completar só o que faltar; preservar revisao-prime-identificadores-fiscais.json",
+      "data_utc": "2026-12-08T14:07:36Z",
+      "validacao_refetch_portaltp": {
+        "status": "confirmado",
+        "contrato_assinatura": "26/02/2025",
+        "contrato_vigencia": "26/02/2025 a 25/02/2027",
+        "nf_39110_campo": "NFe Nº  39110 - Chave Nº 108R.1264.7921.6864199-X - 07/02/2026 de 3.698,66",
+        "nf_81564_campo": "NFe Nº  81564 - Chave Nº 517Q.6047.5513.3622999-W - 26/02/2026 de 48.284,76",
+        "correcao_factual_vs_identificadores": "revisao-prime-identificadores-fiscais.json registra data_assinatura_contrato=2026-02-26; refetch atual do PortalTP confirma 26/02/2025 (edtEmpContDataAssina / edtLiqContDataAssina). Mantida a data 2025 neste entregável."
+      },
+      "lacunas_completadas_nesta_retomada": [
+        "Remissão explícita ao arquivo complementar preservado.",
+        "Registro da Ordem de Compra 000156/2026 (R$ 60.000,00, CNPJ coincidente) sem chave estrangeira para o Empenho 0000812/2026.",
+        "Datas estruturadas de assinatura/vigência do Contrato 0000010ADS/2025 no resumo.",
+        "Falsos positivos lexicais da Ordem Cronológica (processo 17.812/2026; liquidação 1398 SANEAR/ADSERVICON)."
+      ]
+    }
+  },
+  "resumo_execucao_validado": {
+    "empenho": "0000812/2026",
+    "unidade_gestora": "FUNDO MUNICIPAL DE SAUDE DE COLATINA",
+    "orgao": "130 - SECRETARIA MUNICIPAL DE SAUDE",
+    "unidade_orcamentaria": "003 - SERVICOS DE ATENCAO ESPECIALIZADA",
+    "subtitulo": "TFD - TRATAMENTO FORA DO DOMICILIO",
+    "programa": "0018 - APOIO AO ATENDIMENTO DE MEDIA E ALTA COMPLEXIDADE",
+    "acao_orcamentaria": "2.111 - AMPLIACAO E MANUTENCAO DO SISTEMA DE TRANSPORTE SANITARIO",
+    "fonte_recurso": "189902000001 -  ACORDO SAMARCO - SAUDE",
+    "elemento_subelemento": "33903000000 - MATERIAL DE CONSUMO / 33903001000 - COMBUSTIVEIS E LUBRIFICANTES AUTOMOTIVOS",
+    "credor": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA EPP",
+    "cnpj_credor": "05.340.639/0001-30",
+    "contrato_chave_exata": "0000010ADS/2025",
+    "processo_contratacao_chave_exata": "0002158/2025",
+    "id_cidades_contratacao": "2025.019E0700001.16.0002",
+    "chave_instrumento_tcees": "019E0500002-2025.019E0700001.16.0002-000001-2024-000010-ADS-2025",
+    "data_empenho": "2026-02-25",
+    "data_anulacao_parcial": "2026-09-08",
+    "documento_anulacao_parcial": "0000059/2026 (AAE Nº 2015 anexa ao Processo Nº 2158/2025)",
+    "empenhado_bruto_centavos": 6000000,
+    "anulado_empenho_centavos": 801658,
+    "empenhado_liquido_centavos": 5198342,
+    "liquidado_liquido_centavos": 5198342,
+    "soma_notas_fiscais_identificadas_centavos": 5198342,
+    "pago_portaltp_liquido_centavos": 5185833,
+    "retencoes_irrf_chave_centavos": 12509,
+    "pago_tcees_bruto_centavos": 5198342,
+    "diferenca_reconciliacao_centavos": 0,
+    "observacao_cronologica_factual": "O Empenho 0000812/2026 foi emitido em 25/02/2026 com histórico referindo o período de 01/01/2026 a 25/02/2026. A NF nº 39110 (Liq. 0001398/2026) tem data de emissão de 07/02/2026 (18 dias antes da emissão do empenho) e refere abastecimentos de janeiro/2026; a NF nº 81564 (Liq. 0001688/2026) tem data de emissão de 26/02/2026 e refere abastecimentos de 01 a 25/02/2026. Registro estritamente factual de datas oficiais, sem conclusão jurídica ou imputação.",
+    "contrato_data_assinatura": "2025-02-26",
+    "contrato_vigencia_inicio": "2025-02-26",
+    "contrato_vigencia_termino": "2027-02-25",
+    "ordem_compra_vinculo_exato": null,
+    "ordem_compra_candidata_sem_chave_estrangeira": {
+      "ordem_compra": "000156/2026",
+      "chave_api": "00018672",
+      "data_ordem": "2026-03-04",
+      "valor_centavos": 6000000,
+      "cnpj": "05.340.639/0001-30",
+      "unidade_gestora_api": "FUNDO MUNICIPAL DE SAUDE",
+      "fonte": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordemcompras?ano=2026&mes=03",
+      "motivo_nao_vinculo_exato": "Mesmo valor do empenho bruto e mesmo CNPJ/UG, mas data posterior ao empenho (25/02/2026) e às NFs; a API não publica campo de empenho/liquidação; as páginas das liquidações 0001398/2026 e 0001688/2026 declaram 'Esta liquidação ainda não possui Ordem(es) de Compra(s).'"
+    }
+  },
+  "classificacao_documental_separada": {
+    "nota_integral": {
+      "quantidade": 2,
+      "status": "inteiro_teor_conferido",
+      "resumo": "DANFSe das NFS-e 39110 e 81564 conferidos em 08/12/2026 (Prefeitura de Barueri). As abas de anexo das liquidações no PortalTP de Colatina continuam vazias. CAPTCHA do portal de Barueri não foi contornado; os PDFs foram conferidos localmente.",
+      "itens": [
+        {
+          "id": "danfse-39110",
+          "arquivo": "anexos-mpes/nfse-barueri-39110-2026-02-07.pdf",
+          "numero_nota": "39110",
+          "codigo_autenticidade": "108R.1264.7921.6864199-X",
+          "chave_acesso_nacional": "35057081205340639000130000000003911026020955577030",
+          "rps": "0001461832",
+          "data_emissao": "2026-02-07",
+          "hora_emissao": "09:55",
+          "tomador": "FUNDO MUNICIPAL DE SAUDE DE COLATINA",
+          "cnpj_tomador": "14.578.805/0001-21",
+          "emitente": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA",
+          "cnpj_emitente": "05.340.639/0001-30",
+          "fatura": "2782504",
+          "periodo": "01/01/2026 a 31/01/2026",
+          "rotulo_fatura": "MANUT SISTEMA TRANSPORTE SANITARIO",
+          "contrato_na_discriminacao": "010/2025",
+          "vencimento": "2026-02-17",
+          "codigo_servico": "100501220",
+          "valor_servico_centavos": 1,
+          "repasse_terceiros_centavos": 369865,
+          "bruto_centavos": 370793,
+          "desconto_centavos": 927,
+          "valor_total_centavos": 369866,
+          "irrf_pis_cofins_csll_na_nota_centavos": 0,
+          "trecho": "SERV. INTERMEDIACAO SOBRE O GERENCIAMENTO DE ABASTECIMENTO DE VEICULOS, ATRAVES DE CREDITO ELETRONICO - VL BRUTO R$ 3.707,93 - VL DESCONTO R$ 9,27 - VL LIQUIDO R$ 3.698,66. VALOR COMISSAO OU CORRETAGEM = ZERO. NAO-INCIDENCIA DE ISSQN CONFORME REGIME ESPECIAL MEDIANTE PARECER JURIDICO N 144/2018 - O.S 87/2018. VALOR TOTAL DA NOTA 3.698,66. VALORES DE REPASSE A TERCEIROS R$ 3.698,65."
+        },
+        {
+          "id": "danfse-81564",
+          "arquivo": "anexos-mpes/nfse-barueri-81564-2026-02-26.pdf",
+          "numero_nota": "81564",
+          "codigo_autenticidade": "517Q.6047.5513.3622999-W",
+          "chave_acesso_nacional": "35057081205340639000130000000008156426021927461273",
+          "rps": "0001529174",
+          "data_emissao": "2026-02-26",
+          "hora_emissao": "19:27",
+          "tomador": "FUNDO MUNICIPAL DE SAUDE DE COLATINA",
+          "cnpj_tomador": "14.578.805/0001-21",
+          "emitente": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA",
+          "cnpj_emitente": "05.340.639/0001-30",
+          "fatura": "2791698",
+          "periodo": "01/02/2026 a 25/02/2026",
+          "rotulo_fatura": "ATENCAO ESPECIALIZADA",
+          "contrato_na_discriminacao": "010/2025",
+          "vencimento": "2026-03-08",
+          "codigo_servico": "100501220",
+          "valor_servico_centavos": 1,
+          "repasse_terceiros_centavos": 4828475,
+          "bruto_centavos": 4840577,
+          "desconto_centavos": 12101,
+          "valor_total_centavos": 4828476,
+          "irrf_pis_cofins_csll_na_nota_centavos": 0,
+          "trecho": "SERV. INTERMEDIACAO SOBRE O GERENCIAMENTO DE ABASTECIMENTO DE VEICULOS, ATRAVES DE CREDITO ELETRONICO - VL BRUTO R$ 48.405,77 - VL DESCONTO R$ 121,01 - VL LIQUIDO R$ 48.284,76. VALOR TOTAL DA NOTA 48.284,76. VALORES DE REPASSE A TERCEIROS R$ 48.284,75."
+        }
+      ]
+    },
+    "identificacao_de_nota_em_outro_documento": {
+      "quantidade": 2,
+      "status": "localizada_e_validada_por_chave_exata",
+      "resumo": "Ambas as notas fiscais que compõem 100% do valor liquidado do Empenho 0000812/2026 (R$ 51.983,42) estão formalmente identificadas por número, chave/código de autenticidade, data de emissão, valor, emitente e processo administrativo de pagamento nas páginas públicas de detalhe das liquidações e dos pagamentos no PortalTP de Colatina.",
+      "itens": [
+        {
+          "id": "nf-39110-liq-0001398-2026",
+          "categoria": "identificacao_de_nota_em_outro_documento",
+          "tipo_documento_fiscal": "NFS-e (Nota Fiscal Eletrônica de Serviços — Município de Barueri/SP; rotulada no PortalTP como 'NFe')",
+          "numero_nota": "39110",
+          "chave_ou_codigo_autenticidade": "108R.1264.7921.6864199-X",
+          "tipo_chave": "codigo_autenticidade_nfse_barueri_sp (formato XXXX.XXXX.XXXX.XXXXXXX-X; nao e chave numerica de 44 digitos de NF-e modelo 55)",
+          "emitente": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA EPP",
+          "cnpj_emitente": "05.340.639/0001-30",
+          "municipio_emissao_identificado": "Barueri/SP (sede cadastral do emitente e padrão oficial do código de autenticidade)",
+          "tomador": "FUNDO MUNICIPAL DE SAUDE DE COLATINA",
+          "cnpj_tomador": "14.578.805/0001-21",
+          "data_emissao": "2026-02-07",
+          "valor_centavos": 369866,
+          "valor_brl": "R$ 3.698,66",
+          "periodo_execucao_informado": "Janeiro de 2026",
+          "processo_pagamento_referenciado": "5738/2026",
+          "vinculo_exato": {
+            "empenho": "0000812/2026",
+            "liquidacao": "0001398/2026",
+            "data_liquidacao": "2026-03-20",
+            "data_vencimento_liquidacao": "2026-03-24",
+            "valor_liquidacao_bruto_centavos": 369866,
+            "desconto_irrf_centavos": 889,
+            "conta_retencao_irrf": "218830104002 - IRRF - PRESTADORES DE SERVICOS - PF/PJ",
+            "recolhimento_irrf_numero": "0002217/2026",
+            "recolhimento_irrf_data": "2026-03-25",
+            "pagamento": "0002216/2026",
+            "data_pagamento": "2026-03-25",
+            "valor_pagamento_liquido_centavos": 368977,
+            "conta_bancaria_pagamento": "90.903-3 - FMS REPRBF-EST",
+            "documento_bancario_pagamento": "Relacao Bancaria — RB Nº 145",
+            "contrato": "0000010ADS/2025",
+            "processo_contratacao": "0002158/2025"
+          },
+          "validacao": {
+            "numero_validado": true,
+            "emitente_validado": true,
+            "valor_bate_ao_centavo_com_liquidacao": true,
+            "liquidacao_bate_com_pagamento_mais_irrf": true,
+            "data_validada": true,
+            "vinculo_exato_a_liquidacao": true,
+            "exclusiva_deste_empenho_no_fms_jan_mai_2026": true,
+            "observacao_validacao": "Conferida em todas as 33 liquidações da Prime Consultoria no FMS em jan–mai/2026: a NF 39110 não aparece em nenhum outro empenho ou liquidação. Soma 3.689,77 + 8,89 = 3.698,66 (0 centavos de divergência). DANFSe conferido: servico R$ 0,01 + repasse R$ 3.698,65 = total R$ 3.698,66. Desconto R$ 9,27 = 0,25% do bruto R$ 3.707,93.",
+            "inteiro_teor_bate_com_identificacao_portaltp": true
+          },
+          "consulta_oficial_nfe_nfse": {
+            "chave_publicada": true,
+            "chave_e_nfe_44_digitos": false,
+            "portal_oficial_municipio_emitente": "Prefeitura Municipal de Barueri/SP — Secretaria de Finanças (e-iss / NFe Barueri)",
+            "url_oficial_consulta": "https://www.barueri.sp.gov.br/nfe/app/wfConsultaNotaPorAutenticidade.aspx",
+            "url_portal_raiz": "https://www.barueri.sp.gov.br/nfe/",
+            "exige_login": false,
+            "exige_captcha": true,
+            "detalhe_captcha": "Campo obrigatório 'txtImagemSeguranca' ('Digite o texto da Imagem ao Lado', 5 caracteres). Não houve tentativa de leitura, resolução ou contorno do CAPTCHA.",
+            "parametros_publicados_para_verificacao_manual": {
+              "cnpj_cpf_tomador": "14.578.805/0001-21",
+              "valor_nota": "3.698,66",
+              "codigo_autenticidade": "108R.1264.7921.6864199-X",
+              "valor_nota_servico": "0,01",
+              "observacao": "O formulario de Barueri compara o valor do servico (R$ 0,01), nao o total da nota."
+            },
+            "status_consulta_automatizada": "nao_executada_por_captcha",
+            "inteiro_teor_conferido": true,
+            "data_conferencia": "2026-12-08",
+            "valor_servico_na_linha": "0,01",
+            "valor_total_da_nota": "3.698,66"
+          },
+          "fontes": [
+            {
+              "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0001398/2026",
+              "pagina": "Página web pública — Detalhes da Liquidação 0001398/2026 (campos Nota Fiscal, Histórico, Dados da Liquidação, Pagamento(s), Outras Informações, abas Notas Fiscais e Documentos)",
+              "trecho": "Nota Fiscal: 'NFe Nº  39110 - Chave Nº 108R.1264.7921.6864199-X - 07/02/2026 de 3.698,66'; Histórico: 'PAGAMENTO PARA COBRIR DESPESAS COM IMPLANTACAO E OPERACIONALIZACAO DE SISTEMA INFORMATIZADO E INTEGRADO COM USO DE TECNOLOGIA RFID OU NFC QUE POSSIBILITEM O ABASTECIMENTO DE COMBUSTIVEIS DE VEICULOS DA SEMUS (TFD), DURANTE JANEIRO DE 2026, CONFORME NOTA FISCAL Nº 39110 ANEXA AO PROCESSO Nº 5738/2026.'; Desconto: 'R$ 8,89'; Valor: 'R$ 3.698,66'; Contrato: '0000010ADS/2025'; Processo: '0002158/2025'; Aba Notas Fiscais: 'Esta liquidação ainda não possui nota fiscal.'; Aba Documentos: 'Até o momento, nenhum documento foi anexado.'"
+            },
+            {
+              "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0002216/2026",
+              "pagina": "Página web pública — Detalhes do Pagamento 0002216/2026",
+              "trecho": "Data: '25/03/2026'; Nº Liquidação: '0001398/2026'; Nº Empenho: '0000812/2026'; Histórico: '...DURANTE JANEIRO DE 2026, CONFORME NOTA FISCAL Nº 39110 ANEXA AO PROCESSO Nº 5738/2026.'; Valor do Pagamento: 'R$ 3.689,77'; Conta: '90.903-3' ('FMS REPRBF-EST'); Tipo de Documento: 'Relacao Bancaria'; Número do Documento: 'RB Nº 145'."
+            }
+          ]
+        },
+        {
+          "id": "nf-81564-liq-0001688-2026",
+          "categoria": "identificacao_de_nota_em_outro_documento",
+          "tipo_documento_fiscal": "NFS-e (Nota Fiscal Eletrônica de Serviços — Município de Barueri/SP; rotulada no PortalTP como 'NFe')",
+          "numero_nota": "81564",
+          "chave_ou_codigo_autenticidade": "517Q.6047.5513.3622999-W",
+          "tipo_chave": "codigo_autenticidade_nfse_barueri_sp (formato XXXX.XXXX.XXXX.XXXXXXX-X; nao e chave numerica de 44 digitos de NF-e modelo 55)",
+          "emitente": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA EPP",
+          "cnpj_emitente": "05.340.639/0001-30",
+          "municipio_emissao_identificado": "Barueri/SP (sede cadastral do emitente e padrão oficial do código de autenticidade)",
+          "tomador": "FUNDO MUNICIPAL DE SAUDE DE COLATINA",
+          "cnpj_tomador": "14.578.805/0001-21",
+          "data_emissao": "2026-02-26",
+          "valor_centavos": 4828476,
+          "valor_brl": "R$ 48.284,76",
+          "periodo_execucao_informado": "01 a 25 de fevereiro de 2026",
+          "processo_pagamento_referenciado": "5723/2026",
+          "vinculo_exato": {
+            "empenho": "0000812/2026",
+            "liquidacao": "0001688/2026",
+            "data_liquidacao": "2026-03-30",
+            "data_vencimento_liquidacao": "2026-03-31",
+            "valor_liquidacao_bruto_centavos": 4828476,
+            "desconto_irrf_centavos": 11620,
+            "conta_retencao_irrf": "218830104002 - IRRF - PRESTADORES DE SERVICOS - PF/PJ",
+            "recolhimento_irrf_numero": "0003549/2026",
+            "recolhimento_irrf_data": "2026-05-13",
+            "pagamento": "0003548/2026",
+            "data_pagamento": "2026-05-13",
+            "valor_pagamento_liquido_centavos": 4816856,
+            "conta_bancaria_pagamento": "90.902-5 - FMS REPRBF-MAN",
+            "documento_bancario_pagamento": "Relacao Bancaria — RB Nº 230",
+            "contrato": "0000010ADS/2025",
+            "processo_contratacao": "0002158/2025"
+          },
+          "validacao": {
+            "numero_validado": true,
+            "emitente_validado": true,
+            "valor_bate_ao_centavo_com_liquidacao": true,
+            "liquidacao_bate_com_pagamento_mais_irrf": true,
+            "data_validada": true,
+            "vinculo_exato_a_liquidacao": true,
+            "exclusiva_deste_empenho_no_fms_jan_mai_2026": true,
+            "observacao_validacao": "Conferida em todas as 33 liquidações da Prime Consultoria no FMS em jan–mai/2026: a NF 81564 não aparece em nenhum outro empenho ou liquidação. Soma 48.168,56 + 116,20 = 48.284,76 (0 centavos de divergência). DANFSe conferido: servico R$ 0,01 + repasse R$ 48.284,75 = total R$ 48.284,76. Desconto R$ 121,01 = 0,25% do bruto R$ 48.405,77.",
+            "inteiro_teor_bate_com_identificacao_portaltp": true
+          },
+          "consulta_oficial_nfe_nfse": {
+            "chave_publicada": true,
+            "chave_e_nfe_44_digitos": false,
+            "portal_oficial_municipio_emitente": "Prefeitura Municipal de Barueri/SP — Secretaria de Finanças (e-iss / NFe Barueri)",
+            "url_oficial_consulta": "https://www.barueri.sp.gov.br/nfe/app/wfConsultaNotaPorAutenticidade.aspx",
+            "url_portal_raiz": "https://www.barueri.sp.gov.br/nfe/",
+            "exige_login": false,
+            "exige_captcha": true,
+            "detalhe_captcha": "Campo obrigatório 'txtImagemSeguranca' ('Digite o texto da Imagem ao Lado', 5 caracteres). Não houve tentativa de leitura, resolução ou contorno do CAPTCHA.",
+            "parametros_publicados_para_verificacao_manual": {
+              "cnpj_cpf_tomador": "14.578.805/0001-21",
+              "valor_nota": "48.284,76",
+              "codigo_autenticidade": "517Q.6047.5513.3622999-W",
+              "valor_nota_servico": "0,01",
+              "observacao": "O formulario de Barueri compara o valor do servico (R$ 0,01), nao o total da nota."
+            },
+            "status_consulta_automatizada": "nao_executada_por_captcha",
+            "inteiro_teor_conferido": true,
+            "data_conferencia": "2026-12-08",
+            "valor_servico_na_linha": "0,01",
+            "valor_total_da_nota": "48.284,76"
+          },
+          "fontes": [
+            {
+              "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0001688/2026",
+              "pagina": "Página web pública — Detalhes da Liquidação 0001688/2026 (campos Nota Fiscal, Histórico, Dados da Liquidação, Pagamento(s), Outras Informações, abas Notas Fiscais e Documentos)",
+              "trecho": "Nota Fiscal: 'NFe Nº  81564 - Chave Nº 517Q.6047.5513.3622999-W - 26/02/2026 de 48.284,76'; Histórico: 'PAGAMENTO PARA COBRIR DESPESAS COM IMPLANTACAO E OPERACIONALIZACAO DE SISTEMA INFORMATIZADO E INTEGRADO COM USO DE TECNOLOGIA RFID OU NFC QUE POSSIBILITEM O ABASTECIMENTO DE COMBUSTIVEIS DE VEICULOS DA SEMUS (TFD), DURANTE O PERIODO DE 01 A 25 DE FEVEREIRO DE 2026, CONFORME NOTA FISCAL Nº 81564 ANEXA AO PROCESSO Nº 5723/2026.'; Desconto: 'R$ 116,20'; Valor: 'R$ 48.284,76'; Contrato: '0000010ADS/2025'; Processo: '0002158/2025'; Aba Notas Fiscais: 'Esta liquidação ainda não possui nota fiscal.'; Aba Documentos: 'Até o momento, nenhum documento foi anexado.'"
+            },
+            {
+              "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0003548/2026",
+              "pagina": "Página web pública — Detalhes do Pagamento 0003548/2026",
+              "trecho": "Data: '13/05/2026'; Nº Liquidação: '0001688/2026'; Nº Empenho: '0000812/2026'; Histórico: '...DURANTE O PERIODO DE 01 A 25 DE FEVEREIRO DE 2026, CONFORME NOTA FISCAL Nº 81564 ANEXA AO PROCESSO Nº 5723/2026.'; Valor do Pagamento: 'R$ 48.168,56'; Conta: '90.902-5' ('FMS REPRBF-MAN'); Tipo de Documento: 'Relacao Bancaria'; Número do Documento: 'RB Nº 230'."
+            }
+          ]
+        }
+      ]
+    },
+    "comprovante_de_execucao": {
+      "quantidade": 10,
+      "status": "execucao_orcamentaria_financeira_verificavel_e_execucao_fisica_apenas_agregada",
+      "resumo": "A execução orçamentária, contratual e financeira está comprovada por chave exata no PortalTP, TCE-ES CidadES e DOM-ES (empenho, anulação parcial, liquidações, pagamentos com conta e Relação Bancária, retenções e recolhimentos de IRRF e contrato 0000010ADS/2025). Já a execução física do abastecimento só aparece em nível sistêmico/agregado nos relatórios RDQA 1Q/2Q 2026 e no cadastro da frota, sem extratos individualizados de abastecimento por placa/cartão/litro para as liquidações 0001398/2026 e 0001688/2026.",
+      "itens": [
+        {
+          "id": "comp-empenho-0000812-2026",
+          "nivel_vinculo": "chave_exata_empenho_contrato",
+          "tipo": "Registro oficial de Empenho e Anulação Parcial (PortalTP)",
+          "descricao": "Empenho Global 0000812/2026 (25/02/2026, R$ 60.000,00) vinculado por chave exata ao Contrato 0000010ADS/2025 e Processo 0002158/2025, cobrindo abastecimento de veículos da SEMUS (TFD) de 01/01 a 25/02/2026; anulação parcial 0000059/2026 em 08/09/2026 (-R$ 8.016,58, AAE Nº 2015).",
+          "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/empenho.aspx?id=054C134D012F415BAF368C29BF37B539|0000812/2026",
+          "pagina": "Página web pública — Detalhes do Empenho 0000812/2026",
+          "trecho": "Histórico: 'REF. EMPENHO PARA COBRIR DESPESAS COM CONTRATO Nº 10/2025 RELATIVO A IMPLANTACAO E OPERACIONALIZACAO DE SISTEMA INFORMATIZADO E INTEGRADO COM USO DE TECNOLOGIA RFID OU NFC QUE POSSIBILITEM O ABASTECIMENTO DE COMBUSTIVEIS DE VEICULOS DA SEMUS (TFD), DURANTE O PERIODO DE 01 DE JANEIRO A 25 DE FEVEREIRO DE 2026, CONFORME CONTRATO ANEXO AO PROCESSO Nº 2158/2025.' | Anulação 0000059/2026 (08/09/2026): '-R$ 8.016,58' — 'ANULACAO PARCIAL DE EMPENHO TENDO EM VISTA A NAO UTILIZACAO DO SALDO TOTAL NO PERIODO, CONFORME AAE Nº 2015 ANEXA AO PROCESSO Nº 2158/2025.'"
+        },
+        {
+          "id": "comp-pagamento-0002216-2026",
+          "nivel_vinculo": "chave_exata_liquidacao_pagamento",
+          "tipo": "Registro oficial de Pagamento e Relação Bancária (PortalTP)",
+          "descricao": "Pagamento 0002216/2026 (25/03/2026, R$ 3.689,77) vinculado à Liquidação 0001398/2026 (NF 39110, Processo 5738/2026), Conta 90.903-3 (FMS REPRBF-EST), Relação Bancária RB Nº 145.",
+          "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0002216/2026",
+          "pagina": "Página web pública — Detalhes do Pagamento 0002216/2026",
+          "trecho": "Nº Pagamento: '0002216/2026'; Data: '25/03/2026'; Nº Liquidação: '0001398/2026'; Valor Pago: 'R$ 3.689,77'; Conta: '90.903-3' ('FMS REPRBF-EST'); Tipo de Documento: 'Relacao Bancaria'; Número do Documento: 'RB Nº 145'."
+        },
+        {
+          "id": "comp-pagamento-0003548-2026",
+          "nivel_vinculo": "chave_exata_liquidacao_pagamento",
+          "tipo": "Registro oficial de Pagamento e Relação Bancária (PortalTP)",
+          "descricao": "Pagamento 0003548/2026 (13/05/2026, R$ 48.168,56) vinculado à Liquidação 0001688/2026 (NF 81564, Processo 5723/2026), Conta 90.902-5 (FMS REPRBF-MAN), Relação Bancária RB Nº 230.",
+          "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0003548/2026",
+          "pagina": "Página web pública — Detalhes do Pagamento 0003548/2026",
+          "trecho": "Nº Pagamento: '0003548/2026'; Data: '13/05/2026'; Nº Liquidação: '0001688/2026'; Valor Pago: 'R$ 48.168,56'; Conta: '90.902-5' ('FMS REPRBF-MAN'); Tipo de Documento: 'Relacao Bancaria'; Número do Documento: 'RB Nº 230'."
+        },
+        {
+          "id": "comp-irrf-retencoes-recolhimentos",
+          "nivel_vinculo": "chave_exata_liquidacao",
+          "tipo": "Retenções e Recolhimentos de IRRF (PortalTP json_transf_extraorcamentarias)",
+          "descricao": "Retenções de IRRF (conta 218830104002) vinculadas por chave exata às liquidações 0001398/2026 (R$ 8,89 em 20/03/2026 -> recolhimento 0002217/2026 em 25/03/2026 para PMC) e 0001688/2026 (R$ 116,20 em 30/03/2026 -> recolhimento 0003549/2026 em 13/05/2026 para PMC).",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_transf_extraorcamentarias?ano=2026&mes=03",
+          "pagina": "API JSON (mes=03 e mes=05)",
+          "trecho": "origem='Liquidacao/Desconto', numero='0001398/2026', valor_receita=8.89 -> Pagamento/Banco '0002217/2026' (2026-03-25); origem='Liquidacao/Desconto', numero='0001688/2026', valor_receita=116.2 -> Pagamento/Banco '0003549/2026' (2026-05-13)."
+        },
+        {
+          "id": "comp-tcees-execucao-empenho",
+          "nivel_vinculo": "chave_exata_empenho",
+          "tipo": "Remessa contábil homologada no TCE-ES CidadES (dados.es.gov.br)",
+          "descricao": "3 registros de despesa orçamentária paga no TCE-ES para o Empenho 0000812/2026 somando exatamente R$ 51.983,42 (2026-03 R$ 116,20 [linha 233520] + 2026-03 R$ 3.698,66 [linha 233521] + 2026-05 R$ 48.168,56 [linha 251584]).",
+          "url": "https://dados.es.gov.br/dataset/5f8003e5-77b3-4f54-ab79-2f3678ad525e/resource/ea45b125-cbd2-42c6-8079-5097a4405885/download/municipios-despesas-empenhos-1-2026.zip",
+          "pagina": "CSV linhas 233520 e 233521 (1-2026.zip) e linha 251584 (2-2026.zip)",
+          "trecho": "NumeroEmpenho=0000812/2026, NomeAcao='2.111 - AMPLIAÇÃO E MANUTENÇÃO DO SISTEMA DE TRANSPORTE SANITÁRIO', Fonte='899/0200 - RECURSOS ACORDO SAMARCO'; soma Paga = R$ 51.983,42."
+        },
+        {
+          "id": "comp-tcees-contrato-010-2025",
+          "nivel_vinculo": "chave_exata_contrato",
+          "tipo": "Registro contratual TCE-ES (tcees-contratacoes) e Extrato no DOM-ES",
+          "descricao": "Contrato 000010-ADS/2025 (FMS Colatina x Prime Consultoria, Processo 002158/2025, ID CidadES 2025.019E0700001.16.0002, valor original R$ 1.520.000,00, valor atual R$ 3.040.000,00, taxa administrativa -0,25%, assinatura 26/02/2025, publicação DOM-ES Edição 2.715 de 28/02/2025 p. 136).",
+          "url": "https://dados.es.gov.br/dataset/29ac71a3-dcec-42c8-9b9c-a9bba39e0c53/resource/eeaae4cc-f18a-4067-b1f4-af2bc30932d8/download/instrumentos.csv",
+          "pagina": "CSV linha 1441 e DOM-ES Edição nº 2.715 (ID 9963), p. 136 (https://ioes.dio.es.gov.br/portal/visualizacoes/jornal/9963/#/p:136/e:9963)",
+          "trecho": "ChaveInstrumento='019E0500002-2025.019E0700001.16.0002-000001-2024-000010-ADS-2025'; ValorTotalContratacaoInstrumento='1520000,00'; ValorAtualContratacaoInstrumento='3040000,00'; DOM-ES p. 136 (Protocolo 1503865, assinado por Raul Edmo Teixeira Amiti — Secretário Municipal de Saúde, impresso com erro de título 'Nº 009/2025'): 'valor global de R$ 1.520.000,00... com taxa administrativa no percentual de -0,25%... Fiscal do contrato: Warllen Mantovani. DATA DA ASSINATURA: 26 de fevereiro de 2025. VIGÊNCIA: Encerrar-se-á no dia 25/02/2026.'"
+        },
+        {
+          "id": "comp-rdqa-2q-2026-meta-726",
+          "nivel_vinculo": "agregado_por_contrato_010_2025",
+          "tipo": "Relatório Detalhado do Quadrimestre Anterior — RDQA 2º Quadrimestre 2026",
+          "descricao": "Prestação de contas quadrimestral da SEMUS confirma operacionalmente em execução o Contrato n. 010/2025 de combustível com a Prime Consultoria e reporta indicador agregado do transporte sanitário/TFD (sem desagregação por empenho ou NF).",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/10F9F6F51C4749BE8011CCBE2535D199.pdf",
+          "pagina": "p. 70 (e contexto PES Rio Doce pp. 75 e 78)",
+          "trecho": "Meta 7.2.6 (Sistema Municipal de Frotas da Saúde, incluindo TFD): 'EM EXECUÇÃO — Combustível - Prime Consultoria e Assessoria: contrato n. 010/2025' e 'EM EXECUÇÃO — 775 viagens com 10.709 passageiros transportados'."
+        },
+        {
+          "id": "comp-rdqa-1q-2026-meta-726",
+          "nivel_vinculo": "agregado_sem_chave_empenho",
+          "tipo": "Relatório Detalhado do Quadrimestre Anterior — RDQA 1º Quadrimestre 2026",
+          "descricao": "Prestação de contas do 1º quadrimestre de 2026 (jan–abr/2026, período que abrange as liquidações 0001398/2026 e 0001688/2026) reporta a Meta 7.2.6 (Sistema Municipal de Frotas da Saúde / TFD) como EM EXECUÇÃO / EXECUTADA, sem citar empenho, NF ou litragem.",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/EA5D0B9008ED4335ACF439EA536F08A6.pdf",
+          "pagina": "p. 78",
+          "trecho": "Meta 7.2.6 (Sistema Municipal de Frotas da Saúde, incluindo Tratamento Fora do Domicílio - TFD): 1º QUADRIMESTRE — 'EM EXECUÇÃO' / 'NÃO EXECUTADA' (equipe coordenação) / 'EXECUTADA' (avaliação do transporte sanitário)."
+        },
+        {
+          "id": "comp-frota-saude-2026",
+          "nivel_vinculo": "agregado_sem_chave_empenho",
+          "tipo": "Cadastro público da frota municipal (PortalTP json_frota_veiculos?ano=2026)",
+          "descricao": "Cadastro aberto confirma existência de frota operacional vinculada à Secretaria Municipal de Saúde (240 veículos em 2026, sendo 212 em status 'Ativo - Em Uso'), sem vincular placas a abastecimentos individuais.",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_frota_veiculos?ano=2026",
+          "pagina": "API JSON",
+          "trecho": "240 veículos vinculados à SEC. MUNIC. DE SAUDE em 2026 (212 Ativo - Em Uso; 149 OFICIAL, 89 LOCADO)."
+        },
+        {
+          "id": "comp-remissao-identificadores-fiscais",
+          "nivel_vinculo": "remissao_a_verificacao_independente_preservada",
+          "tipo": "Arquivo complementar de verificação de identificadores (Cursor)",
+          "descricao": "revisao-prime-identificadores-fiscais.json confirma independentemente a cadeia JSON de execução, as identificações citadas das NFs 39110 e 81564, a ausência de anexos/OC nas liquidações e 0 ocorrências exatas nos 11 PDFs FMS e na API de Ordem Cronológica (952 linhas parseadas).",
+          "url": "file:///home/lacovre/orca/projects/meu-projeto/revisao-prime-identificadores-fiscais.json",
+          "pagina": "Arquivo local preservado (não editado nesta retomada)",
+          "trecho": "conclusoes: identificações citadas validadas; nota integral ausente; 0 ocorrências exatas dos identificadores-alvo na Ordem Cronológica API/PDF."
+        }
+      ]
+    },
+    "ausencia_publica": {
+      "quantidade": 7,
+      "status": "lacunas_de_transparencia_ativa",
+      "aviso_metodologico": "Nenhuma ausência pública abaixo comprova inexecução, não abastecimento ou irregularidade material; trata-se exclusivamente de documentos não publicados em acesso aberto.",
+      "itens": [
+        {
+          "id": "aus-nota-integral-pdf-xml",
+          "documento_ausente": "Anexo da NFS-e nas liquidações do PortalTP (as abas continuam vazias)",
+          "motivo_verificado": "O DANFSe das NFS-e 39110 e 81564 foi conferido em 08/12/2026 a partir do documento fiscal de Barueri. No PortalTP, as abas de anexo das liquidações 0001398/2026 e 0001688/2026 continuam sem PDF/XML. A consulta automatizada em Barueri não foi executada por CAPTCHA.",
+          "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0001398/2026",
+          "pagina": "Abas Notas Fiscais e Nota Fiscal Eletrônica de Compras Públicas (Documentos) — ambas as liquidações; e https://www.barueri.sp.gov.br/nfe/app/wfConsultaNotaPorAutenticidade.aspx",
+          "trecho": "DANFSe conferido localmente (anexos-mpes/nfse-barueri-39110-2026-02-07.pdf e nfse-barueri-81564-2026-02-26.pdf). PortalTP: 'Esta liquidação ainda não possui nota fiscal.'"
+        },
+        {
+          "id": "aus-relatorios-abastecimento-cupons",
+          "documento_ausente": "Relatórios mensais de abastecimento do sistema RFID/NFC (por placa, motorista, posto credenciado, data/hora, combustível, litragem, preço unitário e taxa de -0,25%) e cupons fiscais",
+          "motivo_verificado": "Embora a Cláusula Nona (item 9.5) e a Cláusula Oitava (itens 8.5.7 e 8.5.8) da ARP nº 001/2024 CIMVALES (base da adesão) exijam relatório mensal por secretaria/veículo confrontado com cupons fiscais previamente à emissão da nota fiscal fatura, nenhum desses relatórios ou cupons é publicado no PortalTP, portal municipal, RDQA/RAG ou TCE-ES.",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/170/6ab812ce5c46c69a901d8c807f109f93.pdf",
+          "pagina": "pp. 25 e 29 (ARP 001/2024 CIMVALES)",
+          "trecho": "Item 9.5 (p. 29): 'deverá elaborar relatório especifico de cada secretaria do Órgão Contratante, onde deve constar os dados de cada veiculo, e a somatória dos quantitativos e valores dos respectivos cupons fiscais, no final do mês que ensejou o fornecimento de combustível...'; item 9.7: 'só estará autorizada a emitir a nota fiscal fatura mediante autorização...'"
+        },
+        {
+          "id": "aus-processos-pagamento-ateste",
+          "documento_ausente": "Inteiro teor dos Processos Administrativos de Pagamento nº 5738/2026 e nº 5723/2026, atestes dos fiscais de contrato e AAE nº 2015",
+          "motivo_verificado": "O município de Colatina não disponibiliza em acesso aberto os autos ou andamentos de processos administrativos internos de pagamento (o 'Consultar Protocolo' de colatina.es.gov.br/servicos destina-se a solicitações de atendimento ao cidadão; nenhum PDF dos processos 5738/2026, 5723/2026 ou AAE 2015 consta em json_documentos ou json_arquivos_institucionais).",
+          "url": "https://www.colatina.es.gov.br/servicos",
+          "pagina": "Portal de Serviços de Colatina e PortalTP json_arquivos_institucionais (20.733 registros)",
+          "trecho": "0 ocorrências públicas para '5738/2026', '5723/2026' ou 'AAE 2015' em arquivos institucionais, documentos do PortalTP, portal municipal ou busca aberta na web."
+        },
+        {
+          "id": "aus-ordem-cronologica-fms",
+          "documento_ausente": "Listagem do Empenho 0000812/2026 e das Liquidações 0001398/2026 e 0001688/2026 na Ordem Cronológica dos Pagamentos",
+          "motivo_verificado": "Verificação independente confirmou 0 ocorrências nos 5.867 registros pagos e 92 a pagar de json_ordem_cronologica?ano=2026 e 0 ocorrências nos 11 PDFs da Ordem Cronológica do FMS de 2026 (Jan–Out/2026 + Justificativa de Junho/2026).",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_documentos?tipoElementoId=76&ano=2026",
+          "pagina": "API JSON (5.867 registros) e 11 PDFs FMS (Jan–Out/2026 + Justificativa Jun/2026)",
+          "trecho": "Empenho 0000812/2026, NFs 39110 e 81564, Processos 5738/2026 e 5723/2026 e a fornecedora Prime Consultoria não constam em nenhum dos 11 PDFs da Ordem Cronológica do FMS em 2026. | Falsos positivos descartados: processo 17.812/2026 nos PDFs; liquidação 1398 de ADSERVICON/SANEAR na API.",
+          "falsos_positivos_lexicais_descartados": [
+            {
+              "fonte": "PDFs Ordem Cronológica FMS",
+              "trecho": "PROCESSO Nº 17.812/2026",
+              "motivo_descarte": "Substring 812/2026 dentro do processo 17.812/2026; não é o Empenho 0000812/2026."
+            },
+            {
+              "fonte": "json_ordem_cronologica?ano=2026",
+              "trecho": "NRO_LIQUIDACAO=1398 / Empenho 177 / ADSERVICON (SANEAR) em 25/05/2026",
+              "motivo_descarte": "Mesmo número de liquidação sem zero à esquerda, porém UG e credor distintos do FMS/Prime."
+            }
+          ]
+        },
+        {
+          "id": "aus-extratos-bancarios-rb",
+          "documento_ausente": "Extratos bancários e comprovantes de TED/OB das Relações Bancárias RB Nº 145 (Conta 90.903-3) e RB Nº 230 (Conta 90.902-5)",
+          "motivo_verificado": "Embora as páginas de detalhe dos pagamentos 0002216/2026 e 0003548/2026 informem o número da conta bancária e o número da Relação Bancária, os PDFs das relações bancárias e extratos bancários das contas vinculadas do Acordo Samarco não são publicados em acesso aberto.",
+          "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0002216/2026",
+          "pagina": "Detalhes dos Pagamentos 0002216/2026 e 0003548/2026",
+          "trecho": "Campos exibem 'Conta: 90.903-3 / RB Nº 145' e 'Conta: 90.902-5 / RB Nº 230', sem link de download de comprovante bancário ou extrato."
+        },
+        {
+          "id": "aus-pdf-contrato-010-2025-e-aditivo",
+          "documento_ausente": "Inteiro teor em PDF do Contrato nº 000010-ADS/2025 (FMS) e do Termo Aditivo nº 02 (Processo 1257/2026)",
+          "motivo_verificado": "Em json_documentos (tipoElementoId=8, 653 e 2378), o único PDF publicado para a adesão CIMVALES (id=2378) contém o Contrato 009/2025 da Prefeitura (R$ 3.178.350,00) seguido da ARP 001/2024 CIMVALES, e não o instrumento assinado do Contrato 010/2025 do FMS (R$ 1.520.000,00) nem o Termo Aditivo nº 02.",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/170/6ab812ce5c46c69a901d8c807f109f93.pdf",
+          "pagina": "pp. 1–14 (Contrato 009/2025 PMC) e pp. 15–34 (ARP 001/2024 CIMVALES)",
+          "trecho": "p. 1: 'CONTRATO DE PRESTAÇÃO DE SERVIÇOS Nº 009/2025 QUE ENTRE SI CELEBRAM O MUNICÍPIO DE COLATINA E A EMPRESA PRIME CONSULTORIA... ID CidadES: 2025.019E0700001.16.0002'."
+        },
+        {
+          "id": "aus-ordem-compra-chave-estrangeira",
+          "documento_ausente": "Ordem de compra com chave estrangeira explícita para Empenho 0000812/2026 ou Liquidações 0001398/2026 e 0001688/2026",
+          "motivo_verificado": "As páginas de detalhe das duas liquidações exibem 'Esta liquidação ainda não possui Ordem(es) de Compra(s).'. Em json_ordemcompras?ano=2026&mes=03 existem 14 OCs da Prime no FMS, inclusive a OC 000156/2026 (chave 00018672, 04/03/2026, R$ 60.000,00), mas a API não publica empenho/liquidação/nota e a página da liquidação não a vincula.",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordemcompras?ano=2026&mes=03",
+          "pagina": "API JSON + abas Ordem(ns) de Compra(s) das liquidações 0001398/2026 e 0001688/2026",
+          "trecho": "Liquidação: 'Esta liquidação ainda não possui Ordem(es) de Compra(s).' | API: ordem_compra='000156/2026', valor=60000.0, documento_favorecido='05.340.639/0001-30', data_ordem='2026-03-04' — sem campo de empenho."
+        }
+      ]
+    }
+  },
+  "documentos_de_outros_empenhos_relacionados_apenas_por_chave_oficial": {
+    "regra_de_segregacao": "Os registros abaixo NÃO pertencem ao Empenho 0000812/2026 e não são somados à sua execução. São listados exclusivamente porque compartilham chave oficial verificável (Contrato 0000010ADS/2025, Processo 002158/2025 / ID CidadES 2025.019E0700001.16.0002 ou CNPJ 05.340.639/0001-30 no FMS) e servem para comprovar ausência de rateio das NFs 39110 e 81564 e delimitar a vigência contratual.",
+    "outros_empenhos_samarco_mesmo_contrato_0000010ADS_2025": [
+      {
+        "empenho": "0000854/2026",
+        "chave_oficial_de_relacao": "Contrato 0000010ADS/2025 (Termo Aditivo nº 02 — Processo 1257/2026; período 26/02/2026 a 31/12/2026)",
+        "url_empenho": "https://colatina-es.portaltp.com.br/consultas/detalhes/empenho.aspx?id=054C134D012F415BAF368C29BF37B539|0000854/2026",
+        "liquidacoes_e_nfs_identificadas": [
+          {
+            "liquidacao": "0002316/2026",
+            "data_liquidacao": "2026-05-11",
+            "valor_brl": "R$ 32.193,01",
+            "nota_fiscal": "NFe Nº 158371 — Chave 201K.5841.1351.7730999-Q — 01/04/2026",
+            "anexo_pdf_portaltp": false,
+            "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0002316/2026"
+          },
+          {
+            "liquidacao": "0002790/2026",
+            "data_liquidacao": "2026-05-26",
+            "valor_brl": "R$ 37.552,96",
+            "nota_fiscal": "NFe Nº 203171 — Chave 210R.9395.6329.8923599-Z — 01/05/2026",
+            "anexo_pdf_portaltp": false,
+            "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0002790/2026"
+          },
+          {
+            "liquidacao": "0003252/2026",
+            "data_liquidacao": "2026-06-23",
+            "valor_brl": "R$ 38.378,25",
+            "nota_fiscal": "NFe Nº 269059 — Chave 375Q.9963.8413.2691699-U — 01/06/2026",
+            "anexo_pdf_portaltp": false,
+            "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0003252/2026"
+          },
+          {
+            "liquidacao": "0003840/2026",
+            "data_liquidacao": "2026-07-22",
+            "valor_brl": "R$ 39.597,46",
+            "nota_fiscal": "NFe Nº 321024 — Chave 189A.5207.9751.2464699-Y — 01/07/2026",
+            "anexo_pdf_portaltp": false,
+            "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0003840/2026"
+          },
+          {
+            "liquidacao": "0004206/2026",
+            "data_liquidacao": "2026-08-13",
+            "valor_brl": "R$ 32.278,32",
+            "nota_fiscal": "NFe Nº 381719 — Chave 182S.3358.9531.8701399-R — 01/08/2026 (parcela)",
+            "anexo_pdf_portaltp": false,
+            "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0004206/2026"
+          }
+        ]
+      },
+      {
+        "empenho": "0002890/2026",
+        "chave_oficial_de_relacao": "Contrato 0000010ADS/2025 (Termo Aditivo nº 02 — Processo 1257/2026; período 26/02/2026 a 31/12/2026)",
+        "url_empenho": "https://colatina-es.portaltp.com.br/consultas/detalhes/empenho.aspx?id=054C134D012F415BAF368C29BF37B539|0002890/2026",
+        "liquidacoes_e_nfs_identificadas": [
+          {
+            "liquidacao": "0004587/2026",
+            "data_liquidacao": "2026-09-01",
+            "valor_brl": "R$ 4.366,87",
+            "nota_fiscal": "NFe Nº 381719 — Chave 182S.3358.9531.8701399-R — 01/08/2026 (saldo)",
+            "anexo_pdf_portaltp": false,
+            "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0004587/2026"
+          },
+          {
+            "liquidacao": "0004653/2026",
+            "data_liquidacao": "2026-09-08",
+            "valor_brl": "R$ 78.174,09",
+            "nota_fiscal": "NFe Nº 0438873 — Chave 405N.2009.1086.8561599-U — 01/09/2026",
+            "anexo_pdf_portaltp": false,
+            "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0004653/2026"
+          },
+          {
+            "liquidacao": "0005330/2026",
+            "data_liquidacao": "2026-10-09",
+            "valor_brl": "R$ 98.240,37",
+            "nota_fiscal": "NFe Nº 494851 — Chave 485G.1738.3412.2744399-U — 01/10/2026",
+            "anexo_pdf_portaltp": false,
+            "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0005330/2026"
+          },
+          {
+            "liquidacao": "0005801/2026",
+            "data_liquidacao": "2026-11-10",
+            "valor_brl": "R$ 19.218,67",
+            "nota_fiscal": "NFe Nº 545983 — Chave 111Z.3542.3907.5240799-Q — 01/11/2026 (parcela)",
+            "anexo_pdf_portaltp": false,
+            "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0005801/2026"
+          }
+        ]
+      },
+      {
+        "empenho": "0003847/2026",
+        "chave_oficial_de_relacao": "Contrato 0000010ADS/2025 (Termo Aditivo nº 02 — Processo 1257/2026; período 26/02/2026 a 31/12/2026)",
+        "url_empenho": "https://colatina-es.portaltp.com.br/consultas/detalhes/empenho.aspx?id=054C134D012F415BAF368C29BF37B539|0003847/2026",
+        "liquidacoes_e_nfs_identificadas": [
+          {
+            "liquidacao": "0005800/2026",
+            "data_liquidacao": "2026-11-10",
+            "valor_brl": "R$ 42.519,43",
+            "nota_fiscal": "NFe Nº 545983 — Chave 111Z.3542.3907.5240799-Q — 01/11/2026 (saldo)",
+            "anexo_pdf_portaltp": false,
+            "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0005800/2026"
+          }
+        ]
+      }
+    ],
+    "empenhos_fms_outras_fontes_mesmas_datas_emissao_nf": {
+      "chave_oficial_de_relacao": "CNPJ 05.340.639/0001-30 + UG FMS Colatina + Contrato 0000010ADS/2025 (varredura de exclusividade das NFs 39110 e 81564)",
+      "finalidade_verificacao": "Confirmar que a Prime Consultoria emitiu notas fiscais distintas por centro de custo/fonte nas mesmas datas (07/02/2026 e 26/02/2026) e que as NFs 39110 e 81564 não foram divididas com outros empenhos do FMS.",
+      "nfs_mesma_data_07_02_2026_outros_empenhos": [
+        "Empenho 0000815/2026 / Liq. 0001586/2026 (Bloco Vigilância): NF 39101 (188X.3924.6881.7170499-X, R$ 3.298,34)",
+        "Empenho 0000818/2026 / Liq. 0001748/2026 (Bloco Atenção Especializada): NF 39102 (114Z.7904.6109.0455899-T, R$ 24.580,23)",
+        "Empenho 0000814/2026 / Liq. 0001651/2026 (Bloco Atenção Especializada): NF 39109 (223V.4371.8118.2687099-S, R$ 925,04)",
+        "Empenho 0000816/2026 / Liq. 0001569/2026 (Bloco Atenção Primária): NF 39122 (176R.2664.3422.9189199-V, R$ 59.938,74)"
+      ],
+      "nfs_mesma_data_26_02_2026_outros_empenhos": [
+        "Empenho 0000817/2026 / Liq. 0001747/2026 (Bloco Vigilância): NF 81554 (199P.2464.0702.1162599-Y, R$ 743,53)",
+        "Empenho 0000858/2026 / Liq. 0002160/2026 (Bloco Vigilância): NF 81555 (154V.1607.1511.3265099-T, R$ 17.811,82)",
+        "Empenho 0000816/2026 / Liq. 0001650/2026 (Bloco Atenção Primária): NF 81556 (332R.4304.1921.4728499-R, R$ 13.146,75)",
+        "Empenho 0000814/2026 / Liq. 0001652/2026 (Bloco Atenção Especializada): NF 81559 (421Q.1679.4515.4251699-Q, R$ 866,60)"
+      ]
+    },
+    "instrumentos_correlatos_mesma_adesao_e_auditoria_2025": [
+      {
+        "documento": "Contrato 009/2025 (PMC) e ARP nº 001/2024 CIMVALES (PDF 34 pp.)",
+        "chave_oficial_de_relacao": "Processo 002158/2025 e ID CidadES 2025.019E0700001.16.0002",
+        "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/170/6ab812ce5c46c69a901d8c807f109f93.pdf",
+        "pagina": "pp. 1–34 (regras de faturamento e cupons fiscais nas pp. 25 e 29)",
+        "observacao": "Contrato 009/2025 pertence à Prefeitura Municipal de Colatina (não ao FMS), mas integra a mesma adesão (Processo 002158/2025, ID CidadES 2025.019E0700001.16.0002) e traz a íntegra da ARP 001/2024 CIMVALES aplicável."
+      },
+      {
+        "documento": "Relatório de Auditoria PCA 2025 do FMS (CGM — Processo 6.837/2025)",
+        "chave_oficial_de_relacao": "CNPJ 05.340.639/0001-30 + UG FMS Colatina (exercício anterior 2025 — Processos 3077/2025 e 3078/2025, Empenhos 375–380/2025, NFs 2723725 e 2723726)",
+        "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/C89B949A1C6D414784497A1B10273042.pdf",
+        "pagina": "pp. 30–32",
+        "trecho": "p. 30: 'No âmbito do processo de pagamento de combustíveis nº 3.078/2025, referente à empresa Prime Consultoria e Assessoria Empresarial LTDA EPP, constatou-se a realização de despesas sem o devido empenho prévio. Os abastecimentos ocorreram no período de 01/01/2025 a 31/01/2025, com nota fiscal emitida em 01/02/2025, enquanto os empenhos (nº 379, 377, 376 e 375/2025) foram formalizados apenas em 05/02/2025.'"
+      }
+    ]
+  },
+  "tentativas": [
+    {
+      "fonte": "Reuso de revisao-execucao-samarco.json e execucao-despesa.json (base local do projeto)",
+      "url": "file:///home/lacovre/orca/projects/meu-projeto/revisao-execucao-samarco.json",
+      "resultado": "consultado",
+      "observacao": "Reaproveitada a reconciliação contábil e de retenções de IRRF do caso rev-exec-samarco-0000812-2026 (R$ 8,89 + R$ 116,20 = R$ 125,09), identificando que a revisão anterior havia consultado apenas as APIs JSON básicas do PortalTP e concluído pela ausência de identificação das notas fiscais."
+    },
+    {
+      "fonte": "PortalTP Colatina — Mapeamento das 90 operações de transparencia.asmx e coleta bruta de json_empenhos, json_liquidacoes, json_pagamentos, json_transf_extraorcamentarias, json_contratos e json_ordemcompras (2025–2026)",
+      "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx",
+      "resultado": "consultado",
+      "observacao": "Confirmado que as APIs JSON básicas de empenho/liquidação/pagamento não expõem os campos Nota Fiscal, Chave, Histórico, Processo de Pagamento, Contrato ou Conta Bancária; apenas trazem valores, datas, subtítulo ('TFD - TRATAMENTO FORA DO DOMICILIO') e retenções/recolhimentos em json_transf_extraorcamentarias."
+    },
+    {
+      "fonte": "PortalTP Colatina — Páginas públicas de detalhe (liquidacao.aspx, empenho.aspx e pagamento.aspx) e abas de anexos (Notas Fiscais e Nota Fiscal Eletrônica de Compras Públicas - Documentos)",
+      "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0001398/2026",
+      "resultado": "localizado_identificacao_nf_e_ausencia_anexo_pdf",
+      "observacao": "Localizadas por chave exata as identificações completas das NFs nº 39110 (108R.1264.7921.6864199-X, 07/02/2026, R$ 3.698,66, Proc. 5738/2026) e nº 81564 (517Q.6047.5513.3622999-W, 26/02/2026, R$ 48.284,76, Proc. 5723/2026), o vínculo contratual exato (0000010ADS/2025, Proc. 0002158/2025), a anulação parcial (0000059/2026, AAE 2015) e as contas/relações bancárias (90.903-3 RB 145 e 90.902-5 RB 230). Confirmado que ambas as abas de anexos de NF/documentos estão vazias ('Até o momento, nenhum documento foi anexado.')."
+    },
+    {
+      "fonte": "PortalTP Colatina — Varredura de exclusividade em todas as 33 liquidações da Prime Consultoria no FMS (jan–mai/2026) e nas 10 liquidações dos demais empenhos Samarco (0000854, 0002890 e 0003847/2026)",
+      "url": "https://colatina-es.portaltp.com.br/consultas/despesas/liquidacoes.aspx",
+      "resultado": "consultado",
+      "observacao": "Confirmada exclusividade das NFs 39110 e 81564 para o Empenho 0000812/2026 (sem rateio) e ausência de PDF anexado em 100% (43/43) das liquidações da Prime Consultoria examinadas."
+    },
+    {
+      "fonte": "PortalTP Colatina — Relatório imprimível (report/relatorio.aspx) das liquidações 0001398/2026 e 0001688/2026",
+      "url": "https://colatina-es.portaltp.com.br/report/relatorio.aspx?id=2&p1=36490663&p2=054C134D012F415BAF368C29BF37B539&p3=0001398/2026&p4=562944",
+      "resultado": "consultado",
+      "observacao": "Retorna visualizador HTML DevExpress do relatório da liquidação com os mesmos campos exibidos na página de detalhe, sem anexos adicionais de NF."
+    },
+    {
+      "fonte": "Prefeitura Municipal de Barueri/SP — Portal oficial de verificação de autenticidade de NFS-e (NFe Barueri)",
+      "url": "https://www.barueri.sp.gov.br/nfe/app/wfConsultaNotaPorAutenticidade.aspx",
+      "resultado": "bloqueado_por_captcha_nao_contornado",
+      "observacao": "Localizado link oficial público (sem login) correspondente ao formato das chaves publicadas (108R.1264.7921.6864199-X e 517Q.6047.5513.3622999-W) e à sede cadastral do CNPJ 05.340.639/0001-30 em Barueri/SP. Consulta interrompida antes de qualquer submissão porque a página exige CAPTCHA de imagem ('txtImagemSeguranca')."
+    },
+    {
+      "fonte": "PortalTP Colatina — Ordem Cronológica dos Pagamentos (API json_ordem_cronologica?ano=2026, json_ordem_cronologica_a_pagar?ano=2026 e todos os 11 PDFs do FMS em tipoElementoId=76)",
+      "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_documentos?tipoElementoId=76&ano=2026",
+      "resultado": "nao_localizado_neste_repositorio",
+      "observacao": "Baixados e varridos integralmente todos os 11 PDFs da Ordem Cronológica do FMS de 2026 (Jan–Out/2026 + Justificativa Jun/2026) e os 5.867 registros pagos + 92 a pagar da API: 0 ocorrências do Empenho 0000812/2026, Liquidações 0001398/2026 e 0001688/2026, NFs 39110 e 81564 ou processos 5738/2026 e 5723/2026."
+    },
+    {
+      "fonte": "PortalTP Colatina — json_arquivos_institucionais (20.733 registros) e json_documentos (tipoElementoId=8, 41, 56, 460, 518, 535, 653, 1434, 1462, 2077, 2354, 2378, 3249 em 2025–2026)",
+      "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_arquivos_institucionais",
+      "resultado": "consultado",
+      "observacao": "Localizados os links S3 diretos funcionais para RDQA 1º Quadrimestre 2026, RDQA 2º Quadrimestre 2026, RAG 2025, PCA 2025 FMS (CGM), Nota de Auditoria 15-2025 e Contrato 009/2025 + ARP 001/2024 CIMVALES (id=2378). Nenhuma nota fiscal, processo 5738/2026 ou 5723/2026, nem extrato de abastecimento localizado."
+    },
+    {
+      "fonte": "Relatórios oficiais de Saúde e Controle Interno — RDQA 1º Quadrimestre 2026 (96 pp.), RDQA 2º Quadrimestre 2026 (92 pp.), RAG 2025, PCA 2025 FMS CGM (79 pp.) e Nota de Auditoria 15-2025 CGM",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/EA5D0B9008ED4335ACF439EA536F08A6.pdf",
+      "resultado": "consultado",
+      "observacao": "RDQA 2Q 2026 p. 70 confirma execução agregada do Contrato 010/2025 (Prime Consultoria) e 775 viagens/10.709 passageiros; RDQA 1Q 2026 p. 78 reporta Meta 7.2.6 em execução; PCA 2025 CGM pp. 30–32 registra achado anterior de 2025 sobre empenho posterior ao abastecimento em processos distintos (3077/2025 e 3078/2025). Nenhum dos relatórios lista NFs 39110 ou 81564 ou relatórios individuais de abastecimento."
+    },
+    {
+      "fonte": "Portal Municipal de Colatina (colatina.es.gov.br e colatina.es.gov.br/servicos) e pesquisa de consulta pública de processos administrativos",
+      "url": "https://www.colatina.es.gov.br/servicos",
+      "resultado": "nao_localizado_consulta_publica_processos_pagamento",
+      "observacao": "O módulo 'Consultar Protocolo' de colatina.es.gov.br/servicos atende apenas protocolos de solicitação ao cidadão; não foi localizada consulta aberta aos autos dos processos administrativos internos de pagamento 5738/2026 e 5723/2026."
+    },
+    {
+      "fonte": "TCE-ES CidadES / Portal de Dados Abertos do ES (dados.es.gov.br: tcees-empenho 2026, tcees-contratacoes instrumentos.csv e itens-2025.csv)",
+      "url": "https://dados.es.gov.br/dataset/29ac71a3-dcec-42c8-9b9c-a9bba39e0c53/resource/eeaae4cc-f18a-4067-b1f4-af2bc30932d8/download/instrumentos.csv",
+      "resultado": "consultado",
+      "observacao": "Confirmado que tcees-empenho (2026) não possui colunas de número/chave de nota fiscal ou liquidação, apenas valores mensais por empenho (soma exata R$ 51.983,42). Em tcees-contratacoes (instrumentos.csv L1441), localizada a chave oficial completa do Contrato 000010-ADS/2025 (ID CidadES 2025.019E0700001.16.0002) e o link oficial da publicação no DOM-ES."
+    },
+    {
+      "fonte": "Diário Oficial dos Municípios do ES (DOM-ES / AMUNES — ioes.dio.es.gov.br) e busca web aberta",
+      "url": "https://ioes.dio.es.gov.br/portal/visualizacoes/jornal/9963/#/p:136/e:9963",
+      "resultado": "localizado_extrato_contrato_sem_nfs",
+      "observacao": "Baixada a Edição nº 2.715 (ID 9963, 28/02/2025) e verificado o extrato do contrato da Saúde na p. 136 (Protocolo 1503865, R$ 1.520.000,00, taxa -0,25%, Fiscal Warllen Mantovani, assinado pelo Secretário de Saúde, com erro de impressão no título como 'Nº 009/2025'). Buscas no DOM-ES e na web aberta não localizaram publicação das NFs 39110/81564 nem dos processos 5738/2026 e 5723/2026."
+    },
+    {
+      "fonte": "Revalidação independente do worker (dispatch ctx_a1b821c04451) — refetch PortalTP detalhe + APIs + PDFs FMS + Barueri + RDQA",
+      "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0001398/2026",
+      "resultado": "confirmado_identificacao_nf_e_ausencia_nota_integral",
+      "observacao": "Em 2026-12-08T14:04:20Z, refetch independente confirmou integralmente as identificações das NFs 39110 e 81564, vínculos às liquidações/pagamentos alvo, retenções IRRF, contas/RB, ausência de anexos PDF/XML no PortalTP, ausência nos 10 PDFs da Ordem Cronológica do FMS (Jan–Out/2026) e bloqueio por CAPTCHA na consulta oficial Barueri. Nenhum inteiro teor de nota fiscal ou relatório de abastecimento foi localizado em acesso aberto."
+    },
+    {
+      "fonte": "Retomada pós-quota (task_03076369593a) — validação do arquivo existente + cruzamento com revisao-prime-identificadores-fiscais.json (preservado) + refetch PortalTP",
+      "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/empenho.aspx?id=054C134D012F415BAF368C29BF37B539|0000812/2026",
+      "resultado": "evidencia_validada_lacunas_menores_completadas",
+      "observacao": "Em 2026-12-08T14:07:36Z, evidência central das NFs 39110/81564 reconfirmada; completados apenas remissão ao arquivo complementar, datas de vigência/assinatura do contrato, OC 000156/2026 sem vínculo exato e falsos positivos da Ordem Cronológica. Arquivo revisao-prime-identificadores-fiscais.json preservado intacto (30177 bytes)."
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Painel — Saúde de Colatina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir ao conteúdo</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <p class="brand-kicker">Transparência local · MVP</p>
+        <h1>Saúde de Colatina</h1>
+        <p class="brand-sub">Valores pagos declarados por referência mensal (TCE-ES) e trilhas de revisão — sem atribuição automática de desvio.</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="achados.html">Achados documentados</a>
+        <a class="btn btn-secondary" href="mpes.html">Dossiês para o MPES</a>
+        <label class="btn btn-secondary file-btn">
+          Abrir base local
+          <input type="file" id="file-input" accept="application/json,.json" hidden />
+        </label>
+        <button type="button" class="btn btn-ghost" id="btn-recarregar" title="Tentar carregar dados.json">Recarregar dados.json</button>
+      </div>
+    </div>
+    <p class="aviso-etica" role="note">
+      Este painel exibe apenas o que está no arquivo carregado. Cada linha é um valor pago
+      declarado por competência mensal e empenho — <strong>não</strong> um pagamento bancário individual.
+      Lacunas e divergências documentadas não significam irregularidade. Nenhuma conclusão de desvio é gerada automaticamente.
+    </p>
+  </header>
+
+  <main id="conteudo" class="layout">
+    <section class="painel-estado" id="estado-carga" aria-live="polite">
+      <p id="estado-mensagem">Carregando…</p>
+      <p class="meta-fonte" id="meta-fonte" hidden></p>
+    </section>
+
+    <section class="cobertura" id="secao-cobertura" hidden>
+      <h2>Cobertura por exercício</h2>
+      <p class="hint">Contagem e soma assinada conforme meta da coleta (sem inventar meses). Meses ausentes refletem o catálogo público disponível.</p>
+      <div class="totais-grid" id="cobertura-grid"></div>
+    </section>
+
+    <section class="indicadores" id="secao-indicadores" hidden>
+      <h2>Indicadores rastreáveis</h2>
+      <p class="hint">Lidos de <code>cruzamentos.json</code> (<code>indicadores.itens</code>) quando existir. O painel não calcula risco nem desvio.</p>
+      <p class="meta-fonte" id="indicadores-contagem" hidden></p>
+      <div id="indicadores-conteudo"></div>
+    </section>
+
+    <section class="trilha-rio" id="secao-rio-doce" hidden>
+      <h2>Trilha Rio Doce / Samarco (Saúde)</h2>
+      <p class="hint">
+        Camadas financeiras exibidas em separado — <strong>não some</strong> teto, crédito, execução e
+        “fora da finalidade”. Zero comprovado <strong>não</strong> prova inexistência de fato; só registra
+        ausência de evidência pública no recorte. Confronto com <code>RIO-DOCE.md</code> quando
+        <code>reconciliado_com_relatorio</code> estiver presente.
+      </p>
+      <div id="rio-doce-conteudo"></div>
+    </section>
+
+    <section class="trilha-mobiliario" id="secao-mobiliario" hidden>
+      <h2>Pista de mobiliário (busca de candidatos)</h2>
+      <p class="hint">
+        Candidatos públicos históricos; hipótese não verificada automaticamente. Destino logístico ≠
+        entrega final comprovada. Origem e limitações vêm de <code>pista_mobiliario_2021_2024</code>.
+      </p>
+      <div id="mobiliario-conteudo"></div>
+    </section>
+
+    <section class="filtros" id="secao-filtros" hidden>
+      <h2>Filtros</h2>
+      <form id="form-filtros" class="filtros-grid">
+        <label>
+          Exercício (ano)
+          <select id="filtro-ano">
+            <option value="">Todos</option>
+          </select>
+        </label>
+        <label>
+          Competência
+          <select id="filtro-competencia"></select>
+        </label>
+        <label>
+          Tipo de valor pago
+          <select id="filtro-tipo-valor">
+            <option value="">Todos</option>
+            <option value="despesa_orcamentaria">Despesa orçamentária (Paga)</option>
+            <option value="restos_a_pagar_nao_processados">Restos a pagar não processados</option>
+            <option value="restos_a_pagar_processados">Restos a pagar processados</option>
+            <option value="__ausente__">Campo ausente</option>
+          </select>
+        </label>
+        <label>
+          Credor (texto)
+          <input type="search" id="filtro-credor" placeholder="Nome parcial" autocomplete="off" />
+        </label>
+        <label>
+          Empenho
+          <input type="search" id="filtro-empenho" placeholder="Número" autocomplete="off" />
+        </label>
+        <label>
+          Modalidade
+          <select id="filtro-modalidade">
+            <option value="">Todas / não informado</option>
+            <option value="contratacao_direta">Contratação direta</option>
+            <option value="licitacao">Licitação</option>
+            <option value="convenio">Convênio</option>
+            <option value="outro">Outro</option>
+            <option value="desconhecido">Desconhecido</option>
+            <option value="__ausente__">Campo ausente</option>
+          </select>
+        </label>
+        <label>
+          Fonte de recurso
+          <input type="search" id="filtro-fonte-recurso" placeholder="Código ou nome" autocomplete="off" />
+        </label>
+        <label>
+          Unidade gestora
+          <input type="search" id="filtro-ug" placeholder="Unidade gestora" autocomplete="off" />
+        </label>
+        <label>
+          Trilha com lacuna
+          <select id="filtro-lacuna-trilha">
+            <option value="">Qualquer</option>
+            <option value="finalidade_verba">Finalidade da verba</option>
+            <option value="destinacao_comprovada">Destinação comprovada</option>
+            <option value="contratacao_direta">Contratação direta</option>
+            <option value="pagamentos">Pagamentos</option>
+            <option value="qualquer_lacuna">Qualquer trilha ausente/parcial</option>
+            <option value="lacuna_declarada">Lacuna declarada no registro</option>
+          </select>
+        </label>
+        <label>
+          Status da trilha
+          <select id="filtro-status-trilha">
+            <option value="">Qualquer status</option>
+            <option value="evidenciada">Evidenciada</option>
+            <option value="parcial">Parcial</option>
+            <option value="ausente">Ausente</option>
+            <option value="nao_avaliada">Não avaliada</option>
+            <option value="divergencia_documentada">Divergência documentada</option>
+          </select>
+        </label>
+        <label>
+          Trilha do status
+          <select id="filtro-trilha-status">
+            <option value="finalidade_verba">Finalidade da verba</option>
+            <option value="destinacao_comprovada">Destinação comprovada</option>
+            <option value="contratacao_direta">Contratação direta</option>
+            <option value="pagamentos">Pagamentos</option>
+          </select>
+        </label>
+        <div class="filtros-acoes">
+          <button type="submit" class="btn btn-primary">Aplicar</button>
+          <button type="reset" class="btn btn-ghost">Limpar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="totais" id="secao-totais" hidden>
+      <h2>Totais (registros filtrados)</h2>
+      <p class="hint">Soma dos valores assinados dos registros visíveis após filtros. Contagem de linhas ≠ quantidade de pagamentos individuais.</p>
+      <div class="totais-grid" id="totais-grid"></div>
+      <div class="totais-grid" id="totais-por-ano" style="margin-top:0.75rem"></div>
+    </section>
+
+    <section class="evolucao" id="secao-evolucao" hidden>
+      <h2>Evolução mensal</h2>
+      <p class="hint">Agregação por competência (campo competência ou, se ausente, prefixo YYYY-MM de data_pagamento ISO).</p>
+      <div class="chart" id="chart-mensal" role="img" aria-label="Gráfico de barras da evolução mensal"></div>
+    </section>
+
+    <section class="tabela-wrap" id="secao-tabela" hidden>
+      <div class="secao-cabecalho">
+        <h2>Valores pagos declarados</h2>
+        <p class="hint" id="contagem-registros"></p>
+      </div>
+      <div class="paginacao" id="paginacao"></div>
+      <div class="table-scroll">
+        <table id="tabela-pagamentos">
+          <thead>
+            <tr>
+              <th>Competência</th>
+              <th>Credor</th>
+              <th>Empenho</th>
+              <th>Documento</th>
+              <th>Valor</th>
+              <th>Tipo</th>
+              <th>Lacunas</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="tbody-pagamentos"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="detalhe" id="secao-detalhe" hidden>
+      <div class="secao-cabecalho">
+        <h2>Detalhe e trilhas de revisão</h2>
+        <button type="button" class="btn btn-ghost" id="btn-fechar-detalhe">Fechar</button>
+      </div>
+      <div id="detalhe-conteudo"></div>
+    </section>
+
+    <section class="fontes" id="secao-fontes" hidden>
+      <h2>Fontes</h2>
+      <p class="hint">URLs e títulos declarados nos registros filtrados (deduplicação só por URL+título).</p>
+      <ul id="lista-fontes" class="lista-fontes"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>MVP local · dados via <code>dados.json</code> ou arquivo escolhido · demo em <code>exemplos/</code> · não publica nem envia dados.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

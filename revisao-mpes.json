@@ -1,0 +1,525 @@
+{
+  "meta": {
+    "objeto": "Verificação independente de duplicidade dos sete dossiês de mpes.html",
+    "data_consulta": "2026-12-08",
+    "consulta_tz": "America/Sao_Paulo",
+    "escopo": [
+      "busca pública MPES (Consultas Públicas / DIMPES)",
+      "Diário Oficial Eletrônico do MPES (DIMPES)",
+      "publicações e transparência de Colatina (PortalTP)",
+      "TJES público via DJEN (comunicaapi.pje.jus.br)",
+      "TCE-ES (site e Diário Oficial de Contas) como confirmação"
+    ],
+    "restricoes_observadas": [
+      "Sem autenticação, protocolo, contato com órgãos ou uso de nome de usuário.",
+      "Ausência de resultado público não equivale a inexistência de procedimento.",
+      "Consultas Públicas do MPES (/api/*) exigem token reCAPTCHA (HTTP 401 sem captcha).",
+      "elastic.mpes.mp.br/public/ws retornou HTTP 502 na consulta.",
+      "PJe Consulta Pública do TJES retornou HTTP 300/CloudFront sem página útil; usou-se DJEN como canal público de comunicação.",
+      "Portal da Transparência do TCE-ES retornou HTTP 503; busca textual no site do TCE-ES por 00377/2021-9 e 000402/2021 retornou 0 resultados."
+    ],
+    "categorias_situacao": [
+      "localizado_com_vinculo_confirmado",
+      "possivel_vinculo",
+      "nenhum_resultado_publico_localizado",
+      "fonte_inacessivel_ou_sigilo"
+    ]
+  },
+  "casos": [
+    {
+      "id": "cgm-pca25-4325-samu",
+      "titulo": "SAMU · atestes de execução",
+      "identificadores_do_dossie": {
+        "processo_municipal": "4.325/2025",
+        "contrato": "Contrato de Programa nº 015/2025",
+        "partes": ["Fundo Municipal de Saúde de Colatina", "CIM Noroeste"],
+        "empenho": "0001084/2025",
+        "objeto": "Gestão associada SAMU 192 / atestes de execução e aplicação de recursos",
+        "datas_referencia": ["2025-03-27 a 2025-12-05 (pagamentos da Tabela 26)"]
+      },
+      "termos_buscados": [
+        "4.325/2025",
+        "004325/2025",
+        "Contrato de Programa 015/2025",
+        "0001084/2025",
+        "SAMU Colatina",
+        "CIM Noroeste SAMU Colatina",
+        "ateste SAMU Colatina MPES"
+      ],
+      "fontes_verificadas": [
+        {
+          "fonte": "PortalTP Colatina json_contratos 2025",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_contratos?ano=2025",
+          "data_consulta": "2026-12-08",
+          "situacao": "localizado_com_vinculo_confirmado",
+          "achado": "Contrato 000015/2025, processo 004325/2025, favorecido CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE, valor 1394603.7, objeto de gestão associada do SAMU 192."
+        },
+        {
+          "fonte": "DIMPES pesquisa pública GraphQL",
+          "url": "https://dimpes.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "pesquisarPaginasIndexadasSitePublic para 'SAMU Colatina' e '004325/2025' retornou lista vazia/nula."
+        },
+        {
+          "fonte": "DJEN / comunicaapi",
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "Busca TJES por texto 'SAMU Colatina' (2025-01-01 a 2026-12-08) retornou count=0."
+        },
+        {
+          "fonte": "MPES Consultas Públicas",
+          "url": "https://consultaspublicas.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "fonte_inacessivel_ou_sigilo",
+          "achado": "API /api/atividadeFim e correlatas exigem reCAPTCHA; sem autenticação/captcha não há consulta de autos extrajudiciais."
+        },
+        {
+          "fonte": "MPES elastic público",
+          "url": "https://elastic.mpes.mp.br/public/ws/",
+          "data_consulta": "2026-12-08",
+          "situacao": "fonte_inacessivel_ou_sigilo",
+          "achado": "HTTP 502 Bad Gateway."
+        },
+        {
+          "fonte": "Busca web / notícias sobre MPES em Colatina",
+          "url": "https://www.esfala.com.br/2025/06/03/ministerio-publico-apura-sete-denuncias-contra-gestao-do-prefeito-renzo-vasconcelos-em-colatina-camara-de-vereadores-tambem-citada/",
+          "data_consulta": "2026-12-08",
+          "situacao": "possivel_vinculo",
+          "achado": "Notícia de IC da 1ª Promotoria Cível de Colatina sobre denúncias genéricas de contratações e improbidade (protocolo OUV2025144311); sem menção a SAMU, contrato 015/2025 ou processo 4.325/2025."
+        }
+      ],
+      "procedimento_publico_identificado": null,
+      "conclusao": "Há confirmação documental municipal do contrato/processo do dossiê no PortalTP, mas não foi localizado procedimento MPES/TJES/TCE com vínculo confirmado ao objeto específico dos atestes do SAMU. Canais GAMPES/elastic ficaram inacessíveis; a ausência pública não prova inexistência.",
+      "informacao_complementar_a_procedimento_identificado": false,
+      "observacoes": "Se no futuro for identificado IC genérico de contratações em Colatina, avaliar complementaridade apenas após confrontar objeto, período e partes; hoje não há número público vinculante ao SAMU."
+    },
+    {
+      "id": "cgm-pca25-3078-prime",
+      "titulo": "Combustível · despesa anterior ao empenho",
+      "identificadores_do_dossie": {
+        "processo_municipal": "3.078/2025",
+        "contrato_ou_instrumento": "Abastecimento / Prime Consultoria",
+        "partes": ["Saúde de Colatina / FMS", "Prime Consultoria"],
+        "empenhos": ["375/2025", "376/2025", "377/2025", "379/2025"],
+        "objeto": "Abastecimentos de janeiro/2025 formalizados com empenho em 05/02/2025",
+        "datas_referencia": ["2025-01-01 a 2025-01-31", "NF 2025-02-01", "empenhos 2025-02-05"]
+      },
+      "termos_buscados": [
+        "3.078/2025",
+        "003078/2025",
+        "Prime Consultoria Colatina",
+        "empenho 375/2025",
+        "abastecimento combustível Saúde Colatina",
+        "despesa anterior ao empenho Colatina"
+      ],
+      "fontes_verificadas": [
+        {
+          "fonte": "PortalTP Colatina json_contratos 2025",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_contratos?ano=2025",
+          "data_consulta": "2026-12-08",
+          "situacao": "localizado_com_vinculo_confirmado",
+          "achado": "Contratos com PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA para gerenciamento de abastecimento (ex.: 000010/2025 processo 002158/2025; também contrato SANEAR 000013/2025). Não confirma, por si só, o processo 3.078/2025 nem a sequência janeiro→empenho de fevereiro."
+        },
+        {
+          "fonte": "DIMPES pesquisa pública",
+          "url": "https://dimpes.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "Termos 'Prime Consultoria Colatina' e '3.078/2025' sem hit."
+        },
+        {
+          "fonte": "DJEN / comunicaapi",
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "Sem comunicação TJES localizada ligando Prime Consultoria + Saúde Colatina ao fato do pré-empenho."
+        },
+        {
+          "fonte": "MPES Consultas Públicas / elastic",
+          "url": "https://consultaspublicas.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "fonte_inacessivel_ou_sigilo",
+          "achado": "reCAPTCHA obrigatório; elastic HTTP 502."
+        }
+      ],
+      "procedimento_publico_identificado": null,
+      "conclusao": "Contratos públicos com a Prime em Colatina foram confirmados, mas não há procedimento MPES/TJES/TCE público com vínculo confirmado ao apontamento específico de despesa anterior ao empenho do processo 3.078/2025. Lacuna de consulta GAMPES permanece.",
+      "informacao_complementar_a_procedimento_identificado": false,
+      "observacoes": "O processo municipal 3.078/2025 do dossiê não apareceu como chave nos contratos PortalTP listados (os contratos Prime observados usam outros números de processo)."
+    },
+    {
+      "id": "cgm-pca25-13205-casa-homem",
+      "titulo": "Casa do Homem · ocupação anterior ao empenho",
+      "identificadores_do_dossie": {
+        "processo_municipal": "13.205/2025",
+        "empenho": "2.277/2025",
+        "partes": ["Fundo Municipal de Saúde", "locador do imóvel da Casa do Homem"],
+        "objeto": "Locação/ocupação do imóvel da Casa do Homem com vigência retroativa e empenho posterior",
+        "datas_referencia": ["2025-02-02", "2025-05-30", "2025-06-11", "2025-07-10"]
+      },
+      "termos_buscados": [
+        "13.205/2025",
+        "013205/2025",
+        "2.277/2025",
+        "Casa do Homem Colatina",
+        "Pedro Giurizatto",
+        "locação Casa do Homem MPES"
+      ],
+      "fontes_verificadas": [
+        {
+          "fonte": "PortalTP / PNCP contrato de locação",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_contratos?ano=2025",
+          "data_consulta": "2026-12-08",
+          "situacao": "localizado_com_vinculo_confirmado",
+          "achado": "Contrato 000027/2025, processo PortalTP 000475/2025, favorecido EDGAR ALMEIDA, objeto locação Rua Pedro Giurizatto nº 45 para Casa do Homem, assinatura 2025-05-23, vigência a partir de 2025-05-30, valor 71400.0. O número 13.205/2025 do dossiê não aparece nesse registro público de contrato."
+        },
+        {
+          "fonte": "DIMPES pesquisa pública",
+          "url": "https://dimpes.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "Sem hit para 'Casa do Homem Colatina' ou '13.205/2025'."
+        },
+        {
+          "fonte": "DJEN / comunicaapi",
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "Sem ACP/procedimento judicial público localizado sobre a locação da Casa do Homem."
+        },
+        {
+          "fonte": "MPES Consultas Públicas / elastic",
+          "url": "https://consultaspublicas.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "fonte_inacessivel_ou_sigilo",
+          "achado": "reCAPTCHA; elastic 502."
+        },
+        {
+          "fonte": "Notícias locais sobre Casa do Homem",
+          "url": "https://colatinaemacao.com.br/2025/06/16/ubs-do-bairro-sao-silvano-sera-transferida-temporariamente-para-a-casa-do-homem-a-partir-desta-terca-17/",
+          "data_consulta": "2026-12-08",
+          "situacao": "possivel_vinculo",
+          "achado": "Matérias sobre uso do imóvel e denúncia parlamentar de estoque de medicamentos no local; não identificam procedimento MPES pelo número do dossiê nem pelo objeto do pré-empenho."
+        }
+      ],
+      "procedimento_publico_identificado": null,
+      "conclusao": "O vínculo contratual público da Casa do Homem foi confirmado (contrato 027/2025 / processo 000475/2025), mas não há procedimento MPES/TJES com vínculo confirmado ao apontamento de ocupação anterior ao empenho do processo 13.205/2025. Divergência de numeração entre dossiê (13.205/2025) e PortalTP (000475/2025) deve ser tratada como lacuna de chave, não como inexistência.",
+      "informacao_complementar_a_procedimento_identificado": false,
+      "observacoes": null
+    },
+    {
+      "id": "rio-doce-classificacao-899-frdc",
+      "titulo": "Rio Doce · classificação e destinação dos recursos",
+      "identificadores_do_dossie": {
+        "objeto": "Conciliação de créditos FNS Fundo Rio Doce vs classificação municipal 1.899.0200.0001 / FRDC",
+        "contas": ["90.902-5", "90.903-3"],
+        "valor_creditos_fns": 29127168.56,
+        "periodo": "dezembro/2025",
+        "norma_tce_referencia": "Orientação TCE-ES classificação FRDC"
+      },
+      "termos_buscados": [
+        "Fundo Rio Doce Colatina",
+        "FRDC Colatina",
+        "1.899.0200.0001",
+        "899/0200 Colatina Saúde",
+        "ordens bancárias FNS Colatina 2025",
+        "MPES Rio Doce saúde Colatina"
+      ],
+      "fontes_verificadas": [
+        {
+          "fonte": "Orientação TCE-ES FRDC (documento público citado no dossiê)",
+          "url": "https://www.tcees.tc.br/wp-content/uploads/formidable/39/Orientacao-para-classificacao-dos-recursos-oriundos-do-Fundo-Rio-Doce.pdf",
+          "data_consulta": "2026-12-08",
+          "situacao": "localizado_com_vinculo_confirmado",
+          "achado": "Documento normativo/orientativo do TCE-ES sobre classificação FRDC vs 899/0200; confirma o parâmetro de classificação, não um processo sancionador específico sobre as contas de Colatina."
+        },
+        {
+          "fonte": "DIMPES pesquisa pública",
+          "url": "https://dimpes.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "Sem hit para 'Fundo Rio Doce Colatina'."
+        },
+        {
+          "fonte": "DJEN / comunicaapi",
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "Sem ACP TJES localizada sobre classificação/destinação dos recursos FRDC do FMS Colatina."
+        },
+        {
+          "fonte": "MPF (contexto Rio Doce, distinto)",
+          "url": "https://www.mpf.mp.br/atuacao/como-e-a-atuacao-do-mpf/casos-de-destaque/caso-samarco/atuacao-do-mpf/atuacao-na-1a-instancia/acoes/acoes",
+          "data_consulta": "2026-12-08",
+          "situacao": "possivel_vinculo",
+          "achado": "Há ACPs federais históricas do desastre do Rio Doce em Colatina (ex.: água/SANEAR, 2015); objeto distinto da classificação contábil FRDC 2025 do FMS."
+        },
+        {
+          "fonte": "MPES Consultas Públicas / elastic",
+          "url": "https://consultaspublicas.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "fonte_inacessivel_ou_sigilo",
+          "achado": "reCAPTCHA; elastic 502."
+        },
+        {
+          "fonte": "TCE-ES portal transparência",
+          "url": "https://www.tcees.tc.br/portal-da-transparencia/",
+          "data_consulta": "2026-12-08",
+          "situacao": "fonte_inacessivel_ou_sigilo",
+          "achado": "HTTP 503 no momento da consulta."
+        }
+      ],
+      "procedimento_publico_identificado": null,
+      "conclusao": "Confirmada a existência da orientação TCE-ES sobre FRDC, mas não foi localizado procedimento MPES/TJES/TCE com vínculo confirmado à conciliação específica das contas e créditos de dezembro/2025 do FMS Colatina. Não tratar a lacuna GAMPES/TCE como inexistência.",
+      "informacao_complementar_a_procedimento_identificado": false,
+      "observacoes": "O dossiê é de conciliação contábil/finalidade; eventual complementaridade só caberia a procedimento que já trate da mesma fonte/contas/período."
+    },
+    {
+      "id": "rio-doce-empenho-0001325-2026",
+      "titulo": "Mapdata · diferença entre valores registrados",
+      "identificadores_do_dossie": {
+        "empenho": "0001325/2026",
+        "liquidacao": "0004112/2026",
+        "ordem_pagamento": "0006182/2026",
+        "credor": "Mapdata",
+        "valores": {"cidades_pago": 13472.0, "portaltp_ordem": 12825.34, "diferenca": 646.66},
+        "competencia": "2026-08"
+      },
+      "termos_buscados": [
+        "0001325/2026",
+        "00001325/2026",
+        "Mapdata Colatina",
+        "0006182/2026",
+        "0004112/2026",
+        "Mapdata empenho Saúde Colatina"
+      ],
+      "fontes_verificadas": [
+        {
+          "fonte": "PortalTP json_pagamentos ago/2026",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_pagamentos?ano=2026&mes=08",
+          "data_consulta": "2026-12-08",
+          "situacao": "localizado_com_vinculo_confirmado",
+          "achado": "Pagamento em 2026-08-13, empenho 0001325/2026, liquidação 0004112/2026, favorecido MAPDATA-TECNOLOGIA,INFORMATICA E COMERCIO LTDA (CNPJ 66.582.784/0001-11), valor 12825.34 — confirma o lado PortalTP do dossiê."
+        },
+        {
+          "fonte": "DIMPES pesquisa pública",
+          "url": "https://dimpes.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "Sem hit para 'Mapdata Colatina'."
+        },
+        {
+          "fonte": "DJEN / comunicaapi",
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "Sem processo judicial público localizado sobre a diferença Mapdata."
+        },
+        {
+          "fonte": "MPES Consultas Públicas / elastic",
+          "url": "https://consultaspublicas.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "fonte_inacessivel_ou_sigilo",
+          "achado": "reCAPTCHA; elastic 502."
+        }
+      ],
+      "procedimento_publico_identificado": null,
+      "conclusao": "O registro de pagamento PortalTP do empenho 0001325/2026 foi confirmado; não há procedimento MPES/TJES público com vínculo confirmado à divergência de valores. Trata-se de apontamento documental, sem duplicidade pública demonstrada.",
+      "informacao_complementar_a_procedimento_identificado": false,
+      "observacoes": "Há também contrato Mapdata 000025/2025 (processo 000075/2025) no PortalTP, de objeto distinto (licenças Autodesk), útil só como contexto de fornecedor."
+    },
+    {
+      "id": "cgm-semus-auditoria-025-2023-hmsj",
+      "titulo": "Hospital Maternidade São José · prestação de contas",
+      "identificadores_do_dossie": {
+        "relatorio_auditoria": "025/2023",
+        "processo_municipal": "3.000/2024",
+        "convenio": "Convênio nº 22/2022",
+        "partes": ["Município/SEMUS", "Fundação Social Rural de Colatina", "Hospital Maternidade São José"],
+        "objeto": "Prestação de contas e monitoramento do convênio (item 2.7)",
+        "periodo_exame": "2022-09 a 2024-01"
+      },
+      "termos_buscados": [
+        "025/2023",
+        "3.000/2024",
+        "3000/2024",
+        "Convênio 22/2022 Colatina",
+        "Hospital Maternidade São José Colatina",
+        "Fundação Social Rural Colatina prestação de contas",
+        "Auditoria 025/2023 MPES"
+      ],
+      "fontes_verificadas": [
+        {
+          "fonte": "PDF público CGM Auditoria 025/2023 (citado no dossiê)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/56/1a13ee7303ded4d6a225b865edf89878.pdf",
+          "data_consulta": "2026-12-08",
+          "situacao": "localizado_com_vinculo_confirmado",
+          "achado": "Documento municipal de auditoria existente na origem pública do dossiê; não é procedimento MPES."
+        },
+        {
+          "fonte": "DIMPES pesquisa pública",
+          "url": "https://dimpes.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "Sem hit para o hospital/convênio nos termos testados."
+        },
+        {
+          "fonte": "DJEN / comunicaapi",
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "Busca 'Hospital Maternidade São José Colatina' retornou comunicações de outras comarcas/sem vínculo ao Convênio 22/2022."
+        },
+        {
+          "fonte": "Notícia CAOPS/MPES visita técnica ao HMSJ",
+          "url": "https://kdroge.com/caops-realiza-visita-tecnica-na-casa-da-gestante-bebe-e-puerpera-do-hospital-e-maternidade-sao-jose/",
+          "data_consulta": "2026-12-08",
+          "situacao": "possivel_vinculo",
+          "achado": "Visita técnica CAOPS (dez/2024) à Casa da Gestante no HMSJ para modelo de implantação em outro hospital; objeto distinto da prestação de contas do Convênio 22/2022."
+        },
+        {
+          "fonte": "MPES Consultas Públicas / elastic",
+          "url": "https://consultaspublicas.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "fonte_inacessivel_ou_sigilo",
+          "achado": "reCAPTCHA; elastic 502."
+        }
+      ],
+      "procedimento_publico_identificado": null,
+      "conclusao": "O relatório CGM 025/2023 é público, mas não foi localizado IC/ACP/TCE com vínculo confirmado ao mesmo objeto de prestação de contas do Convênio 22/2022. A visita CAOPS ao HMSJ é possível contexto institucional, sem identidade de objeto.",
+      "informacao_complementar_a_procedimento_identificado": false,
+      "observacoes": null
+    },
+    {
+      "id": "cgm-tcees-mpes-tjes-santa-casa-hospital-dilo-2021-2025",
+      "titulo": "Hospital Dilo Binda · uso de imóvel público por terceiros",
+      "identificadores_do_dossie": {
+        "acp_tjes": "5007967-96.2025.8.08.0014",
+        "ic_mpes": "2021.0013.5186-08",
+        "tce_es": ["00377/2021-9", "000402/2021 (citado no cabeçalho do relatório CGM 2021)"],
+        "cgm": ["Inspeção Extraordinária 001/2021", "Processo 017894/2025", "Ofício 289/2025 PGM"],
+        "partes": [
+          "MPES",
+          "Município de Colatina",
+          "Sociedade Provedora da Santa Casa de Misericórdia de Colatina",
+          "Clínica Nefrológica de Colatina",
+          "DILAB",
+          "Lanchonete Gildo Pereira"
+        ],
+        "objeto": "Doação/cessão do imóvel do Hospital Dilo Binda e uso por terceiros"
+      },
+      "termos_buscados": [
+        "5007967-96.2025.8.08.0014",
+        "50079679620258080014",
+        "2021.0013.5186-08",
+        "2021.0013.5186",
+        "00377/2021-9",
+        "000402/2021",
+        "Dilo Binda",
+        "Santa Casa de Misericórdia de Colatina",
+        "017894/2025",
+        "Lei 7.169/2023",
+        "Lei 7.344/2025",
+        "Lei 7.345/2025",
+        "Lei 7.346/2025"
+      ],
+      "fontes_verificadas": [
+        {
+          "fonte": "DJEN — ACP 5007967-96.2025.8.08.0014",
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?numeroProcesso=5007967-96.2025.8.08.0014",
+          "data_consulta": "2026-12-08",
+          "situacao": "localizado_com_vinculo_confirmado",
+          "achado": "4 comunicações TJES na Vara da Fazenda Pública de Colatina. Sentença (disponibilizada 2025-11-28; proferida 2025-11-26) homologa transação parcial (Leis 7.344, 7.345 e 7.346/2025), extingue com resolução de mérito os pedidos obrigacionais sobre doação/regularização de uso, exclui o Município do prosseguimento e determina continuidade apenas para perdas e danos e dano moral coletivo; cita ainda necessidade de citação da Lanchonete Gildo Pereira. Comunicações de 2026-05-08 registram citação/intimação da Lanchonete com referência a Sentença ID 83822480. Link exemplo sentença: https://pje.tjes.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=25112615582126900000079241729"
+        },
+        {
+          "fonte": "CGM Colatina — Relatório de Fiscalização 2021 (PDF integral)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/56/22b9c3cf4832f5d61cb6d38a952854da.pdf",
+          "data_consulta": "2026-12-08",
+          "situacao": "localizado_com_vinculo_confirmado",
+          "achado": "Relatório cita expressamente IC MPES 2021.0013.5186-08 e Notícia de Irregularidade TCE-ES 00377/2021-9; o cabeçalho do mesmo PDF também registra origem 'Notícia de Irregularidade 000402/2021 TCEES', havendo inconsistência interna de numeração TCE no próprio documento."
+        },
+        {
+          "fonte": "CGM Colatina — Inspeção 2025 Processo 017894/2025",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/56/290c271dc7c8625001433dea99770942.pdf",
+          "data_consulta": "2026-12-08",
+          "situacao": "localizado_com_vinculo_confirmado",
+          "achado": "Inspeção in loco no imóvel do Hospital Dilo Binda a pedido do Ofício 289/2025 PGM, no bojo da ACP 5007967-96.2025.8.08.0014, registrando continuidade de uso por Clínica Nefrológica, Dilab e Lanchonete Gildo Pereira."
+        },
+        {
+          "fonte": "DIMPES pesquisa pública GraphQL",
+          "url": "https://dimpes.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "Buscas por IC 2021.0013.5186-08, ACP 5007967-96.2025.8.08.0014, 'Dilo Binda' e 'Santa Casa de Misericórdia de Colatina' retornaram vazio/nulo no índice público testado."
+        },
+        {
+          "fonte": "MPES Consultas Públicas",
+          "url": "https://consultaspublicas.mpes.mp.br/",
+          "data_consulta": "2026-12-08",
+          "situacao": "fonte_inacessivel_ou_sigilo",
+          "achado": "Consulta de autos exige reCAPTCHA; não foi possível confirmar andamento/desfecho atual do IC 2021.0013.5186-08 no GAMPES."
+        },
+        {
+          "fonte": "MPES elastic público",
+          "url": "https://elastic.mpes.mp.br/public/ws/",
+          "data_consulta": "2026-12-08",
+          "situacao": "fonte_inacessivel_ou_sigilo",
+          "achado": "HTTP 502."
+        },
+        {
+          "fonte": "TCE-ES busca no site",
+          "url": "https://www.tcees.tc.br/?s=00377%2F2021-9",
+          "data_consulta": "2026-12-08",
+          "situacao": "nenhum_resultado_publico_localizado",
+          "achado": "0 resultados para 00377/2021-9 e para 000402/2021 na busca do site. Portal da Transparência TCE-ES HTTP 503. Assim, a Notícia de Irregularidade permanece apenas citada no PDF da CGM, sem confirmação independente no portal TCE nesta consulta."
+        },
+        {
+          "fonte": "PortalTP Colatina — Notificações MPES (categoria documentos id=132)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/documentos.aspx?id=132",
+          "data_consulta": "2026-12-08",
+          "situacao": "possivel_vinculo",
+          "achado": "Há notificações recomendatórias MPES de 2020–2021 publicadas (ex.: GAMPES 2021.0002.1293-43 e 2021.0002.1294-56), distintas do IC 2021.0013.5186-08."
+        },
+        {
+          "fonte": "Cobertura jornalística convergente com a sentença DJEN",
+          "url": "https://colatinaemacao.com.br/2025/11/28/gestao-da-santa-casa-no-hospital-dilo-binda/",
+          "data_consulta": "2026-12-08",
+          "situacao": "localizado_com_vinculo_confirmado",
+          "achado": "Reportagens de 2025-07-17 e 2025-11-28 descrevem liminar, audiência e homologação/acordo; alinhadas à sentença DJEN quanto à extinção parcial e persistência dos pedidos pecuniários."
+        }
+      ],
+      "procedimento_publico_identificado": {
+        "tipo": "Ação Civil Pública",
+        "numero": "5007967-96.2025.8.08.0014",
+        "orgao": "TJES — Colatina Vara da Fazenda Pública Estadual, Municipal, de Registros Públicos e Meio Ambiente",
+        "autor_publico": "MPES (com Município de Colatina também no polo ativo conforme comunicações DJEN)",
+        "ajuizamento_informado_na_sentenca": "2025-07-09",
+        "desfecho_publico_conhecido": {
+          "liminar": "2025-07-16 — suspensão dos efeitos da doação (Lei 7.169/2023) e medidas cautelares sobre posse/uso por terceiros",
+          "sentenca_parcial": "2025-11-26 (DJEN 2025-11-28) — homologação da transação/ajuste de conduta; extinção com resolução de mérito dos pedidos obrigacionais; prosseguimento para perdas e danos e dano moral coletivo",
+          "tramitacao_posterior": "2026-05-08 — citação/intimação da Lanchonete Gildo Pereira ainda em curso segundo DJEN"
+        },
+        "alcance": "Objeto obrigacional da doação/regularização do uso do imóvel foi resolvido por transação e leis municipais 7.344/2025, 7.345/2025 e 7.346/2025; permanecem pedidos indenizatórios. A sentença fundamenta-se também no Relatório de Inspeção Extraordinária nº 001/2021 da CGM.",
+        "ic_mpes_relacionado": {
+          "numero": "2021.0013.5186-08",
+          "status_nesta_consulta": "citado em fonte municipal oficial (CGM 2021), sem confirmação de andamento/desfecho no GAMPES/DIMPES nesta rodada",
+          "classificacao": "possivel_vinculo"
+        },
+        "tce_relacionado": {
+          "numeros_citados": ["00377/2021-9", "000402/2021"],
+          "status_nesta_consulta": "apenas citação no PDF CGM; sem confirmação independente no portal TCE",
+          "classificacao": "possivel_vinculo"
+        }
+      },
+      "conclusao": "Duplicidade/identidade de objeto confirmada em relação à ACP TJES 5007967-96.2025.8.08.0014: o dossiê trata do mesmo imóvel/terceiros e já se apresenta como informação a procedimento existente. O IC 2021.0013.5186-08 tem vínculo documental via CGM 2021, mas seu desfecho público atual ficou inacessível (GAMPES/elastic). TCE 00377/2021-9 (e a variante 000402/2021 do cabeçalho CGM) não foi confirmado independentemente. Desfecho judicial público: extinção parcial em 26/11/2025 com continuidade dos pedidos pecuniários; comunicações DJEN de 08/05/2026 indicam tramitação ainda aberta quanto à Lanchonete.",
+      "informacao_complementar_a_procedimento_identificado": true,
+      "fatos_novos_e_juntada": {
+        "demonstravel_publicamente": true,
+        "detalhe": "A inspeção CGM 2025 (017894/2025 / Ofício 289/2025 PGM) foi produzida no bojo da própria ACP e documenta a continuidade do uso por terceiros. A sentença DJEN de 26/11/2025 cita explicitamente o relatório CGM 001/2021 e o ajuste legal de outubro/2025, mas não transcreve/individualiza o PDF da inspeção 2025. Diante do prosseguimento para perdas e danos/dano moral coletivo, os dois relatórios CGM (2021 e 2025) e eventuais elementos posteriores à transação podem ser informação complementar ao ramo indenizatório ainda aberto; não se comprovou, só com as fontes abertas desta consulta, a juntada integral do relatório de 2025 aos autos."
+      },
+      "observacoes": "O dossiê já está corretamente enquadrado em mpes.html como 'Informação para processo existente'. Qualquer novo envio deve referenciar a ACP e, se cabível, o IC citado, sem tratar a lacuna de consulta GAMPES como arquivamento ou inexistência do IC."
+    }
+  ]
+}

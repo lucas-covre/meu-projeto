@@ -1,0 +1,2053 @@
+{
+  "meta": {
+    "gerado_em": "2026-12-08T14:13:37Z",
+    "tarefa": "Revisar lacunas fora da trilha Samarco: 13 parciais revisao-compras.json + candidatos mobiliário cruzamentos.json",
+    "restricoes": "Somente fontes públicas; sem contato/login/protocolo/uso de nome; não edita painel nem outros arquivos",
+    "schema": "casos[{id,resultado,lacunas,fontes,conferencias}]",
+    "n_casos": 14,
+    "principio": "Prioriza provas reais; preserva contraevidências; lacunas restantes com tentativas e motivos"
+  },
+  "casos": [
+    {
+      "id": "diretas-grupo-942163c550e8",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "DROGARIA EXODOS LTDA",
+        "imputa_irregularidade": false,
+        "atos_confirmados_por_identificador": [
+          {
+            "processo": "000765/2026",
+            "dispensa_portaltp": "000002/2026",
+            "ug_portaltp": "FUNDO MUNICIPAL DE SAUDE",
+            "pncp": {
+              "pncp": "14578805000121-1-000001/2026",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2026/1",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/1/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2026/1/itens",
+              "n_itens": 9,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "DIOVAN 160MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 2520.0
+                },
+                {
+                  "item": 2,
+                  "descricao": "ZANIDIP 10MG",
+                  "fornecedor": "DULCINEA DE CARLI BERGAMINI",
+                  "cnpj_cpf": "28535011000195",
+                  "valor_total": 3564.0
+                },
+                {
+                  "item": 3,
+                  "descricao": "SELOZOK 50 MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 400.8
+                },
+                {
+                  "item": 4,
+                  "descricao": "DIOVAN HCT 160 / 12,5 MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 1360.8
+                },
+                {
+                  "item": 5,
+                  "descricao": "GALVUS MET 50/850 MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 1260.0
+                },
+                {
+                  "item": 6,
+                  "descricao": "TYLEX 30MG",
+                  "fornecedor": "DULCINEA DE CARLI BERGAMINI",
+                  "cnpj_cpf": "28535011000195",
+                  "valor_total": 831.6
+                },
+                {
+                  "item": 7,
+                  "descricao": "MEDICAMENTO A BASE DE CANABIDIOL 79,14 MG/ML",
+                  "fornecedor": "DULCINEA DE CARLI BERGAMINI",
+                  "cnpj_cpf": "28535011000195",
+                  "valor_total": 2724.0
+                },
+                {
+                  "item": 8,
+                  "descricao": "LANCETA ACCU-CHEK SOFTCLIX",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 225.0
+                },
+                {
+                  "item": 9,
+                  "descricao": "AGULHA (STERILE NEEDLE)",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 500.0
+                }
+              ]
+            },
+            "nota": "Homologação PNCP inclui DROGARIA EXODOS LTDA (36421550000121) e outros fornecedores por item."
+          },
+          {
+            "processo": "022504/2026",
+            "dispensa_portaltp": "000017/2026",
+            "ug_portaltp": "FUNDO MUNICIPAL DE SAUDE",
+            "pncp": {
+              "pncp": "14578805000121-1-000022/2026",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2026/22",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/22/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2026/22/itens",
+              "n_itens": 10,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "DIOVAN 160MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 3276.0
+                },
+                {
+                  "item": 2,
+                  "descricao": "ZANIDIP 10MG",
+                  "fornecedor": "DULCINEA DE CARLI BERGAMINI",
+                  "cnpj_cpf": "28535011000195",
+                  "valor_total": 4806.0
+                },
+                {
+                  "item": 3,
+                  "descricao": "SELOZOK 50 MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 900.0
+                },
+                {
+                  "item": 4,
+                  "descricao": "DIOVAN HCT 160 / 12,5 MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 1638.0
+                },
+                {
+                  "item": 5,
+                  "descricao": "GALVUS MET 50/850 MG",
+                  "fornecedor": "DULCINEA DE CARLI BERGAMINI",
+                  "cnpj_cpf": "28535011000195",
+                  "valor_total": 1202.88
+                },
+                {
+                  "item": 6,
+                  "descricao": "TYLEX 30MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 2304.0
+                },
+                {
+                  "item": 7,
+                  "descricao": "ZIRVIT - PLUS",
+                  "fornecedor": "DULCINEA DE CARLI BERGAMINI",
+                  "cnpj_cpf": "28535011000195",
+                  "valor_total": 878.4
+                },
+                {
+                  "item": 8,
+                  "descricao": "MEDICAMENTO A BASE DE CANABIDIOL 79,14 MG/ML",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 2700.0
+                },
+                {
+                  "item": 9,
+                  "descricao": "LANCETA ACCU-CHEK SOFTCLIX",
+                  "fornecedor": "DULCINEA DE CARLI BERGAMINI",
+                  "cnpj_cpf": "28535011000195",
+                  "valor_total": 356.4
+                },
+                {
+                  "item": 10,
+                  "descricao": "SERTRALINA 50 MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 180.0
+                }
+              ]
+            },
+            "nota": "PDF genérico 'DECISÃO ADMINISTRATIVA' em 14578805000121/2026/22; processo 022504/2026 confirmado no texto; Exodos homologado em vários itens."
+          }
+        ],
+        "contraevidencias": [
+          {
+            "processo": "007377/2026",
+            "dispensa_portaltp": "000019/2026",
+            "ug_portaltp": "PREFEITURA MUNICIPAL DE COLATINA",
+            "pncp": "27165729000174-1-000047/2026",
+            "url_pub": "https://pncp.gov.br/app/editais/27165729000174/2026/47",
+            "fornecedor_real": "COLATINA EQUIPAMENTOS DE COMBATE A INCENDIO LTDA - ME",
+            "cnpj": "29187710000154",
+            "objeto_real": "Recarga/manutenção de extintores (Centro de Ciências) — não é Exodos."
+          },
+          {
+            "processo": "017572/2026",
+            "dispensa_portaltp": "000002/2026",
+            "ug_portaltp": "FUNDO MUNICIPAL DE SAUDE",
+            "pncp": "14578805000121-1-000012/2026",
+            "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2026/12",
+            "fornecedor_real": "CONSELHO NACIONAL DE SECRETARIAS MUNICIPAIS DE SAUDE",
+            "objeto_real": "Inscrições CONASEMS (inexigibilidade Art. 74 III-f) — não é Exodos."
+          }
+        ],
+        "sintese": "Dois atos FMS do grupo ligam-se de fato à Exodos via PNCP /resultados (000765 e 022504). Dois outros números do achado são contraevidência (extintores Pref; CONASEMS). Concentração do rótulo Exodos no achado mistura atos de outros fornecedores/UGs; sem imputar irregularidade."
+      },
+      "lacunas": [
+        "Autos judiciais individuais citados nas decisões de demanda judicial não estão publicados na íntegra no PNCP/PortalTP.",
+        "Planilhas/anexos completos de pesquisa de preços além da Decisão Administrativa nem sempre acompanham o PDF único publicado.",
+        "Soma Art. 75 II por exercício/UG/natureza ainda depende de filtrar apenas atos realmente da Exodos (excluir 007377 e 017572)."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 000765/2026",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/1"
+        },
+        {
+          "titulo": "PNCP 022504/2026",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/22"
+        },
+        {
+          "titulo": "PNCP 007377/2026 (contraevidência Pref)",
+          "url": "https://pncp.gov.br/app/editais/27165729000174/2026/47"
+        },
+        {
+          "titulo": "PNCP 017572/2026 CONASEMS",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/12"
+        },
+        {
+          "titulo": "PortalTP dispensas",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Resolver PNCP por identificador de processo no título/texto do arquivo",
+          "resultado": "000765→2026/1 (título 765-2026); 022504→2026/22 (texto do PDF); 017572→2026/12 (texto); 007377→Pref 2026/47 (título 7377-2026)."
+        },
+        {
+          "acao": "Ler /itens e /resultados",
+          "resultado": "Exodos confirmada em 000765 e 022504; Pref 007377 = Colatina Extintores; 017572 = CONASEMS."
+        },
+        {
+          "acao": "Preservar contraevidência de mismatch UG/fornecedor",
+          "resultado": "Número de dispensa repetido entre Pref e FMS não prova o mesmo fornecedor."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-072c44652d01",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "FENIXMED COMERCIAL LTDA",
+        "imputa_irregularidade": false,
+        "atos_confirmados_por_identificador": [
+          {
+            "processo": "003014/2026",
+            "dispensa_portaltp": "000006/2026",
+            "pncp": {
+              "pncp": "14578805000121-1-000007/2026",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2026/7",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/7/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2026/7/itens",
+              "n_itens": 1,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "MICROSCOPIO ELETRONICO DIGITAL DE BANCADA",
+                  "fornecedor": "FENIXMED COMERCIAL LTDA",
+                  "cnpj_cpf": "14595915000100",
+                  "valor_total": 1160.0
+                }
+              ]
+            },
+            "nota": "FENIXMED COMERCIAL LTDA (14595915000100) homologada — Ovitrampas."
+          },
+          {
+            "processo": "003623/2026",
+            "dispensa_portaltp": "000003/2026",
+            "pncp": {
+              "pncp": "14578805000121-1-000004/2026",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2026/4",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/4/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2026/4/itens",
+              "n_itens": 10,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "COMADRE HOSPITALAR INOX",
+                  "fornecedor": "FENIXMED COMERCIAL LTDA",
+                  "cnpj_cpf": "14595915000100",
+                  "valor_total": 968.0
+                },
+                {
+                  "item": 2,
+                  "descricao": "ELETRODO DESCARTAVEL PARA MONITORACAO CARDIACA",
+                  "fornecedor": "MAX-MEDICAL COMERCIO DE PRODUTOS MEDICOS HOSPITALARES LTDA",
+                  "cnpj_cpf": "10460674000122",
+                  "valor_total": 5200.0
+                },
+                {
+                  "item": 3,
+                  "descricao": "EQUIPO MACROGOTAS ESTERIL",
+                  "fornecedor": "REDALMUS COMERCIAL LTDA",
+                  "cnpj_cpf": "27347244000100",
+                  "valor_total": 4250.0
+                },
+                {
+                  "item": 4,
+                  "descricao": "EQUIPO MACROGOTAS FOTOSSENSIVEL",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 3250.0
+                },
+                {
+                  "item": 5,
+                  "descricao": "FIXADOR DE TUBO ENDOTRAQUEAL",
+                  "fornecedor": "GLOBO PRODUTOS HOSPITALARES LTDA",
+                  "cnpj_cpf": "04636972000128",
+                  "valor_total": 495.0
+                },
+                {
+                  "item": 6,
+                  "descricao": "FLUXOMETRO 0-15 LPM FEMEA PARA OXIGENIO",
+                  "fornecedor": "FENIXMED COMERCIAL LTDA",
+                  "cnpj_cpf": "14595915000100",
+                  "valor_total": 643.6
+                },
+                {
+                  "item": 7,
+                  "descricao": "MANOMETRO DE AR COMPRIMIDO",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 300.0
+                },
+                {
+                  "item": 8,
+                  "descricao": "MANOMETRO DE OXIGENIO",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 2512.56
+                },
+                {
+                  "item": 9,
+                  "descricao": "MASCARA DE OXIGENIO ALTA CONCENTRACAO COM RESERVATORIO ADULTO",
+                  "fornecedor": "REDALMUS COMERCIAL LTDA",
+                  "cnpj_cpf": "27347244000100",
+                  "valor_total": 379.5
+                },
+                {
+                  "item": 10,
+                  "descricao": "MASCARA DE OXIGENIO ALTA CONCENTRACAO COM RESERVATORIO INFANTIL",
+                  "fornecedor": "REDALMUS COMERCIAL LTDA",
+                  "cnpj_cpf": "27347244000100",
+                  "valor_total": 37.95
+                }
+              ]
+            },
+            "nota": "FENIXMED entre vencedores por item (materiais PAM); há outros fornecedores no mesmo ato."
+          }
+        ],
+        "contraevidencias": [
+          {
+            "processo": "019151/2026",
+            "dispensa_portaltp": "000036/2026",
+            "ug": "PREFEITURA",
+            "pncp": "27165729000174-1-000106/2026",
+            "url_pub": "https://pncp.gov.br/app/editais/27165729000174/2026/106",
+            "fornecedor_real": "MARCOS GASPARINI SELVATICI LTDA",
+            "objeto_real": "Manutenção corretiva ar-condicionado sede Pref (Art. 75 VIII) — não Fenixmed."
+          },
+          {
+            "processo": "012416/2026",
+            "dispensa_portaltp": "000023/2026",
+            "ug": "PREFEITURA / Esporte e Lazer",
+            "pncp": "27165729000174-1-000074/2026",
+            "url_pub": "https://pncp.gov.br/app/editais/27165729000174/2026/74",
+            "fornecedor_real": "NOROESTE EXTINTORES E SERVICOS LTDA - ME",
+            "objeto_real": "Iluminação de emergência/estádio ADEMC — não Fenixmed."
+          }
+        ],
+        "observacao_evidencia_cruzamentos": "A URL de evidência pncp .../2026/46 no achado corresponde ao processo 032623/2026 (bobinas ECG, dispensa 000036/2026 FMS), não aos atos Pref 019151/012416.",
+        "sintese": "Fenixmed confirmada só nos atos FMS 003014 e 003623. Atos Pref do grupo são contraevidência. Art. 75 VIII do Pref não entra na soma do teto II. Sem imputar irregularidade."
+      },
+      "lacunas": [
+        "Decisão integral e anexos de pesquisa de preços dos atos Fenixmed FMS além do PDF único.",
+        "Recalcular concentração excluindo Pref 019151 e 012416."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 003014/2026",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/7"
+        },
+        {
+          "titulo": "PNCP 003623/2026",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/4"
+        },
+        {
+          "titulo": "PNCP 019151/2026 Pref",
+          "url": "https://pncp.gov.br/app/editais/27165729000174/2026/106"
+        },
+        {
+          "titulo": "PNCP 012416/2026 Pref",
+          "url": "https://pncp.gov.br/app/editais/27165729000174/2026/74"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Amarração por processo no título/PDF",
+          "resultado": "3014-2026; 3623-2026; Pref 19151-2026; Pref PDF proc 12416/2026."
+        },
+        {
+          "acao": "/resultados",
+          "resultado": "Fenixmed em 003014/003623; Pref com fornecedores distintos."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-77ca65d04329",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "BRUNETTIS FARMAS LTDA ME",
+        "imputa_irregularidade": false,
+        "atos_confirmados_por_identificador": [
+          {
+            "processo": "003187/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000004/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/4",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/4/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/4/itens",
+              "n_itens": 2,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "NUTRICAL D",
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 554.4
+                },
+                {
+                  "item": 2,
+                  "descricao": "LACTULOSE 667 MG/ML FRASCO COM 120 ML",
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 1619.1
+                }
+              ]
+            },
+            "nota": "Brunettis homologada (Nutrical D; Lactulose)."
+          },
+          {
+            "processo": "008237/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000009/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/9",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/9/itens",
+              "n_itens": 2,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "NIFEDIPINO 20MG",
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 262.8
+                },
+                {
+                  "item": 2,
+                  "descricao": "MEDICAMENTO A BASE DE CANABIDIOL 79,14 MG/ML",
+                  "fornecedor": "DROGARIA PAI & FILHO LTDA - EPP",
+                  "cnpj_cpf": "39407358000179",
+                  "valor_total": 2478.0
+                }
+              ]
+            },
+            "nota": "Brunettis em Nifedipino; outro item a Drogaria Pai & Filho (Canabidiol)."
+          },
+          {
+            "processo": "012885/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000018/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/18",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/18/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/18/itens",
+              "n_itens": 4,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "DIOVAN 160MG",
+                  "fornecedor": "BRUNETTIS FARMA LTDA",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 3487.12
+                },
+                {
+                  "item": 2,
+                  "descricao": "ZANIDIP 10MG",
+                  "fornecedor": "BRUNETTIS FARMA LTDA",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 4989.6
+                },
+                {
+                  "item": 3,
+                  "descricao": "DIOVAN HCT 160 / 12,5 MG",
+                  "fornecedor": "BRUNETTIS FARMA LTDA",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 1892.8
+                },
+                {
+                  "item": 4,
+                  "descricao": "GALVUS MET 50/850 MG",
+                  "fornecedor": "ADRIENE CAMATTA",
+                  "cnpj_cpf": "06279991000170",
+                  "valor_total": 1764.0
+                }
+              ]
+            },
+            "nota": "Brunettis Farma em anti-hipertensivos; 1 item Adriene Camatta — ato do par 89d9, não da dupla 003187/027823."
+          }
+        ],
+        "contraevidencias": [
+          {
+            "processo": "027823/2024",
+            "pncp": {
+              "pncp": "14578805000121-1-000034/2024",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2024/34",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2024/34/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2024/34/itens",
+              "n_itens": 1,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "LANCETA ACCU-CHEK SOFTCLIX",
+                  "fornecedor": "DROGARIA SANTA URSULA LTDA ME",
+                  "cnpj_cpf": "39402763000102",
+                  "valor_total": 396.0
+                }
+              ]
+            },
+            "fornecedor_real": "DROGARIA SANTA URSULA LTDA ME",
+            "cnpj": "39402763000102",
+            "objeto_real": "Lanceta Accu-Chek Softclix — não Brunettis.",
+            "nota": "Confirma exclusão já apontada na auditoria_vinculo_pncp."
+          },
+          {
+            "processo": "022271/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000030/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/30",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/30/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/30/itens",
+              "n_itens": 4,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "ITRACONAZOL 100 MG",
+                  "fornecedor": "DIMEVA DISTRIBUIDORA E IMPORTADORA LTDA",
+                  "cnpj_cpf": "76386283000113",
+                  "valor_total": 2128.0
+                },
+                {
+                  "item": 3,
+                  "descricao": "ACEPROMAZINA 10MG/ML",
+                  "fornecedor": "CASA DAS RAÇÕES LTDA",
+                  "cnpj_cpf": "05006318000101",
+                  "valor_total": 101.0
+                },
+                {
+                  "item": 4,
+                  "descricao": "SELAMECTINA 6%",
+                  "fornecedor": "CASA DAS RAÇÕES LTDA",
+                  "cnpj_cpf": "05006318000101",
+                  "valor_total": 345.0
+                }
+              ]
+            },
+            "fornecedor_real": "DIMEVA / CASA DAS RAÇÕES (itens UVZ)",
+            "nota": "Número 000022/2025 do achado Brunettis amarra a UVZ veterinária, não Brunettis."
+          },
+          {
+            "processo": "009193/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000033/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/33",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/33/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/33/itens",
+              "n_itens": 1,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "LOCACAO DE IMOVEL PARA FUNCIONAMENTO DO PONTO DE APOIO DO BAIRRO MARIA ORTIZ",
+                  "fornecedor": "NILDO DE SOUSA SANTOS",
+                  "cnpj_cpf": "02258209781",
+                  "valor_total": 20040.0
+                }
+              ]
+            },
+            "fornecedor_real": "NILDO DE SOUSA SANTOS",
+            "nota": "Mesmo número de dispensa 000006/2025, processo distinto (inexigibilidade)."
+          },
+          {
+            "processo": "006520/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000002/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/2",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/2/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/2/itens",
+              "n_itens": 1,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "CONTRATACAO DE ATRACAO MUSICAL",
+                  "fornecedor": "BRENO TARDIN SANTANA 14714405756",
+                  "cnpj_cpf": "44905398000180",
+                  "valor_total": 600.0
+                }
+              ]
+            },
+            "fornecedor_real": "BRENO TARDIN SANTANA",
+            "nota": "Mesmo número 000001/2025, inexigibilidade distinta."
+          }
+        ],
+        "sintese": "Brunettis comprovada em 003187 e parcialmente em 008237/012885. 027823/2024 permanece contraevidência (Santa Úrsula). Outros atos com mesmo número de dispensa são processos/fornecedores distintos. Sem imputar irregularidade."
+      },
+      "lacunas": [
+        "Autos judiciais individuais das demandas de medicamentos não publicados.",
+        "Recalcular concentração Brunettis sem 027823/2024, 022271/2025, 009193/2025 e 006520/2025."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 003187/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/4"
+        },
+        {
+          "titulo": "PNCP 008237/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/9"
+        },
+        {
+          "titulo": "PNCP 027823/2024 Santa Úrsula",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2024/34"
+        },
+        {
+          "titulo": "PNCP 022271/2025 UVZ",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/30"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Identificador exato no título do arquivo",
+          "resultado": "3187-2025; 8237-2025; 27823-2024; decisao_processo_022271_2025."
+        },
+        {
+          "acao": "/resultados item a item",
+          "resultado": "Fornecedores reais obtidos; Santa Úrsula e UVZ preservados como contraevidência."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-4750f968db37",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+        "imputa_irregularidade": false,
+        "atos_confirmados_por_identificador": [
+          {
+            "processo": "010379/2026",
+            "pncp": {
+              "pncp": "14578805000121-1-000011/2026",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2026/11",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/11/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2026/11/itens",
+              "n_itens": 3,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "(CIM) CONTRATACAO DE EMPRESA PARA PRESTACAO DE SERVICOS MEDICOS A NIVEL AMBULATORIAL E HOSPITALAR",
+                  "fornecedor": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+                  "cnpj_cpf": "02236721000120",
+                  "valor_total": 2000000.0
+                },
+                {
+                  "item": 2,
+                  "descricao": "(CIM) CONTRATACAO DE EMPRESA PARA PRESTACAO DE SERVICOS MEDICOS A NIVEL AMBULATORIAL E HOSPITALAR",
+                  "fornecedor": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+                  "cnpj_cpf": "02236721000120",
+                  "valor_total": 3000000.0
+                },
+                {
+                  "item": 3,
+                  "descricao": "(CIM) CONTRATACAO DE EMPRESA PARA PRESTACAO DE SERVICOS MEDICOS A NIVEL AMBULATORIAL E HOSPITALAR",
+                  "fornecedor": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+                  "cnpj_cpf": "02236721000120",
+                  "valor_total": 3000000.0
+                }
+              ]
+            }
+          },
+          {
+            "processo": "012372/2026",
+            "pncp": {
+              "pncp": "14578805000121-1-000010/2026",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2026/10",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/10/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2026/10/itens",
+              "n_itens": 4,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "(ATA CIM) CONTRATACAO DE EMPRESA PARA PRESTACAO DE SERVICOS MEDICOS",
+                  "fornecedor": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+                  "cnpj_cpf": "02236721000120",
+                  "valor_total": 399999.99
+                },
+                {
+                  "item": 2,
+                  "descricao": "(ATA CIM) CONTRATACAO DE EMPRESA PARA PRESTACAO DE SERVICOS MEDICOS",
+                  "fornecedor": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+                  "cnpj_cpf": "02236721000120",
+                  "valor_total": 1846000.01
+                },
+                {
+                  "item": 3,
+                  "descricao": "(ATA CIM) CONTRATACAO DE EMPRESA PARA PRESTACAO DE SERVICOS MEDICOS",
+                  "fornecedor": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+                  "cnpj_cpf": "02236721000120",
+                  "valor_total": 2474000.0
+                },
+                {
+                  "item": 4,
+                  "descricao": "(ATA CIM) CONTRATACAO DE EMPRESA PARA PRESTACAO DE SERVICOS MEDICOS",
+                  "fornecedor": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+                  "cnpj_cpf": "02236721000120",
+                  "valor_total": 1254999.99
+                }
+              ]
+            }
+          },
+          {
+            "processo": "004851/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000006/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/6",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/6/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/6/itens",
+              "n_itens": 1,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "(CIM) CONTRATACAO DE EMPRESA PARA PRESTACAO DE SERVICOS MEDICOS A NIVEL AMBULATORIAL E HOSPITALAR",
+                  "fornecedor": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+                  "cnpj_cpf": "02236721000120",
+                  "valor_total": 10000000.0
+                }
+              ]
+            }
+          }
+        ],
+        "sintese": "Três atos Art. 75 XI confirmados no PNCP com fornecedor CIM Noroeste. Hipótese autônoma de consórcio afasta soma automática ao teto do Art. 75 II. Sem imputar irregularidade."
+      },
+      "lacunas": [
+        "Contratos de programa/prestação de contas discriminada do CIM e atestes de execução física não estão nos PDFs de decisão do PNCP.",
+        "Comprovantes bancários de repasse FMS→CIM não publicados nestas fontes."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 010379/2026",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/11"
+        },
+        {
+          "titulo": "PNCP 012372/2026",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/10"
+        },
+        {
+          "titulo": "PNCP 004851/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/6"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Título de arquivo com processo",
+          "resultado": "decisao_proc_10379_2026; decisao_proc_12372_2026; 4851-2025."
+        },
+        {
+          "acao": "/resultados",
+          "resultado": "CIM Noroeste em todos os itens homologados consultados."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-940da24813f8",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "REOVEIRA BRASIL HEALTHCARE LTDA",
+        "imputa_irregularidade": false,
+        "contraevidencias": [
+          {
+            "processo": "003320/2026",
+            "dispensa_portaltp": "000016/2026",
+            "pncp": "27165729000174-1-000088/2026",
+            "url_pub": "https://pncp.gov.br/app/editais/27165729000174/2026/88",
+            "origem": "Secretaria Municipal de Educação",
+            "assunto": "Aquisição de aventais destinados às cozinheiras",
+            "fornecedor_real": "NERO COMERCIO E SERVICOS LTDA",
+            "nota": "Aventais Educação — não Reoveira."
+          },
+          {
+            "processo": "007874/2026",
+            "dispensa_portaltp": "000022/2026",
+            "pncp": "27165729000174-1-000143/2026",
+            "url_pub": "https://pncp.gov.br/app/editais/27165729000174/2026/143",
+            "origem": "Secretaria Municipal de Assistência Social",
+            "assunto": "Aquisição de materiais para premiação",
+            "fornecedor_real": "FAZ DE CONTA BRINQUEDOS LTDA",
+            "nota": "Materiais de premiação Assistência Social — não Reoveira."
+          }
+        ],
+        "ato_reoveira_localizado_fora_da_lista_do_achado": {
+          "processo": "027840/2026",
+          "dispensa": "000022/2026",
+          "pncp_seq": "14578805000121/2026/35",
+          "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2026/35",
+          "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/35/arquivos/1",
+          "nota": "PDF da evidência do cruzamentos menciona Reoveira; processo 27840/2026 (FMS), distinto de 007874/2026 Pref. Homologação item a item deste seq não foi reconstituída nesta passagem além da leitura do PDF."
+        },
+        "sintese": "Os dois processos do achado (003320 e 007874) são contraevidência Pref de outras secretarias. Há ato FMS com menção a Reoveira (027840/2026 / PNCP 2026/35), mas não é o processo listado no achado. Sem imputar irregularidade."
+      },
+      "lacunas": [
+        "Mapear /resultados completos de 027840/2026 (PNCP 2026/35) e de eventuais outros atos Reoveira por CNPJ.",
+        "Os processos 003320/2026 e 007874/2026 não servem como prova de concentração Reoveira."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 003320/2026 Pref Educação",
+          "url": "https://pncp.gov.br/app/editais/27165729000174/2026/88"
+        },
+        {
+          "titulo": "PNCP 007874/2026 Pref Assistência",
+          "url": "https://pncp.gov.br/app/editais/27165729000174/2026/143"
+        },
+        {
+          "titulo": "PNCP 027840/2026 FMS (Reoveira no PDF)",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/35"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Busca Pref por processo no PDF",
+          "resultado": "3320/2026→seq 88; 7874/2026→seq 143."
+        },
+        {
+          "acao": "Leitura do PDF da URL de evidência 2026/35",
+          "resultado": "Processo 27840/2026, dispensa 22/2026, menciona Reoveira — não amarra 007874/003320."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-b3fd5c7308a2",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "GLOBO PRODUTOS HOSPITALARES LTDA",
+        "imputa_irregularidade": false,
+        "atos_confirmados_por_identificador": [
+          {
+            "processo": "014071/2026",
+            "dispensa_portaltp": "000011/2026",
+            "pncp": {
+              "pncp": "14578805000121-1-000013/2026",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2026/13",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/13/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2026/13/itens",
+              "n_itens": 10,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "GAZE NAO ESTERIL",
+                  "fornecedor": "GLOBO PRODUTOS HOSPITALARES LTDA",
+                  "cnpj_cpf": "04636972000128",
+                  "valor_total": 282.0
+                },
+                {
+                  "item": 2,
+                  "descricao": "GAZE ESTERIL",
+                  "fornecedor": "GLOBO PRODUTOS HOSPITALARES LTDA",
+                  "cnpj_cpf": "04636972000128",
+                  "valor_total": 108.0
+                },
+                {
+                  "item": 3,
+                  "descricao": "SERINGA DE 60 ML",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 720.0
+                },
+                {
+                  "item": 4,
+                  "descricao": "ALCOOL EM GEL 70 INPM",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 240.0
+                },
+                {
+                  "item": 5,
+                  "descricao": "ALCOOL 70%",
+                  "fornecedor": "GLOBO PRODUTOS HOSPITALARES LTDA",
+                  "cnpj_cpf": "04636972000128",
+                  "valor_total": 106.8
+                },
+                {
+                  "item": 6,
+                  "descricao": "CLOREXIDINA 1%",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 384.0
+                },
+                {
+                  "item": 7,
+                  "descricao": "POMADA BARREIRA",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 768.0
+                },
+                {
+                  "item": 8,
+                  "descricao": "POMADA PARA  ASSADURA",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 360.0
+                },
+                {
+                  "item": 10,
+                  "descricao": "FIXADOR DE TRAQUEOSTOMIA 35CM",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 3600.0
+                }
+              ]
+            },
+            "nota": "Globo (04636972000128) homologada em itens; também há itens Exodos no mesmo ato (Art. 75 VIII / demanda judicial no PortalTP)."
+          }
+        ],
+        "contraevidencias": [
+          {
+            "processo": "009757/2026",
+            "dispensa_portaltp": "000020/2026",
+            "pncp": "27165729000174-1-000075/2026",
+            "url_pub": "https://pncp.gov.br/app/editais/27165729000174/2026/75",
+            "origem": "Secretaria Municipal de Administração",
+            "assunto": "Aquisição por dispensa de licitação de plaquetas de patrimônio",
+            "fornecedor_real": "DANILO LIMA DOS REIS",
+            "nota": "Plaquetas de patrimônio (SEMAD) — não Globo."
+          }
+        ],
+        "observacao_evidencia": "URL evidência .../2026/28 = processo 027093/2026 (dispensa 000020/2026 FMS, insumos judiciais); PDF menciona Globo/Fenix/Exodos — processo distinto de 009757 Pref.",
+        "sintese": "Globo confirmada em 014071/2026. O ato Pref 009757/2026 é contraevidência. Sem imputar irregularidade."
+      },
+      "lacunas": [
+        "Anexos judiciais e pesquisa de preços além da Decisão.",
+        "Conferir se 027093/2026 deve integrar o grupo Globo no lugar de 009757/2026."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 014071/2026",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/13"
+        },
+        {
+          "titulo": "PNCP 009757/2026 Pref",
+          "url": "https://pncp.gov.br/app/editais/27165729000174/2026/75"
+        },
+        {
+          "titulo": "PNCP 027093/2026 (evidência cruzamentos)",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/28"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "PDF FMS genérico 2026/13",
+          "resultado": "Texto contém processo 014071/2026; /resultados traz Globo."
+        },
+        {
+          "acao": "PDF Pref 2026/75",
+          "resultado": "Processo 9757/2026, plaquetas SEMAD, Danilo Lima dos Reis."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-37e91d444495",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "CLINICA DE VACINAS E PEDIATRIA DE COLATINA LTDA",
+        "imputa_irregularidade": false,
+        "atos_confirmados_por_identificador": [
+          {
+            "processo": "020625/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000027/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/27",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/27/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/27/itens",
+              "n_itens": 3,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "VACINA CONTRA HERPES-ZOSTER",
+                  "fornecedor": "CLINICA DE VACINAS E PEDIATRIA DE COLATINA LTDA",
+                  "cnpj_cpf": "11520424000101",
+                  "valor_total": 1880.0
+                },
+                {
+                  "item": 2,
+                  "descricao": "VACINA MENINGOCOCICA B",
+                  "fornecedor": "CLINICA DE VACINAS E PEDIATRIA DE COLATINA LTDA",
+                  "cnpj_cpf": "11520424000101",
+                  "valor_total": 745.0
+                },
+                {
+                  "item": 3,
+                  "descricao": "VACINA CONTRA O VIRUS SINCICIAL RESPIRATORIO",
+                  "fornecedor": "CLINICA DE VACINAS E PEDIATRIA DE COLATINA LTDA",
+                  "cnpj_cpf": "11520424000101",
+                  "valor_total": 1690.0
+                }
+              ]
+            }
+          },
+          {
+            "processo": "009495/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000019/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/19",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/19/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/19/itens",
+              "n_itens": 1,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "VACINA CONTRA HERPES-ZOSTER",
+                  "fornecedor": "CLINICA DE VACINAS E PEDIATRIA DE COLATINA LTDA",
+                  "cnpj_cpf": "11520424000101",
+                  "valor_total": 1880.0
+                }
+              ]
+            }
+          }
+        ],
+        "sintese": "Ambos os atos FMS confirmados no PNCP com a Clínica de Vacinas como fornecedor homologado. Sem imputar irregularidade."
+      },
+      "lacunas": [
+        "Justificativa de preço/razão da escolha além do PDF de decisão (se houver anexos não publicados).",
+        "Verificar se objetos são da mesma natureza para eventual soma Art. 75 II no exercício 2025."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 020625/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/27"
+        },
+        {
+          "titulo": "PNCP 009495/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/19"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Título arquivo",
+          "resultado": "decisao_processo_020625_2025; 9495_2025."
+        },
+        {
+          "acao": "/resultados",
+          "resultado": "Clínica de Vacinas em todos os itens homologados consultados."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-1a839bc6fb7b",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "CONSELHO NACIONAL DE SECRETARIAS MUNICIPAIS DE SAUDE",
+        "imputa_irregularidade": false,
+        "atos_confirmados_por_identificador": [
+          {
+            "processo": "017572/2026",
+            "pncp": {
+              "pncp": "14578805000121-1-000012/2026",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2026/12",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/12/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2026/12/itens",
+              "n_itens": 1,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "INSCRIÇÃO",
+                  "fornecedor": "CONSELHO NACIONAL DE SECRETARIAS MUNICIPAIS DE SAUDE",
+                  "cnpj_cpf": "33484825000188",
+                  "valor_total": 800.0
+                }
+              ]
+            },
+            "nota": "CONASEMS homologado (inexigibilidade)."
+          },
+          {
+            "processo": "010719/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000012/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/12",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/12/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/12/itens",
+              "n_itens": 1,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "INSCRIÇÃO",
+                  "fornecedor": "CONSELHO NACIONAL DE SECRETARIAS MUNICIPAIS DE SAUDE",
+                  "cnpj_cpf": "33484825000188",
+                  "valor_total": 1200.0
+                }
+              ]
+            },
+            "nota": "CONASEMS homologado."
+          }
+        ],
+        "contraevidencias": [
+          {
+            "processo": "000765/2026",
+            "pncp": {
+              "pncp": "14578805000121-1-000001/2026",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2026/1",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/1/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2026/1/itens",
+              "n_itens": 9,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "DIOVAN 160MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 2520.0
+                },
+                {
+                  "item": 2,
+                  "descricao": "ZANIDIP 10MG",
+                  "fornecedor": "DULCINEA DE CARLI BERGAMINI",
+                  "cnpj_cpf": "28535011000195",
+                  "valor_total": 3564.0
+                },
+                {
+                  "item": 3,
+                  "descricao": "SELOZOK 50 MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 400.8
+                },
+                {
+                  "item": 4,
+                  "descricao": "DIOVAN HCT 160 / 12,5 MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 1360.8
+                },
+                {
+                  "item": 5,
+                  "descricao": "GALVUS MET 50/850 MG",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 1260.0
+                },
+                {
+                  "item": 6,
+                  "descricao": "TYLEX 30MG",
+                  "fornecedor": "DULCINEA DE CARLI BERGAMINI",
+                  "cnpj_cpf": "28535011000195",
+                  "valor_total": 831.6
+                },
+                {
+                  "item": 7,
+                  "descricao": "MEDICAMENTO A BASE DE CANABIDIOL 79,14 MG/ML",
+                  "fornecedor": "DULCINEA DE CARLI BERGAMINI",
+                  "cnpj_cpf": "28535011000195",
+                  "valor_total": 2724.0
+                },
+                {
+                  "item": 8,
+                  "descricao": "LANCETA ACCU-CHEK SOFTCLIX",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 225.0
+                },
+                {
+                  "item": 9,
+                  "descricao": "AGULHA (STERILE NEEDLE)",
+                  "fornecedor": "DROGARIA EXODOS LTDA",
+                  "cnpj_cpf": "36421550000121",
+                  "valor_total": 500.0
+                }
+              ]
+            },
+            "nota": "Mesmo número de dispensa 000002/2026 no PortalTP, mas processo/fornecedor = medicamentos/Exodos — não CONASEMS."
+          },
+          {
+            "processo": "002805/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000001/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/1",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/1/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/1/itens",
+              "n_itens": 1,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "VIDEOELETROENCEFALOGRAMA CV REGISTRO PROLONGADO",
+                  "fornecedor": "NEURAD CLINICA MEDICA LTDA",
+                  "cnpj_cpf": "44201589000161",
+                  "valor_total": 2200.0
+                }
+              ]
+            },
+            "fornecedor_real": "NEURAD CLINICA MEDICA LTDA",
+            "nota": "Mesmo número 000003/2025, fornecedor distinto."
+          }
+        ],
+        "sintese": "CONASEMS confirmado em 017572/2026 e 010719/2025 (Art. 74 III-f). Outros atos com mesmo número de dispensa são processos diferentes. Sem imputar irregularidade."
+      },
+      "lacunas": [
+        "Documentos de inexigibilidade (credenciamento/exclusividade) além da decisão resumida.",
+        "Deduplicar lista do achado que repetia processos sem número de dispensa."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 017572/2026",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/12"
+        },
+        {
+          "titulo": "PNCP 010719/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/12"
+        },
+        {
+          "titulo": "PNCP 000765/2026 (mesmo nº dispensa, outro processo)",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/1"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Texto/título PDF",
+          "resultado": "017572 em 2026/12; 10719-2025; 2805-2025 = Neurad."
+        },
+        {
+          "acao": "/resultados",
+          "resultado": "CONASEMS só nos processos corretos."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-5123bd7c3cea",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "Siconcard Admninistradora e Serviços LTDA",
+        "imputa_irregularidade": false,
+        "contraevidencias": [
+          {
+            "processo": "008237/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000009/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/9",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/9/itens",
+              "n_itens": 2,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "NIFEDIPINO 20MG",
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 262.8
+                },
+                {
+                  "item": 2,
+                  "descricao": "MEDICAMENTO A BASE DE CANABIDIOL 79,14 MG/ML",
+                  "fornecedor": "DROGARIA PAI & FILHO LTDA - EPP",
+                  "cnpj_cpf": "39407358000179",
+                  "valor_total": 2478.0
+                }
+              ]
+            },
+            "fornecedores_reais": [
+              "BRUNETTIS FARMAS LTDA ME",
+              "DROGARIA PAI & FILHO LTDA - EPP"
+            ],
+            "nota": "Único número de evidência do grupo (000006/2025) amarra a medicamentos/Brunettis, não Siconcard."
+          },
+          {
+            "processo": "009193/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000033/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/33",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/33/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/33/itens",
+              "n_itens": 1,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "LOCACAO DE IMOVEL PARA FUNCIONAMENTO DO PONTO DE APOIO DO BAIRRO MARIA ORTIZ",
+                  "fornecedor": "NILDO DE SOUSA SANTOS",
+                  "cnpj_cpf": "02258209781",
+                  "valor_total": 20040.0
+                }
+              ]
+            },
+            "fornecedor_real": "NILDO DE SOUSA SANTOS",
+            "nota": "Mesmo número de dispensa, inexigibilidade distinta."
+          }
+        ],
+        "sintese": "Não foi localizado, entre os atos do achado, homologação PNCP em nome de Siconcard. Os processos amarrados são de outros fornecedores (contraevidência). Sem imputar irregularidade."
+      },
+      "lacunas": [
+        "Localizar atos/contratos reais da Siconcard por CNPJ em PNCP/PortalTP (empenhos/contratos) fora da lista errada de dispensas.",
+        "Corrigir o vínculo do achado que usou 000006/2025."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 008237/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/9"
+        },
+        {
+          "titulo": "PNCP 009193/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/33"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Conferir /resultados dos processos do achado",
+          "resultado": "Nenhum retorna Siconcard."
+        },
+        {
+          "acao": "Tentativa limitada ao escopo dos IDs do achado",
+          "resultado": "Busca ampliada por CNPJ Siconcard fora destes IDs permanece aberta."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-3113807b728f",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "MED CENTER COMERCIAL LTDA",
+        "imputa_irregularidade": false,
+        "atos_confirmados_por_identificador": [
+          {
+            "processo": "013986/2025",
+            "dispensa_portaltp": "000014/2025",
+            "base_legal_portaltp": "Art. 75 VIII",
+            "pncp": {
+              "pncp": "14578805000121-1-000021/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/21",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/21/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/21/itens",
+              "n_itens": 10,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "ACIDO TRANEXAMICO 50MG/ML",
+                  "fornecedor": "MED CENTER COMERCIAL LTDA",
+                  "cnpj_cpf": "00874929000140",
+                  "valor_total": 23280.0
+                },
+                {
+                  "item": 2,
+                  "descricao": "ADENOSINA",
+                  "fornecedor": "COFARMINAS COMERCIO DE PRODUTOS FARMACEUTICOS LTDA",
+                  "cnpj_cpf": "02537890000109",
+                  "valor_total": 6060.0
+                },
+                {
+                  "item": 3,
+                  "descricao": "ADRENALINA 1MG/ML INJETAVEL",
+                  "fornecedor": "COFARMINAS COMERCIO DE PRODUTOS FARMACEUTICOS LTDA",
+                  "cnpj_cpf": "02537890000109",
+                  "valor_total": 2064.0
+                },
+                {
+                  "item": 4,
+                  "descricao": "AGUA DESTILADA 10ML",
+                  "fornecedor": "PROMEFARMA MEDICAMENTOS E PRODUTOS HOSPITALARES  LTDA",
+                  "cnpj_cpf": "81706251000198",
+                  "valor_total": 70200.0
+                },
+                {
+                  "item": 5,
+                  "descricao": "AGUA DESTILADA 250ML",
+                  "fornecedor": "PROMEFARMA MEDICAMENTOS E PRODUTOS HOSPITALARES  LTDA",
+                  "cnpj_cpf": "81706251000198",
+                  "valor_total": 11640.0
+                },
+                {
+                  "item": 6,
+                  "descricao": "AGUA DESTILADA 500ML",
+                  "fornecedor": "HEALTH DISTRIBUIDORA DE MEDICAMENTOS LTDA",
+                  "cnpj_cpf": "35472743000149",
+                  "valor_total": 6912.0
+                },
+                {
+                  "item": 7,
+                  "descricao": "AMINOFILINA 24MG/ML",
+                  "fornecedor": "COFARMINAS COMERCIO DE PRODUTOS FARMACEUTICOS LTDA",
+                  "cnpj_cpf": "02537890000109",
+                  "valor_total": 1356.0
+                },
+                {
+                  "item": 8,
+                  "descricao": "AMIODARONA 50MG/ML AMPOLA 3ML",
+                  "fornecedor": "INOVAMED HOSPITALAR LTDA",
+                  "cnpj_cpf": "12889035000293",
+                  "valor_total": 3540.0
+                },
+                {
+                  "item": 9,
+                  "descricao": "AMIODARONA, CLORIDRATO 200MG",
+                  "fornecedor": "COFARMINAS COMERCIO DE PRODUTOS FARMACEUTICOS LTDA",
+                  "cnpj_cpf": "02537890000109",
+                  "valor_total": 666.0
+                },
+                {
+                  "item": 10,
+                  "descricao": "ANLODIPINO, BESILATO 5 MG",
+                  "fornecedor": "HOSPIDROGAS COMERCIO DE PRODUTOS HOSPITALARES LTDA",
+                  "cnpj_cpf": "35997345000146",
+                  "valor_total": 90.0
+                }
+              ]
+            },
+            "nota": "Med Center homologada em item(ns); ato plurifornecedor de grande valor (emergencial). Outros itens a Cofarminas, Promefarma, etc."
+          }
+        ],
+        "sintese": "Ato único do grupo confirmado (013986/2025 / PNCP 2025/21). Art. 75 VIII afasta soma automática ao teto II. Sem imputar irregularidade."
+      },
+      "lacunas": [
+        "Memorial de emergência e autos que fundamentam o VIII além da Decisão.",
+        "Discriminação completa de todos os itens/fornecedores (n_itens PNCP=10 na amostra; ato pode ter mais)."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 013986/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/21"
+        },
+        {
+          "titulo": "PortalTP dispensas",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Título arquivo 13986-2025",
+          "resultado": "Amarração exata ao processo."
+        },
+        {
+          "acao": "/resultados",
+          "resultado": "Med Center presente; ato compartilha itens com outros laboratórios/distribuidoras."
+        }
+      ]
+    },
+    {
+      "id": "diretas-par-7c944851ed99",
+      "resultado": {
+        "status": "parcial",
+        "imputa_irregularidade": false,
+        "par": [
+          {
+            "processo": "023373/2025",
+            "dispensa": "000023/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000032/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/32",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/32/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/32/itens",
+              "n_itens": 2,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "FRALDA GERIATRICA DESCARTAVEL TAMANHO P/M",
+                  "fornecedor": "ADRIENE CAMATTA",
+                  "cnpj_cpf": "06279991000170",
+                  "valor_total": 10224.0
+                }
+              ]
+            },
+            "item": "FRALDA GERIATRICA DESCARTAVEL TAMANHO P/M",
+            "fornecedor": "ADRIENE CAMATTA",
+            "cnpj": "06279991000170",
+            "valor_total": 10224.0
+          },
+          {
+            "processo": "025897/2025",
+            "dispensa": "000024/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000031/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/31",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/31/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/31/itens",
+              "n_itens": 1,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "FRALDA GERIATRICA DESCARTAVEL TAMANHO XG BIGFRAL DERMA PLUS",
+                  "fornecedor": "BARRA COMERCIO DE EQUIPAMENTOS EIRELI",
+                  "cnpj_cpf": "14966026000101",
+                  "valor_total": 9398.4
+                }
+              ]
+            },
+            "item": "FRALDA GERIATRICA DESCARTAVEL TAMANHO XG BIGFRAL DERMA PLUS",
+            "fornecedor": "BARRA COMERCIO DE EQUIPAMENTOS EIRELI",
+            "cnpj": "14966026000101",
+            "valor_total": 9398.4
+          }
+        ],
+        "sintese": "Amarração PNCP 2025/32 e 2025/31 confirmada; fornecedores e tamanhos/itens distintos. Objetos judiciais semelhantes sob Art. 75 II não provam fracionamento por si. Sem imputar irregularidade."
+      },
+      "lacunas": [
+        "Inteiro teor das decisões judiciais individuais que originaram cada demanda.",
+        "Anexos de pesquisa de preços/razão da escolha além da Decisão Administrativa de uma página."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 023373/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/32"
+        },
+        {
+          "titulo": "PNCP 025897/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/31"
+        },
+        {
+          "titulo": "PNCP arquivo 25897",
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/31/arquivos/1"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Identificador no título",
+          "resultado": "decisao_processo_023373_2025; decisao_processo_25897_2025 — corrige troca 31/32."
+        },
+        {
+          "acao": "/itens/resultados",
+          "resultado": "Fornecedores e itens distintos confirmados."
+        },
+        {
+          "acao": "Leitura PDF 025897",
+          "resultado": "Assunto aquisição de fraldas; processo 25897/2025."
+        }
+      ]
+    },
+    {
+      "id": "diretas-par-89d9ea6f6326",
+      "resultado": {
+        "status": "parcial",
+        "imputa_irregularidade": false,
+        "par": [
+          {
+            "processo": "012885/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000018/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/18",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/18/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/18/itens",
+              "n_itens": 4,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "DIOVAN 160MG",
+                  "fornecedor": "BRUNETTIS FARMA LTDA",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 3487.12
+                },
+                {
+                  "item": 2,
+                  "descricao": "ZANIDIP 10MG",
+                  "fornecedor": "BRUNETTIS FARMA LTDA",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 4989.6
+                },
+                {
+                  "item": 3,
+                  "descricao": "DIOVAN HCT 160 / 12,5 MG",
+                  "fornecedor": "BRUNETTIS FARMA LTDA",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 1892.8
+                },
+                {
+                  "item": 4,
+                  "descricao": "GALVUS MET 50/850 MG",
+                  "fornecedor": "ADRIENE CAMATTA",
+                  "cnpj_cpf": "06279991000170",
+                  "valor_total": 1764.0
+                }
+              ]
+            },
+            "nota": "Art.75 II; Brunettis Farma + Adriene; anti-hipertensivos/antidiabético."
+          },
+          {
+            "processo": "008237/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000009/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/9",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/9/itens",
+              "n_itens": 2,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "NIFEDIPINO 20MG",
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 262.8
+                },
+                {
+                  "item": 2,
+                  "descricao": "MEDICAMENTO A BASE DE CANABIDIOL 79,14 MG/ML",
+                  "fornecedor": "DROGARIA PAI & FILHO LTDA - EPP",
+                  "cnpj_cpf": "39407358000179",
+                  "valor_total": 2478.0
+                }
+              ]
+            },
+            "nota": "Art.75 II; Brunettis + Pai & Filho; Nifedipino e Canabidiol."
+          }
+        ],
+        "contraevidencia_uso_indevido": "Estes anexos NÃO provam a dupla Brunettis 003187/2025 ↔ 027823/2024 (já falsificados na auditoria anterior; 027823 = Santa Úrsula).",
+        "sintese": "Identificadores e itens confirmados; autoridades/objetos distintos no par. Sem prova de fracionamento. Sem imputar irregularidade."
+      },
+      "lacunas": [
+        "Autos judiciais individuais não publicados.",
+        "Razão da escolha/pesquisa de preços além da Decisão ainda não extraídas de anexos adicionais (se existirem fora do arquivo 1)."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 012885/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/18"
+        },
+        {
+          "titulo": "PNCP 008237/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/9"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Releitura /resultados",
+          "resultado": "Itens e fornecedores distintos entre os dois atos."
+        },
+        {
+          "acao": "Preservar exclusão como prova da dupla 003187/027823",
+          "resultado": "Mantida."
+        }
+      ]
+    },
+    {
+      "id": "diretas-par-0982a3bc7b3f",
+      "resultado": {
+        "status": "parcial",
+        "imputa_irregularidade": false,
+        "par": [
+          {
+            "processo": "022271/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000030/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/30",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/30/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/30/itens",
+              "n_itens": 4,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "ITRACONAZOL 100 MG",
+                  "fornecedor": "DIMEVA DISTRIBUIDORA E IMPORTADORA LTDA",
+                  "cnpj_cpf": "76386283000113",
+                  "valor_total": 2128.0
+                },
+                {
+                  "item": 3,
+                  "descricao": "ACEPROMAZINA 10MG/ML",
+                  "fornecedor": "CASA DAS RAÇÕES LTDA",
+                  "cnpj_cpf": "05006318000101",
+                  "valor_total": 101.0
+                },
+                {
+                  "item": 4,
+                  "descricao": "SELAMECTINA 6%",
+                  "fornecedor": "CASA DAS RAÇÕES LTDA",
+                  "cnpj_cpf": "05006318000101",
+                  "valor_total": 345.0
+                }
+              ]
+            },
+            "nota": "Itens UVZ: Itraconazol (DIMEVA); Acepromazina/Selamectina (Casa das Rações)."
+          },
+          {
+            "processo": "004993/2025",
+            "pncp": {
+              "pncp": "14578805000121-1-000011/2025",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/11",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/11/arquivos/1",
+              "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/11/itens",
+              "n_itens": 10,
+              "homologados": [
+                {
+                  "item": 1,
+                  "descricao": "ITRACONAZOL 100 MG",
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 7500.0
+                },
+                {
+                  "item": 2,
+                  "descricao": "DOXICICLINA 100 MG",
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 360.0
+                },
+                {
+                  "item": 3,
+                  "descricao": "DOXICICLINA 200MG",
+                  "fornecedor": "EMPORIO ANIMAL AGROVETERINARIA LTDA",
+                  "cnpj_cpf": "44229179000129",
+                  "valor_total": 560.0
+                },
+                {
+                  "item": 4,
+                  "descricao": "IVERMECTINA 3 MG",
+                  "fornecedor": "MERCEARIA GOBETTI LTDA EPP",
+                  "cnpj_cpf": "27504505000140",
+                  "valor_total": 279.2
+                },
+                {
+                  "item": 5,
+                  "descricao": "ANTIPARASITARIO AFOXOLANER 28,3MG",
+                  "fornecedor": "CASA DAS RAÇÕES LTDA",
+                  "cnpj_cpf": "05006318000101",
+                  "valor_total": 997.5
+                },
+                {
+                  "item": 6,
+                  "descricao": "CEFTRIAXONA 1 G",
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 290.0
+                },
+                {
+                  "item": 7,
+                  "descricao": "SHAMPOO A BASE DE MICONAZOL E GLUCONATO DE CLOREXIDINA",
+                  "fornecedor": "MEDCAO SOLUCOES VETERINARIAS LTDA",
+                  "cnpj_cpf": "58975942000175",
+                  "valor_total": 1500.0
+                },
+                {
+                  "item": 8,
+                  "descricao": "PREGABALINA 75 MG",
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj_cpf": "10950966000143",
+                  "valor_total": 171.0
+                },
+                {
+                  "item": 9,
+                  "descricao": "DOXICICLINA 50 MG",
+                  "fornecedor": "EMPORIO ANIMAL AGROVETERINARIA LTDA",
+                  "cnpj_cpf": "44229179000129",
+                  "valor_total": 298.2
+                }
+              ]
+            },
+            "nota": "Itens mistos veterinários/humanos; Brunettis e outros (Emporio Animal, Casa das Rações, Medcao, etc.)."
+          }
+        ],
+        "contraevidencia": {
+          "processo": "022254/2025",
+          "pncp": {
+            "pncp": "14578805000121-1-000026/2025",
+            "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/26",
+            "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/26/arquivos/1",
+            "url_itens": "https://pncp.gov.br/api/pncp/v1/orgaos/14578805000121/compras/2025/26/itens",
+            "n_itens": 1,
+            "homologados": [
+              {
+                "item": 1,
+                "descricao": "INSCRIÇÃO",
+                "fornecedor": "INSTITUTO NEGOCIOS PUBLICOS DO BRASIL - ESTUDOS E PESQUISAS NA ADMINISTRACAO PUBLICA - INP - LTDA",
+                "cnpj_cpf": "10498974000281",
+                "valor_total": 12360.0
+              }
+            ]
+          },
+          "nota": "Mesmo número de dispensa 000005/2025, inexigibilidade INP — não integra o par UVZ."
+        },
+        "sintese": "Itens homologados confirmados item a item para 022271 e 004993; fornecedores distintos. Sem fracionamento comprovado. Sem imputar irregularidade."
+      },
+      "lacunas": [
+        "PDF 022271 teve extração textual fraca nesta passagem (arquivo possivelmente image-heavy); metadado/título e /resultados sustentam a amarração.",
+        "Autos que justificam demanda UVZ/judicial além da Decisão."
+      ],
+      "fontes": [
+        {
+          "titulo": "PNCP 022271/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/30"
+        },
+        {
+          "titulo": "PNCP 004993/2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/11"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Título/identificador",
+          "resultado": "decisao_processo_022271_2025; 4993-2025."
+        },
+        {
+          "acao": "/itens/resultados 022271",
+          "resultado": "DIMEVA e Casa das Rações — lacuna de itens homologados do par preenchida."
+        }
+      ]
+    },
+    {
+      "id": "pista-mobiliario-2021-2024",
+      "resultado": {
+        "status": "parcial",
+        "imputa_irregularidade": false,
+        "origem": "cruzamentos.json#/pista_mobiliario_2021_2024",
+        "candidatos_revisitados": {
+          "n_atas_portal_tp": 65,
+          "processos_chave": [
+            "013032/2021",
+            "014883/2022",
+            "010434/2024",
+            "014334/2025",
+            "025351/2024",
+            "002308/2026"
+          ],
+          "arp_fms_elevoni": {
+            "ata": "000090/2025",
+            "processo": "014334/2025",
+            "fornecedor": "ELEVONI COMERCIO E ASSESSORIA HOSPITALAR EIRELI",
+            "cnpj": "31010395000137",
+            "valor": 447691.47,
+            "url_portal": "https://colatina-es.portaltp.com.br/consultas/compras/atas.aspx",
+            "pncp_ata_localizada": false,
+            "tentativa_pncp": "Busca /api/search atas+editais+contratos orgaos 13376/75976 por 014334/Elevoni/mobiliario permanente: 0 hits com identificador do processo."
+          }
+        },
+        "documentos_publicos_novos_ou_reexaminados": [
+          {
+            "tipo": "edital_pncp",
+            "controle": "27165729000174-1-000176/2024",
+            "url": "https://pncp.gov.br/app/editais/27165729000174/2024/176",
+            "objeto": "Registro de preços eletrodomésticos/eletrônicos/mobiliários (Administração Municipal)",
+            "arquivos": "10 arquivos; Edital PE 037-2024_compressed.pdf sem texto extraível (provável scan) — processo 010434/2024 não lido no OCR.",
+            "lista_ubs_beneficiarias_no_texto": "não extraída (PDF sem camada de texto)"
+          },
+          {
+            "tipo": "edital_pncp",
+            "controle": "27165729000174-1-000142/2024",
+            "url": "https://pncp.gov.br/app/editais/27165729000174/2024/142",
+            "objeto": "Mobiliário/eletroeletrônicos Centro de Ciências (não é pista SEMUS/UBS)",
+            "nota": "Contraevidência de escopo: destino Centro de Ciências/SECTI, não rede de UBS."
+          },
+          {
+            "tipo": "edital_pncp",
+            "controle": "27165729000174-1-000120/2026",
+            "url": "https://pncp.gov.br/app/editais/27165729000174/2026/120",
+            "processo_no_pdf": "010314/2026",
+            "objeto": "Nova ARP eletrodomésticos/eletrônicos 2026 (processo distinto dos candidatos 2021-2024)"
+          },
+          {
+            "tipo": "materiais_entradas_portaltp",
+            "url_padrao": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_materiais_entradas?ano={YYYY}&mes={MM}",
+            "achado": "98 entradas FMS/Almoxarifado-Saúde ligadas a fornecedores de mobiliário das ARPs (ex.: ARTFLEX 20 NFs; Vitoflex; Gil Móveis; Office Mais; Safe Business).",
+            "destino_logistico": "Todas as 98 entradas filtradas creditam almoxarifado 'ALMOXARIFADO - SAUDE' — compatível com entrega logística central, não prova de desvio de destino final.",
+            "amostras": [
+              {
+                "ano": "2021",
+                "mes": "03 - Marco",
+                "unidade_gestora": "FUNDO MUNICIPAL DE SAUDE",
+                "almoxarifado": "ALMOXARIFADO - SAUDE",
+                "nota_fiscal": "3539",
+                "data_entrada": "2021-03-24T00:00:00",
+                "tipo": "Entrada Por Aquisicao/Compra (Padrao)",
+                "documento_favorecido": "04.008.524/0001-80",
+                "nome_favorecido": "ARTFLEX MOVEIS ESCOLARES LTDA",
+                "categoria": "MATERIAIS PERMANENTES",
+                "valor": 2409.0
+              },
+              {
+                "ano": "2021",
+                "mes": "03 - Marco",
+                "unidade_gestora": "FUNDO MUNICIPAL DE SAUDE",
+                "almoxarifado": "ALMOXARIFADO - SAUDE",
+                "nota_fiscal": "3540",
+                "data_entrada": "2021-03-25T00:00:00",
+                "tipo": "Entrada Por Aquisicao/Compra (Padrao)",
+                "documento_favorecido": "04.008.524/0001-80",
+                "nome_favorecido": "ARTFLEX MOVEIS ESCOLARES LTDA",
+                "categoria": "MATERIAL DE CONSUMO",
+                "valor": 560.0
+              },
+              {
+                "ano": "2021",
+                "mes": "05 - Maio",
+                "unidade_gestora": "FUNDO MUNICIPAL DE SAUDE",
+                "almoxarifado": "ALMOXARIFADO - SAUDE",
+                "nota_fiscal": "2858",
+                "data_entrada": "2021-05-17T00:00:00",
+                "tipo": "Entrada Por Aquisicao/Compra (Padrao)",
+                "documento_favorecido": "04.912.965/0001-01",
+                "nome_favorecido": "INTEGRAL COMERCIAL FORNECEDORA LTDA",
+                "categoria": "MATERIAIS DE CONSTRUCAO",
+                "valor": 325.0
+              },
+              {
+                "ano": "2021",
+                "mes": "05 - Maio",
+                "unidade_gestora": "FUNDO MUNICIPAL DE SAUDE",
+                "almoxarifado": "ALMOXARIFADO - SAUDE",
+                "nota_fiscal": "2857",
+                "data_entrada": "2021-05-17T00:00:00",
+                "tipo": "Entrada Por Aquisicao/Compra (Padrao)",
+                "documento_favorecido": "04.912.965/0001-01",
+                "nome_favorecido": "INTEGRAL COMERCIAL FORNECEDORA LTDA",
+                "categoria": "MATERIAIS DE CONSTRUCAO",
+                "valor": 142.5
+              },
+              {
+                "ano": "2021",
+                "mes": "05 - Maio",
+                "unidade_gestora": "FUNDO MUNICIPAL DE SAUDE",
+                "almoxarifado": "ALMOXARIFADO - SAUDE",
+                "nota_fiscal": "2884",
+                "data_entrada": "2021-05-18T00:00:00",
+                "tipo": "Entrada Por Aquisicao/Compra (Padrao)",
+                "documento_favorecido": "04.912.965/0001-01",
+                "nome_favorecido": "INTEGRAL COMERCIAL FORNECEDORA LTDA",
+                "categoria": "MATERIAIS DE CONSTRUCAO",
+                "valor": 66618.9
+              },
+              {
+                "ano": "2021",
+                "mes": "05 - Maio",
+                "unidade_gestora": "FUNDO MUNICIPAL DE SAUDE",
+                "almoxarifado": "ALMOXARIFADO - SAUDE",
+                "nota_fiscal": "3749",
+                "data_entrada": "2021-05-20T00:00:00",
+                "tipo": "Entrada Por Aquisicao/Compra (Padrao)",
+                "documento_favorecido": "36.408.854/0001-59",
+                "nome_favorecido": "RESFRIE - REFRIGERACAO ELETROMAQUINAS LTDA",
+                "categoria": "MATERIAL DE CONSUMO",
+                "valor": 97.0
+              },
+              {
+                "ano": "2021",
+                "mes": "05 - Maio",
+                "unidade_gestora": "FUNDO MUNICIPAL DE SAUDE",
+                "almoxarifado": "ALMOXARIFADO - SAUDE",
+                "nota_fiscal": "3602",
+                "data_entrada": "2021-05-21T00:00:00",
+                "tipo": "Entrada Por Aquisicao/Compra (Padrao)",
+                "documento_favorecido": "04.008.524/0001-80",
+                "nome_favorecido": "ARTFLEX MOVEIS ESCOLARES LTDA",
+                "categoria": "MATERIAIS PERMANENTES",
+                "valor": 1686.3
+              },
+              {
+                "ano": "2021",
+                "mes": "05 - Maio",
+                "unidade_gestora": "FUNDO MUNICIPAL DE SAUDE",
+                "almoxarifado": "ALMOXARIFADO - SAUDE",
+                "nota_fiscal": "1032",
+                "data_entrada": "2021-05-27T00:00:00",
+                "tipo": "Entrada Por Aquisicao/Compra (Padrao)",
+                "documento_favorecido": "04.920.271/0001-16",
+                "nome_favorecido": "GIL MOVEIS E ELETROS LTDA",
+                "categoria": "MATERIAIS PERMANENTES",
+                "valor": 414.5
+              }
+            ],
+            "limite": "API sem PDF de NF/ateste; a partir de abr/2025 a série mensal consultada retornou vazia (interrupção já documentada)."
+          },
+          {
+            "tipo": "bens_moveis_portaltp",
+            "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_bens_moveis?ano={YYYY}&pagina={P}&tamanho=1000",
+            "rechecagem_2026": "HTTP 200, 0 registros (lacuna de publicação permanece).",
+            "tipos_movimento_amostra": {
+              "Aquisicao": 4970,
+              "Baixas": 30
+            },
+            "transferencias": "Endpoints json_transferencias / json_bens_transferencias / json_movimentacao_bens → HTTP 404. json_bens_moveis publica Aquisição/Baixas, sem histórico de transferência interna.",
+            "af_em_descricao": "Parte dos tombamentos 2024 cita AF (ex. AF 001448/2024 Pref→SAMU); elo AF↔processo/ata não é chave estruturada."
+          }
+        ],
+        "fns_estruturacao": "Mantidos os 8 registros FNS 2021-2024 de Estruturação já em cruzamentos; não há elo público FNS→AF/tombamento.",
+        "sintese": "Candidatos públicos de ARPs e entradas de almoxarifado foram reexaminados; há NFs identificadas em materiais_entradas para fornecedores das ARPs, sempre no almoxarifado central da Saúde. Não há prova pública de desvio de finalidade nem de transferência patrimonial irregular. TR/edital com lista de UBS obrigatórias, atestes de recebimento definitivo e histórico de transferências continuam inéditos ou ilegíveis nas fontes abertas testadas."
+      },
+      "lacunas": [
+        "Termo de Referência/Edital com lista de unidades beneficiárias obrigatórias para 013032/2021, 014883/2022, 010434/2024 (PDF PE 037-2024 sem texto extraível) e ARP FMS 014334/2025 (sem PNCP localizado).",
+        "Vínculo estruturado processo/contrato/empenho/NF → tombamento (só menções textuais de AF em parte dos bens).",
+        "Termo de recebimento definitivo com local efetivo e ateste (NFs aparecem só como número em materiais_entradas).",
+        "Histórico cronológico de transferência patrimonial entre unidades (API inexistente/404; bens_moveis só Aquisição/Baixas).",
+        "Ato formal de remanejamento patrimonial entre setores.",
+        "Publicação patrimonial 2026 (0 registros) e materiais_entradas Saúde após mar/2025 vazios na API.",
+        "DOM/ES buscanova retornou HTTP 500 — não indexou publicações de transferência/ateste por palavra-chave."
+      ],
+      "fontes": [
+        {
+          "titulo": "PortalTP atas",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/atas.aspx"
+        },
+        {
+          "titulo": "PortalTP bens móveis",
+          "url": "https://colatina-es.portaltp.com.br/consultas/bens/moveis.aspx"
+        },
+        {
+          "titulo": "PortalTP materiais entradas API",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_materiais_entradas?ano=2024&mes=05"
+        },
+        {
+          "titulo": "PNCP PE 037-2024 / ARP mobiliário admin",
+          "url": "https://pncp.gov.br/app/editais/27165729000174/2024/176"
+        },
+        {
+          "titulo": "PNCP mobiliário Centro de Ciências",
+          "url": "https://pncp.gov.br/app/editais/27165729000174/2024/142"
+        },
+        {
+          "titulo": "PNCP ARP eletro 2026 (proc 010314/2026)",
+          "url": "https://pncp.gov.br/app/editais/27165729000174/2026/120"
+        },
+        {
+          "titulo": "FNS detalhe-acao exemplo 2024",
+          "url": "https://consultafns.saude.gov.br/recursos/consulta-detalhada/detalhe-acao?ano=2024&estado=ES&municipio=320150&cpfCnpjUg=14578805000121&page=1&count=100"
+        }
+      ],
+      "conferencias": [
+        {
+          "acao": "Reconsultar candidatos PortalTP e processo 014334/2025",
+          "resultado": "Ata Elevoni FMS confirmada; PNCP sem hit do processo."
+        },
+        {
+          "acao": "Buscar editais PNCP de mobiliário Pref 2024-2026",
+          "resultado": "Localizados 176/2024, 142/2024, 120/2026; TR com UBS não extraído."
+        },
+        {
+          "acao": "materiais_entradas 2021-2025 x CNPJs das ARPs",
+          "resultado": "98 entradas no Almoxarifado-Saúde; NFs numeradas sem PDF/ateste."
+        },
+        {
+          "acao": "Probing APIs de transferência patrimonial",
+          "resultado": "404 nos endpoints testados; bens_moveis 2026 = []."
+        },
+        {
+          "acao": "DOM buscanova",
+          "resultado": "HTTP 500 — tentativa registrada, sem resultado."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "descricao": "Conferência pública da destinação do Fundo Rio Doce / fonte Acordo Samarco na Saúde de Colatina, distinta das representações individuais já redigidas. Valores em reais. Sem imputação de desvio.",
+  "data_conferencia": "2026-12-08",
+  "camadas_nao_somaveis": {
+    "teto_divulgado_es": 93100000.00,
+    "plano_municipal": 42746585.00,
+    "autorizado_portarias": 42746586.03,
+    "recebido_fns": 42746582.83,
+    "pago_tcees_899_0200_ate_2026_10": 12309005.18,
+    "saldo_nao_pago_nesse_marcador": 30437577.65
+  },
+  "contas_31_12_2025_pca_quadro_01": {
+    "bb_909025_custeio_fns": 21051986.78,
+    "bb_909033_investimento_fns": 8179083.39,
+    "fonte_municipal_nas_duas": "1.899.0200.0001"
+  },
+  "decreto_32657_2026_superavit_289902": {
+    "total_decreto": 15465350.56,
+    "linhas_289902": [
+      {"acao": "2.104", "elemento": "339033", "acrescimo": 928200.00},
+      {"acao": "2.111", "elemento": "339033", "acrescimo": 357600.00},
+      {"acao": "2.113", "elemento": "339339", "acrescimo": 8000000.00},
+      {"acao": "2.118", "elemento": "339033", "acrescimo": 234000.00}
+    ],
+    "subtotal_289902": 9519800.00
+  },
+  "decreto_32739_2026_remanejamento_289902": {
+    "de_2113_339339": 6000000.00,
+    "para_2110_339339": 5500000.00,
+    "para_2104_339339": 500000.00
+  },
+  "rdqa_2q_2026_eixo3": {
+    "ubs_maria_ortiz": "NAO EXECUTADO",
+    "mobiliario_ubs": "NAO EXECUTADO",
+    "fibra_optica": "NAO EXECUTADO",
+    "computadores": "NAO EXECUTADO",
+    "tablets_acs": "NAO EXECUTADO",
+    "linhas_acs": "NAO EXECUTADO",
+    "tablets_ace": "NAO EXECUTADO",
+    "linhas_ace": "NAO EXECUTADO"
+  },
+  "empenhos_portaltp_2026_fonte_samarco": 20,
+  "empenhos_nov_dez_2026": 0,
+  "pecas_individuais_ja_redigidas_nao_alteradas": [
+    "samarco-00000812-2026",
+    "rio-doce-classificacao-899-frdc",
+    "rio-doce-empenho-0001325-2026",
+    "rio-doce-empenho-0002207-2026",
+    "samarco-00000872-2026",
+    "samarco-00001904-2026",
+    "samarco-00002567-2026",
+    "samarco-00002123-2026"
+  ]
+}

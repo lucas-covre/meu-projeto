@@ -1,0 +1,573 @@
+{
+  "meta": {
+    "titulo": "Verificação independente de identificadores fiscais — Empenho 0000812/2026 (Prime Consultoria / FMS Colatina)",
+    "arquivo_entregue": "revisao-prime-identificadores-fiscais.json",
+    "data_geracao_utc": "2026-12-08T14:05:00Z",
+    "task_id": "task_0dd1c78e744e",
+    "dispatch_id": "ctx_62a587dd73df",
+    "natureza": "complementar_e_independente",
+    "escopo_exato": {
+      "unidade_gestora": "FUNDO MUNICIPAL DE SAUDE DE COLATINA",
+      "empenho": "0000812/2026",
+      "credor": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA EPP",
+      "cnpj_credor": "05.340.639/0001-30",
+      "liquidacoes_alvo": [
+        "0001398/2026",
+        "0001688/2026"
+      ],
+      "pagamentos_alvo": [
+        "0002216/2026",
+        "0003548/2026"
+      ]
+    },
+    "restricoes": [
+      "Somente fontes públicas abertas (PortalTP Colatina APIs JSON e páginas públicas de detalhe; PDFs da Ordem Cronológica tipoElementoId=76 hospedados em S3 público).",
+      "Nenhum CAPTCHA foi resolvido ou contornado; nenhum login, protocolo, contato externo ou dado de usuário foi utilizado.",
+      "Entrega restrita a este arquivo; nenhuma edição no painel nem em revisao-notas-prime.json ou demais artefatos de outro agente."
+    ],
+    "criterio_vinculo": "Somente identificador exato (número de empenho/liquidação/pagamento com UG e CNPJ coincidentes, ou número/chave de nota/processo/ordem de compra publicados no mesmo registro oficial)."
+  },
+  "fontes_examinadas": [
+    {
+      "id": "api-empenhos",
+      "fonte": "PortalTP json_empenhos",
+      "urls": [
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_empenhos?ano=2026&mes=02",
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_empenhos?ano=2026&mes=03",
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_empenhos?ano=2026&mes=05"
+      ],
+      "data_acesso_utc": "2026-12-08T13:58:40Z",
+      "o_que_foi_examinado": "Exportação pública mensal de empenhos; filtro por empenho=0000812/2026 e documento_favorecido=05.340.639/0001-30."
+    },
+    {
+      "id": "api-liquidacoes",
+      "fonte": "PortalTP json_liquidacoes",
+      "urls": [
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_liquidacoes?ano=2026&mes=02",
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_liquidacoes?ano=2026&mes=03",
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_liquidacoes?ano=2026&mes=04",
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_liquidacoes?ano=2026&mes=05"
+      ],
+      "data_acesso_utc": "2026-12-08T13:58:40Z",
+      "o_que_foi_examinado": "Exportação pública mensal de liquidações; vínculo exato empenho+liquidação+CNPJ."
+    },
+    {
+      "id": "api-pagamentos",
+      "fonte": "PortalTP json_pagamentos",
+      "urls": [
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_pagamentos?ano=2026&mes=03",
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_pagamentos?ano=2026&mes=05"
+      ],
+      "data_acesso_utc": "2026-12-08T13:58:40Z",
+      "o_que_foi_examinado": "Exportação pública mensal de pagamentos; vínculo exato pagamento+liquidação+empenho+CNPJ."
+    },
+    {
+      "id": "api-ordem-cronologica",
+      "fonte": "PortalTP json_ordem_cronologica e json_ordem_cronologica_a_pagar",
+      "urls": [
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordem_cronologica?ano=2026",
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordem_cronologica_a_pagar?ano=2026"
+      ],
+      "data_acesso_utc": "2026-12-08T13:58:20Z",
+      "o_que_foi_examinado": "5.867 registros pagos e 92 a pagar; busca por NRO_EMPENHO 812/0000812, NRO_LIQUIDACAO 1398/1688, pagamentos 0002216/0003548 e NOM_PESSOA PRIME CONSULTORIA + fonte SAMARCO."
+    },
+    {
+      "id": "api-ordemcompras",
+      "fonte": "PortalTP json_ordemcompras",
+      "urls": [
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordemcompras?ano=2026&mes=01",
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordemcompras?ano=2026&mes=02",
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordemcompras?ano=2026&mes=03",
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordemcompras?ano=2026&mes=04",
+        "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordemcompras?ano=2026&mes=05"
+      ],
+      "data_acesso_utc": "2026-12-08T14:00:20Z",
+      "o_que_foi_examinado": "Ordens de compra jan–mai/2026; filtro UG Fundo Municipal de Saúde + CNPJ 05.340.639/0001-30 e valores iguais aos das liquidações/empenho."
+    },
+    {
+      "id": "api-documentos-76",
+      "fonte": "PortalTP json_documentos tipoElementoId=76 (Ordem Cronológica)",
+      "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_documentos?tipoElementoId=76&ano=2026",
+      "data_acesso_utc": "2026-12-08T13:58:20Z",
+      "o_que_foi_examinado": "Catálogo de 29 documentos; seleção dos 11 arquivos da entidade Secretaria Municipal de Saúde / FMS (10 mensais + 1 justificativa)."
+    },
+    {
+      "id": "pdfs-ordem-cronologica-fms",
+      "fonte": "PDFs públicos Ordem Cronológica FMS 2026 (S3 el.com.br)",
+      "data_acesso_utc": "2026-12-08T13:59:30Z",
+      "metodo_exame": "Download HTTP aberto + pdftotext -layout; varredura por identificadores exatos e por colunas Empenho/Liquidação sem zero à esquerda (padrão do PDF).",
+      "documentos": [
+        {
+          "mes": "Janeiro",
+          "descricao": "Ordem Cronológica dos Pagamentos - Fundo Municipal de Saúde de Colatina - Janeiro 2026",
+          "data_publicacao": "2026-03-02T09:51:00",
+          "arquivo": "FMS - JANEIRO 2026.pdf",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/76/f2ff8c107fad716c407a995c5c1f7227.pdf",
+          "linhas_tabela_parseadas": 145
+        },
+        {
+          "mes": "Fevereiro",
+          "descricao": "Ordem Cronológica dos Pagamentos - Fundo Municipal de Saúde de Colatina - Fevereiro 2026",
+          "data_publicacao": "2026-03-23T12:11:00",
+          "arquivo": "FMS - FEVEREIRO 2026.pdf",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/76/059b0a5af262370599e45e1a805024b4.pdf",
+          "linhas_tabela_parseadas": 54
+        },
+        {
+          "mes": "Março",
+          "descricao": "Ordem Cronológica dos Pagamentos - Fundo Municipal de Saúde de Colatina - Março 2026",
+          "data_publicacao": "2026-04-23T16:08:00",
+          "arquivo": "FMS - MARÇO 2026.pdf",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/76/2126407c9e5551998d7045c874772e24.pdf",
+          "linhas_tabela_parseadas": 81,
+          "observacao": "Período do PDF: 01/03/2026 a 31/03/2026; data de emissão 23/04/2026. É o mês das liquidações 0001398 e 0001688 e do pagamento 0002216."
+        },
+        {
+          "mes": "Abril",
+          "descricao": "Ordem Cronológica dos Pagamentos - Fundo Municipal de Saúde de Colatina - Abril 2026",
+          "data_publicacao": "2026-05-20T16:24:00",
+          "arquivo": "FMS - ABRIL 2026.pdf",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/76/a7722670d70a010b83a776397a2ba3fe.pdf",
+          "linhas_tabela_parseadas": 49
+        },
+        {
+          "mes": "Maio",
+          "descricao": "Ordem Cronológica dos Pagamentos - Fundo Municipal de Saúde de Colatina - Maio 2026",
+          "data_publicacao": "2026-06-25T16:17:00",
+          "arquivo": "FMS - MAIO 2026.pdf",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/76/cc26fa2b76ff5e75eb0ece1c60a3ea86.pdf",
+          "linhas_tabela_parseadas": 131,
+          "observacao": "Período do PDF: 01/05/2026 a 31/05/2026; mês do pagamento 0003548/2026."
+        },
+        {
+          "mes": "Junho",
+          "descricao": "Ordem Cronológica dos Pagamentos - Fundo Municipal de Saúde de Colatina - Junho 2026",
+          "data_publicacao": "2026-07-21T12:24:00",
+          "arquivo": "FMS - JUNHO 2026.pdf",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/76/c184877a53167ec3c7b28c80e070bf87.pdf",
+          "linhas_tabela_parseadas": 72
+        },
+        {
+          "mes": "Junho-justificativa",
+          "descricao": "JUSTIFICATIVA ORDEM CRONOLOGICA",
+          "data_publicacao": "2026-06-16T11:05:43.143",
+          "arquivo": "solicitação pagamento CIM consultas e exames (1).pdf",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/972298D800CC4EE0BF903383A34E8099.pdf",
+          "linhas_tabela_parseadas": null
+        },
+        {
+          "mes": "Julho",
+          "descricao": "Ordem Cronológica dos Pagamentos - Fundo Municipal de Saúde de Colatina - Julho 2026",
+          "data_publicacao": "2026-08-20T16:00:00",
+          "arquivo": "FMS - JULHO 2026.pdf",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/76/afb558c3627da03a13fb8cf78af21576.pdf",
+          "linhas_tabela_parseadas": 100
+        },
+        {
+          "mes": "Agosto",
+          "descricao": "Ordem Cronológica dos Pagamentos - Fundo Municipal de Saúde de Colatina - Agosto 2026",
+          "data_publicacao": "2026-09-22T15:17:00",
+          "arquivo": "FMS - AGOSTO 2026.pdf",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/76/0ef0232afc1847feaf1cf989de173706.pdf",
+          "linhas_tabela_parseadas": 132
+        },
+        {
+          "mes": "Setembro",
+          "descricao": "Ordem Cronológica dos Pagamentos - Fundo Municipal de Saúde de Colatina - Setembro 2026",
+          "data_publicacao": "2026-10-19T15:19:00",
+          "arquivo": "FMS - SETEMBRO 2026.pdf",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/76/76d19426750863f60a6d23a00050508d.pdf",
+          "linhas_tabela_parseadas": 102
+        },
+        {
+          "mes": "Outubro",
+          "descricao": "Ordem Cronológica dos Pagamentos - Secretaria Municipal de Saúde - Outubro 2026",
+          "data_publicacao": "2026-11-26T10:58:00",
+          "arquivo": "FMS - OUTUBRO 2026.pdf",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/76/8e002c1f735370007cb69ed4a5f0499d.pdf",
+          "linhas_tabela_parseadas": 86
+        }
+      ]
+    },
+    {
+      "id": "paginas-detalhe-portaltp",
+      "fonte": "PortalTP páginas públicas de detalhe (empenho, liquidação, pagamento)",
+      "urls": [
+        "https://colatina-es.portaltp.com.br/consultas/detalhes/empenho.aspx?id=054C134D012F415BAF368C29BF37B539|0000812/2026",
+        "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0001398/2026",
+        "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0001688/2026",
+        "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0002216/2026",
+        "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0003548/2026"
+      ],
+      "data_acesso_utc": "2026-12-08T13:59:20Z",
+      "o_que_foi_examinado": "Campos estruturados readonly (número, CNPJ, contrato, processo, nota fiscal citada, histórico, conta/RB) e mensagens das abas Ordem de Compras, Notas Fiscais e Documentos."
+    },
+    {
+      "id": "relatorio-imprimivel",
+      "fonte": "PortalTP report/relatorio.aspx (shell DevExpress)",
+      "url": "https://colatina-es.portaltp.com.br/report/relatorio.aspx?id=2&p1=36490663&p2=054C134D012F415BAF368C29BF37B539&p3=0001398/2026&p4=562944",
+      "data_acesso_utc": "2026-12-08T14:01:00Z",
+      "o_que_foi_examinado": "HTML estático do visualizador; o corpo do relatório é carregado por callback JavaScript e não expôs número/chave de nota no HTML baixado sem execução de cliente.",
+      "resultado": "nao_utilizavel_como_fonte_de_identificador_no_html_estatico"
+    }
+  ],
+  "cadeia_exportacao_json_validada": {
+    "status": "vinculo_exato_confirmado_nas_exportacoes_publicas",
+    "empenho": {
+      "numero": "0000812/2026",
+      "data": "2026-02-25",
+      "unidade_gestora": "FUNDO MUNICIPAL DE SAUDE DE COLATINA",
+      "cnpj_credor": "05.340.639/0001-30",
+      "nome_credor": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA EPP",
+      "fonte_recurso": "189902000001 -  ACORDO SAMARCO - SAUDE",
+      "elemento_despesa": "33903001000 - COMBUSTIVEIS E LUBRIFICANTES AUTOMOTIVOS",
+      "subtitulo": "TFD - TRATAMENTO FORA DO DOMICILIO",
+      "tipo_empenho": "Global",
+      "valor_centavos": 6000000,
+      "fonte_api": "json_empenhos?ano=2026&mes=02",
+      "campos_ausentes_na_exportacao_basica": [
+        "numero_nota_fiscal",
+        "chave_autenticidade",
+        "numero_contrato",
+        "ordem_compra",
+        "processo_pagamento"
+      ]
+    },
+    "liquidacoes": [
+      {
+        "numero": "0001398/2026",
+        "empenho": "0000812/2026",
+        "data": "2026-03-20",
+        "cnpj_credor": "05.340.639/0001-30",
+        "valor_centavos": 369866,
+        "fonte_api": "json_liquidacoes?ano=2026&mes=03",
+        "campos_ausentes_na_exportacao_basica": [
+          "numero_nota_fiscal",
+          "chave_autenticidade",
+          "ordem_compra",
+          "processo_pagamento"
+        ]
+      },
+      {
+        "numero": "0001688/2026",
+        "empenho": "0000812/2026",
+        "data": "2026-03-30",
+        "cnpj_credor": "05.340.639/0001-30",
+        "valor_centavos": 4828476,
+        "fonte_api": "json_liquidacoes?ano=2026&mes=03",
+        "campos_ausentes_na_exportacao_basica": [
+          "numero_nota_fiscal",
+          "chave_autenticidade",
+          "ordem_compra",
+          "processo_pagamento"
+        ]
+      }
+    ],
+    "pagamentos": [
+      {
+        "numero": "0002216/2026",
+        "liquidacao": "0001398/2026",
+        "empenho": "0000812/2026",
+        "data": "2026-03-25",
+        "cnpj_credor": "05.340.639/0001-30",
+        "valor_centavos": 368977,
+        "fonte_api": "json_pagamentos?ano=2026&mes=03"
+      },
+      {
+        "numero": "0003548/2026",
+        "liquidacao": "0001688/2026",
+        "empenho": "0000812/2026",
+        "data": "2026-05-13",
+        "cnpj_credor": "05.340.639/0001-30",
+        "valor_centavos": 4816856,
+        "fonte_api": "json_pagamentos?ano=2026&mes=05"
+      }
+    ],
+    "reconciliacao_centavos": {
+      "soma_liquidacoes": 5198342,
+      "soma_pagamentos_liquidos": 5185833,
+      "diferenca_pagamentos_vs_liquidacoes": 12509,
+      "observacao": "A diferença de R$ 125,09 corresponde às retenções de IRRF citadas nas páginas de detalhe (R$ 8,89 na liq. 0001398 e R$ 116,20 na liq. 0001688); as exportações JSON básicas de pagamento trazem apenas o valor líquido pago ao credor."
+    }
+  },
+  "identificadores_em_paginas_de_detalhe": {
+    "empenho_0000812_2026": {
+      "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/empenho.aspx?id=054C134D012F415BAF368C29BF37B539|0000812/2026",
+      "contrato": "0000010ADS/2025",
+      "processo_contratacao": "0002158/2025",
+      "processo_licitatorio_campo": "0002158/2025",
+      "data_assinatura_contrato": "2026-02-26",
+      "vigencia_contrato": "2026-02-26 a 2027-02-25",
+      "tipo_contrato_campo": "Compras",
+      "historico": "REF. EMPENHO PARA COBRIR DESPESAS COM CONTRATO Nº 10/2025 RELATIVO A IMPLANTACAO E OPERACIONALIZACAO DE SISTEMA INFORMATIZADO E INTEGRADO COM USO DE TECNOLOGIA RFID OU NFC QUE POSSIBILITEM O ABASTECIMENTO DE COMBUSTIVEIS DE VEICULOS DA SEMUS (TFD), DURANTE O PERIODO DE 01 DE JANEIRO A 25 DE FEVEREIRO DE 2026, CONFORME CONTRATO ANEXO AO PROCESSO Nº 2158/2025.",
+      "totais_exibidos": {
+        "valor_empenhado": "R$ 60.000,00",
+        "valor_liquidado": "R$ 51.983,42",
+        "valor_pago": "R$ 51.858,33"
+      }
+    },
+    "segregacao_nota_citada_vs_nota_integral": {
+      "regra": "Número/chave/data/valor publicados em campo de formulário ou histórico = identificação citada. PDF/XML/DANFSe anexado ou baixável em acesso aberto = nota integral/ateste. Mensagem explícita de aba vazia = ausência de anexo."
+    }
+  },
+  "resultado_por_liquidacao": [
+    {
+      "liquidacao": "0001398/2026",
+      "pagamento_vinculado": "0002216/2026",
+      "empenho": "0000812/2026",
+      "cnpj_credor": "05.340.639/0001-30",
+      "datas": {
+        "liquidacao": "2026-03-20",
+        "vencimento_liquidacao": "2026-03-24",
+        "pagamento": "2026-03-25",
+        "emissao_nota_citada": "2026-02-07"
+      },
+      "valores_centavos": {
+        "liquidacao_bruto": 369866,
+        "desconto_irrf_campo_detalhe": 889,
+        "pagamento_liquido": 368977
+      },
+      "numero_nota_citado": {
+        "status": "localizado_por_chave_exata",
+        "campo": "edtLiqNotaFiscal",
+        "valor_bruto_campo": "NFe Nº  39110 - Chave Nº 108R.1264.7921.6864199-X - 07/02/2026 de 3.698,66",
+        "numero_nota": "39110",
+        "chave_ou_codigo_autenticidade": "108R.1264.7921.6864199-X",
+        "tipo_chave": "codigo_alfanumerico_nao_chave_nfe_44_digitos",
+        "data_emissao_citada": "2026-02-07",
+        "valor_citado_centavos": 369866,
+        "historico_cita_mesmo_numero": true,
+        "trecho_historico": "CONFORME NOTA FISCAL Nº 39110 ANEXA AO PROCESSO Nº 5738/2026",
+        "fontes": [
+          "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0001398/2026",
+          "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0002216/2026"
+        ]
+      },
+      "nota_integral_ou_ateste": {
+        "status": "ausente_em_acesso_aberto",
+        "evidencias_na_pagina_de_detalhe": [
+          "Esta liquidação ainda não possui nota fiscal.",
+          "Até o momento, nenhum documento foi anexado."
+        ],
+        "abas_examinadas": [
+          "Ordem de Compras",
+          "Notas Fiscais",
+          "Nota Fiscal Eletrônica de Compras Públicas - Documentos"
+        ],
+        "pdf_xml_danfse_baixavel": false
+      },
+      "ordem_de_compra": {
+        "status": "ausente_no_vinculo_da_liquidacao",
+        "mensagem_pagina_detalhe": "Esta liquidação ainda não possui Ordem(es) de Compra(s).",
+        "exportacao_json_ordemcompras_fms_jan_mai_2026": {
+          "ocs_prime_no_fms": 14,
+          "todas_em": "2026-03",
+          "vinculo_exato_a_empenho_0000812_ou_liquidacao_0001398": false,
+          "motivo": "A API json_ordemcompras não publica campo de empenho/liquidação/nota; a página da liquidação declara ausência de OC; página de detalhe de OC (ordemcompra.aspx) retornou PaginaNaoEncontrada para tentativa com o mesmo id de UG.",
+          "ocs_prime_fms_listadas_sem_vinculo_exato": [
+            {
+              "ordem_compra": "000156/2026",
+              "chave_api": "00018672",
+              "data_ordem": "2026-03-04",
+              "valor": 60000.0,
+              "observacao": "Mesmo valor do empenho bruto, mas data posterior ao empenho (25/02) e às NFs; sem chave de junção publicada para 0000812/2026."
+            }
+          ]
+        }
+      },
+      "processos": {
+        "processo_contratacao_campo_estruturado": "0002158/2025",
+        "contrato": "0000010ADS/2025",
+        "processo_pagamento_citado_no_historico": "5738/2026",
+        "autos_do_processo_5738_2026_em_acesso_aberto": "nao_localizados_neste_escopo"
+      },
+      "pagamento_detalhe": {
+        "numero": "0002216/2026",
+        "conta": "90.903-3",
+        "descricao_conta": "FMS REPRBF-EST",
+        "tipo_documento": "Relacao Bancaria",
+        "documento_bancario": "RB Nº 145",
+        "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0002216/2026"
+      },
+      "ordem_cronologica": {
+        "api_json_ordem_cronologica": {
+          "ocorrencias_exatas_empenho_812_ou_liquidacao_1398_com_este_credor": 0,
+          "falso_positivo_descartado": "NRO_LIQUIDACAO=1398 existe para Empenho 177 / ADSERVICON (SANEAR) em 25/05/2026 — UG e credor distintos."
+        },
+        "pdfs_fms": {
+          "ocorrencias_exatas": 0,
+          "meses_criticos_examinados": [
+            "Março 2026",
+            "Maio 2026"
+          ],
+          "detalhe_marco": "81 linhas de liquidação parseadas no PDF de Março; 0 linhas com Empenho 812 ou Liquidação 1398; 0 menções a Pagamento 0002216/2026, NF 39110, Processo 5738/2026, CNPJ 05.340.639 ou PRIME CONSULTORIA; 0 linhas nas datas 20/03/2026 e 30/03/2026."
+        }
+      },
+      "resultado_sintese": "Identificação citada da NF 39110/chave 108R… validada por campo estruturado + histórico + pagamento 0002216/2026; nota integral/ateste e ordem de compra ausentes; cadeia orçamentária confirmada na exportação JSON; registro ausente da Ordem Cronológica (API e PDF FMS)."
+    },
+    {
+      "liquidacao": "0001688/2026",
+      "pagamento_vinculado": "0003548/2026",
+      "empenho": "0000812/2026",
+      "cnpj_credor": "05.340.639/0001-30",
+      "datas": {
+        "liquidacao": "2026-03-30",
+        "vencimento_liquidacao": "2026-03-31",
+        "pagamento": "2026-05-13",
+        "emissao_nota_citada": "2026-02-26"
+      },
+      "valores_centavos": {
+        "liquidacao_bruto": 4828476,
+        "desconto_irrf_campo_detalhe": 11620,
+        "pagamento_liquido": 4816856
+      },
+      "numero_nota_citado": {
+        "status": "localizado_por_chave_exata",
+        "campo": "edtLiqNotaFiscal",
+        "valor_bruto_campo": "NFe Nº  81564 - Chave Nº 517Q.6047.5513.3622999-W - 26/02/2026 de 48.284,76",
+        "numero_nota": "81564",
+        "chave_ou_codigo_autenticidade": "517Q.6047.5513.3622999-W",
+        "tipo_chave": "codigo_alfanumerico_nao_chave_nfe_44_digitos",
+        "data_emissao_citada": "2026-02-26",
+        "valor_citado_centavos": 4828476,
+        "historico_cita_mesmo_numero": true,
+        "trecho_historico": "CONFORME NOTA FISCAL Nº 81564 ANEXA AO PROCESSO Nº 5723/2026",
+        "fontes": [
+          "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0001688/2026",
+          "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0003548/2026"
+        ]
+      },
+      "nota_integral_ou_ateste": {
+        "status": "ausente_em_acesso_aberto",
+        "evidencias_na_pagina_de_detalhe": [
+          "Esta liquidação ainda não possui nota fiscal.",
+          "Até o momento, nenhum documento foi anexado."
+        ],
+        "abas_examinadas": [
+          "Ordem de Compras",
+          "Notas Fiscais",
+          "Nota Fiscal Eletrônica de Compras Públicas - Documentos"
+        ],
+        "pdf_xml_danfse_baixavel": false
+      },
+      "ordem_de_compra": {
+        "status": "ausente_no_vinculo_da_liquidacao",
+        "mensagem_pagina_detalhe": "Esta liquidação ainda não possui Ordem(es) de Compra(s).",
+        "exportacao_json_ordemcompras": {
+          "vinculo_exato_a_empenho_0000812_ou_liquidacao_0001688": false,
+          "match_por_valor_48284_76_ou_48168_56": false
+        }
+      },
+      "processos": {
+        "processo_contratacao_campo_estruturado": "0002158/2025",
+        "contrato": "0000010ADS/2025",
+        "processo_pagamento_citado_no_historico": "5723/2026",
+        "autos_do_processo_5723_2026_em_acesso_aberto": "nao_localizados_neste_escopo"
+      },
+      "pagamento_detalhe": {
+        "numero": "0003548/2026",
+        "conta": "90.902-5",
+        "descricao_conta": "FMS REPRBF-MAN",
+        "tipo_documento": "Relacao Bancaria",
+        "documento_bancario": "RB Nº 230",
+        "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0003548/2026"
+      },
+      "ordem_cronologica": {
+        "api_json_ordem_cronologica": {
+          "ocorrencias_exatas_empenho_812_ou_liquidacao_1688_com_este_credor": 0,
+          "ocorrencias_pagamento_0003548": 0
+        },
+        "pdfs_fms": {
+          "ocorrencias_exatas": 0,
+          "meses_criticos_examinados": [
+            "Março 2026",
+            "Maio 2026"
+          ],
+          "detalhe_maio": "131 linhas parseadas; 0 com Empenho 812 ou Liquidação 1688; 0 Pagamento 0003548/2026; 0 NF 81564 / Processo 5723/2026 / CNPJ 05.340.639 / PRIME CONSULTORIA. Falso positivo lexical: Liquidação 2216 pertence ao Empenho 835 (INTERCOL), não ao pagamento 0002216/2026."
+        }
+      },
+      "resultado_sintese": "Identificação citada da NF 81564/chave 517Q… validada por campo estruturado + histórico + pagamento 0003548/2026; nota integral/ateste e ordem de compra ausentes; cadeia orçamentária confirmada na exportação JSON; registro ausente da Ordem Cronológica (API e PDF FMS)."
+    }
+  ],
+  "ordem_cronologica_sintese": {
+    "api_json": {
+      "registros_pagos_2026": 5867,
+      "registros_a_pagar_2026": 92,
+      "ocorrencias_exatas_dos_identificadores_alvo": 0,
+      "prime_consultoria_em_outras_fontes": 153,
+      "fontes_tce_de_prime_consultoria_na_ordem": [
+        "OUTROS RECURSOS NAO VINCULADOS",
+        "RECEITA DE IMPOSTOS E DE TRANSFERENCIA DE IMPOSTOS - MDE",
+        "RECURSOS VINCULADOS A FUNDOS",
+        "RECURSOS VINCULADOS AO TRANSITO",
+        "TRANSFERENCIA DA UNIAO REFERENTE A COMPENSACAO FINANCEIRA DE RECURSOS MINERAIS",
+        "TRANSFERENCIA DE RECURSOS DO FUNDO NACIONAL DE ASSISTENCIA SOCIAL - FNAS",
+        "TRANSFERENCIA DE RECURSOS DOS FUNDOS ESTADUAIS DE ASSISTENCIA SOCIAL",
+        "TRANSFERENCIA DO SALARIO EDUCACAO",
+        "TRANSFERENCIAS DA UNIAO REFERENTES AS PARTICIPACOES NA EXPLORACAO DE PETROLEO E GAS NATURAL DESTINADAS AO FEP - LEI 9.478/1997.",
+        "TRANSFERENCIAS DOS ESTADOS REFERENTES A COMPENSACOES FINANCEIRAS PELA EXPLORACAO DE RECURSOS NATURAIS"
+      ],
+      "observacao": "Nenhuma linha de PRIME CONSULTORIA na API de Ordem Cronológica carrega fonte RECURSOS ACORDO SAMARCO / 189902000001 para o Empenho 0000812/2026."
+    },
+    "pdfs_fms": {
+      "documentos_examinados": 11,
+      "linhas_tabela_parseadas_total_mensais": 952,
+      "ocorrencias_exatas_empenho_812_liquidacoes_1398_1688_pagamentos_2216_3548": 0,
+      "ocorrencias_cnpj_ou_razao_social_prime_consultoria": 0,
+      "ocorrencias_nfs_39110_81564_ou_chaves": 0,
+      "falsos_positivos_lexicais_descartados": [
+        {
+          "pdfs": [
+            "FMS - JUNHO 2026.pdf",
+            "FMS - JULHO 2026.pdf"
+          ],
+          "trecho": "PROCESSO Nº 17.812/2026",
+          "motivo_descarte": "Substring 812/2026 dentro de processo 17.812/2026, não Empenho 0000812/2026."
+        },
+        {
+          "pdf": "FMS - MAIO 2026.pdf",
+          "trecho": "Empenho 835 / Liquidação 2216",
+          "motivo_descarte": "Número 2216 é liquidação de outro empenho (INTERCOL), não o Pagamento 0002216/2026."
+        }
+      ],
+      "conclusao": "Os identificadores exatos do Empenho 0000812/2026 e de suas liquidações/pagamentos não aparecem nos PDFs públicos da Ordem Cronológica do FMS de 2026, embora a execução exista nas exportações json_empenhos/json_liquidacoes/json_pagamentos e nas páginas de detalhe."
+    }
+  },
+  "links_publicados_uteis": [
+    {
+      "tipo": "detalhe_empenho",
+      "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/empenho.aspx?id=054C134D012F415BAF368C29BF37B539|0000812/2026"
+    },
+    {
+      "tipo": "detalhe_liquidacao",
+      "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0001398/2026"
+    },
+    {
+      "tipo": "detalhe_liquidacao",
+      "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/liquidacao.aspx?id=054C134D012F415BAF368C29BF37B539|0001688/2026"
+    },
+    {
+      "tipo": "detalhe_pagamento",
+      "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0002216/2026"
+    },
+    {
+      "tipo": "detalhe_pagamento",
+      "url": "https://colatina-es.portaltp.com.br/consultas/detalhes/pagamento.aspx?id=054C134D012F415BAF368C29BF37B539|0003548/2026"
+    },
+    {
+      "tipo": "catalogo_pdfs_ordem_cronologica",
+      "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_documentos?tipoElementoId=76&ano=2026"
+    }
+  ],
+  "conclusoes": [
+    "As exportações públicas json_empenhos/json_liquidacoes/json_pagamentos confirmam por identificador exato a cadeia Empenho 0000812/2026 → Liquidações 0001398 e 0001688/2026 → Pagamentos 0002216 e 0003548/2026 com CNPJ 05.340.639/0001-30 e fonte 189902000001 (Acordo Samarco), mas não publicam número/chave de nota nem ordem de compra.",
+    "As páginas públicas de detalhe publicam a identificação citada das notas (NF 39110 / chave 108R.1264.7921.6864199-X; NF 81564 / chave 517Q.6047.5513.3622999-W), contrato 0000010ADS/2025, processo 0002158/2025 e processos de pagamento 5738/2026 e 5723/2026, ao mesmo tempo em que as abas de anexo declaram ausência de nota fiscal anexada, de documentos e de ordem de compra.",
+    "Nos 11 PDFs da Ordem Cronológica do FMS (Jan–Out/2026 + justificativa) e nos 5.867+92 registros das APIs de ordem cronológica, não há ocorrência exata dos identificadores-alvo; a ausência no PDF de Março (mês das liquidações e do 1º pagamento) e no de Maio (2º pagamento) é factual e verificável linha a linha."
+  ],
+  "lacunas_restantes_neste_escopo": [
+    "Inteiro teor (PDF/XML/DANFSe) das NFs 39110 e 81564 em acesso aberto sem CAPTCHA.",
+    "Autos públicos dos Processos de pagamento 5738/2026 e 5723/2026.",
+    "Ordem de compra com chave estrangeira explícita para Empenho 0000812/2026 ou para as liquidações-alvo.",
+    "Explicação pública para a omissão desses pagamentos na Ordem Cronológica do FMS apesar da existência nas exportações de execução."
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "gerado_em": "2026-03-08T12:00:00-03:00",
+    "fonte_coleta": "arquivo de demonstração local (não é dado oficial)",
+    "aviso": "DEMO: registros fictícios só para exercitar a UI. Não usar como evidência real."
+  },
+  "registros": [
+    {
+      "id": "demo-1",
+      "data_pagamento": "2025-11-15",
+      "valor_centavos": 1250000,
+      "credor": "Fornecedor Demo Alpha Ltda",
+      "cnpj_cpf": "12.345.678/0001-90",
+      "documento": "NF 1001",
+      "modalidade": "licitacao",
+      "unidade_gestora": "Fundo Municipal de Saúde",
+      "fonte_recurso": "SUS · Atenção Básica",
+      "acao_orcamentaria": "assistência ambulatorial",
+      "objeto": "Aquisição de materiais de consumo hospitalar",
+      "processo": "001/2025",
+      "contrato": "CT-10/2025",
+      "fonte": {
+        "url": "https://example.local/portal/demo-1",
+        "titulo": "Portal demo — empenho",
+        "orgao": "Prefeitura (demo)",
+        "tipo": "html"
+      },
+      "trilhas": {
+        "finalidade_verba": {
+          "status": "evidenciada",
+          "texto": "Ação orçamentária vinculada à atenção básica (texto da demo).",
+          "evidencias": [
+            {
+              "tipo": "documento",
+              "url": "https://example.local/doc/acao",
+              "trecho": "Finalidade declarada na peça orçamentária demo.",
+              "data": "2025-11-01"
+            }
+          ]
+        },
+        "destinacao_comprovada": {
+          "status": "parcial",
+          "texto": "Há nota fiscal; comprovante de entrega incompleto na demo.",
+          "evidencias": [
+            {
+              "tipo": "nota_fiscal",
+              "trecho": "NF 1001 — materiais",
+              "data": "2025-11-10"
+            }
+          ]
+        },
+        "pagamentos": {
+          "status": "evidenciada",
+          "texto": "Ordem de pagamento localizada na demo.",
+          "referencias": ["OP-9001"],
+          "evidencias": [
+            {
+              "tipo": "ordem_pagamento",
+              "trecho": "Valor 12.500,00",
+              "data": "2025-11-15"
+            }
+          ]
+        }
+      },
+      "lacunas": ["Comprovante de recebimento físico ausente na base demo"],
+      "notas_revisao": "Registro de demonstração."
+    },
+    {
+      "id": "demo-2",
+      "competencia": "2025-12",
+      "data_pagamento": "2025-12-03",
+      "valor_centavos": 890000,
+      "credor": "Pessoa Física Demo",
+      "cnpj_cpf": "123.456.789-00",
+      "documento": "RPA 22",
+      "modalidade": "contratacao_direta",
+      "empenho": "2025NE123",
+      "liquidacao": "2025NL45",
+      "ordem_pagamento": "2025OP77",
+      "fonte": {
+        "url": "https://example.local/portal/demo-2",
+        "titulo": "Portal demo — contratação direta",
+        "orgao": "SMS Colatina (demo)",
+        "tipo": "html"
+      },
+      "trilhas": {
+        "finalidade_verba": {
+          "status": "ausente",
+          "texto": "Finalidade não localizada na demo."
+        },
+        "destinacao_comprovada": {
+          "status": "nao_avaliada"
+        },
+        "contratacao_direta": {
+          "status": "divergencia_documentada",
+          "texto": "Justificativa no processo cita urgência; anexo de cotação indica prazo ordinário. Comparação documental apenas — sem juízo de ilegalidade.",
+          "justificativa": "Urgência alegada no despacho demo.",
+          "evidencias": [
+            {
+              "tipo": "despacho",
+              "trecho": "Autoriza contratação por urgência",
+              "data": "2025-11-28"
+            },
+            {
+              "tipo": "cotacao",
+              "trecho": "Prazo de entrega 30 dias",
+              "data": "2025-11-20"
+            }
+          ]
+        },
+        "pagamentos": {
+          "status": "evidenciada",
+          "texto": "Pagamento constante na demo.",
+          "evidencias": []
+        }
+      },
+      "lacunas": ["Finalidade da verba não encontrada", "Destinação ainda não avaliada"]
+    },
+    {
+      "id": "demo-3",
+      "data_pagamento": "2026-01-20",
+      "valor_centavos": -15000,
+      "credor": "Estorno Demo",
+      "cnpj_cpf": "98.765.432/0001-10",
+      "documento": "EST 3",
+      "fonte": {
+        "titulo": "Extrato demo",
+        "tipo": "planilha"
+      },
+      "trilhas": {},
+      "lacunas": ["Trilhas omitidas na origem — tratadas como não avaliadas"]
+    }
+  ]
+}

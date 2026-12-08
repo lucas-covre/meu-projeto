@@ -1,0 +1,143 @@
+{
+  "descricao": "Extrato de trabalho das seis ordens bancárias do FNS de 2025, com URL original em cada registro. Valores em centavos.",
+  "ordens": [
+    {
+      "ano": 2025,
+      "acao_id": 70062,
+      "bloco": "Estruturação da Rede de Serviços Públicos de Saúde",
+      "grupo": "ATENÇÃO PRIMÁRIA",
+      "finalidade_acao": "RECURSOS ORIUNDOS DO FUNDO RIO DOCE - DECRETO N. 12.412, DE 18 DE MARCO DE 2025",
+      "competencia": "Única em 2025",
+      "ano_pagamento": "2025",
+      "mes_pagamento": "12",
+      "portaria_ms": "8118",
+      "processo_sei": "25000.213607/2025-45",
+      "tipo_documento_pagamento": "OB",
+      "documento_siafi": "074383",
+      "data_siafi": "17/12/2025",
+      "banco": "001",
+      "agencia": "001120",
+      "conta_corrente": "0000909033",
+      "valor_liquido_centavos": 518803713,
+      "trilha_origem": {
+        "url_api": "https://consultafns.saude.gov.br/recursos/consulta-detalhada/detalhe-pagamento?ano=2025&estado=ES&municipio=320150&cpfCnpjUg=14578805000121&acoes=70062&page=1&count=50",
+        "url_publica": "https://consultafns.saude.gov.br/#/detalhada"
+      }
+    },
+    {
+      "ano": 2025,
+      "acao_id": 70084,
+      "bloco": "Estruturação da Rede de Serviços Públicos de Saúde",
+      "grupo": "GESTÃO DO SUS",
+      "finalidade_acao": "RECURSOS ORIUNDOS DO FUNDO RIO DOCE - DECRETO N. 12.412, DE 18 DE MARCO DE 2025",
+      "competencia": "Única em 2025",
+      "ano_pagamento": "2025",
+      "mes_pagamento": "12",
+      "portaria_ms": "8118",
+      "processo_sei": "25000.212505/2025-11",
+      "tipo_documento_pagamento": "OB",
+      "documento_siafi": "074161",
+      "data_siafi": "16/12/2025",
+      "banco": "001",
+      "agencia": "001120",
+      "conta_corrente": "0000909033",
+      "valor_liquido_centavos": 296189655,
+      "trilha_origem": {
+        "url_api": "https://consultafns.saude.gov.br/recursos/consulta-detalhada/detalhe-pagamento?ano=2025&estado=ES&municipio=320150&cpfCnpjUg=14578805000121&acoes=70084&page=1&count=50",
+        "url_publica": "https://consultafns.saude.gov.br/#/detalhada"
+      }
+    },
+    {
+      "ano": 2025,
+      "acao_id": 70092,
+      "bloco": "Manutenção das Ações e Serviços Públicos de Saúde",
+      "grupo": "ATENÇÃO ESPECIALIZADA",
+      "finalidade_acao": "RECURSOS ORIUNDOS DO FUNDO RIO DOCE - DECRETO N. 12.412, DE 18 DE MARCO DE 2025",
+      "competencia": "Única em 2025",
+      "ano_pagamento": "2025",
+      "mes_pagamento": "12",
+      "portaria_ms": "8118",
+      "processo_sei": "25000.211398/2025-03",
+      "tipo_documento_pagamento": "OB",
+      "documento_siafi": "073814",
+      "data_siafi": "16/12/2025",
+      "banco": "001",
+      "agencia": "001120",
+      "conta_corrente": "0000909025",
+      "valor_liquido_centavos": 1726029300,
+      "trilha_origem": {
+        "url_api": "https://consultafns.saude.gov.br/recursos/consulta-detalhada/detalhe-pagamento?ano=2025&estado=ES&municipio=320150&cpfCnpjUg=14578805000121&acoes=70092&page=1&count=50",
+        "url_publica": "https://consultafns.saude.gov.br/#/detalhada"
+      }
+    },
+    {
+      "ano": 2025,
+      "acao_id": 70042,
+      "bloco": "Manutenção das Ações e Serviços Públicos de Saúde",
+      "grupo": "ATENÇÃO PRIMÁRIA",
+      "finalidade_acao": "RECURSOS ORIUNDOS DO FUNDO RIO DOCE - DECRETO N. 12.412, DE 18 DE MARCO DE 2025",
+      "competencia": "Única em 2025",
+      "ano_pagamento": "2025",
+      "mes_pagamento": "12",
+      "portaria_ms": "8118",
+      "processo_sei": "25000.214718/2025-79",
+      "tipo_documento_pagamento": "OB",
+      "documento_siafi": "074846",
+      "data_siafi": "22/12/2025",
+      "banco": "001",
+      "agencia": "001120",
+      "conta_corrente": "0000909025",
+      "valor_liquido_centavos": 276273100,
+      "trilha_origem": {
+        "url_api": "https://consultafns.saude.gov.br/recursos/consulta-detalhada/detalhe-pagamento?ano=2025&estado=ES&municipio=320150&cpfCnpjUg=14578805000121&acoes=70042&page=1&count=50",
+        "url_publica": "https://consultafns.saude.gov.br/#/detalhada"
+      }
+    },
+    {
+      "ano": 2025,
+      "acao_id": 70082,
+      "bloco": "Manutenção das Ações e Serviços Públicos de Saúde",
+      "grupo": "GESTÃO DO SUS",
+      "finalidade_acao": "RECURSOS ORIUNDOS DO FUNDO RIO DOCE - DECRETO N. 12.412, DE 18 DE MARCO DE 2025",
+      "competencia": "Única em 2025",
+      "ano_pagamento": "2025",
+      "mes_pagamento": "12",
+      "portaria_ms": "8118",
+      "processo_sei": "25000.212507/2025-00",
+      "tipo_documento_pagamento": "OB",
+      "documento_siafi": "073818",
+      "data_siafi": "16/12/2025",
+      "banco": "001",
+      "agencia": "001120",
+      "conta_corrente": "0000909025",
+      "valor_liquido_centavos": 22665749,
+      "trilha_origem": {
+        "url_api": "https://consultafns.saude.gov.br/recursos/consulta-detalhada/detalhe-pagamento?ano=2025&estado=ES&municipio=320150&cpfCnpjUg=14578805000121&acoes=70082&page=1&count=50",
+        "url_publica": "https://consultafns.saude.gov.br/#/detalhada"
+      }
+    },
+    {
+      "ano": 2025,
+      "acao_id": 70022,
+      "bloco": "Manutenção das Ações e Serviços Públicos de Saúde",
+      "grupo": "VIGILÂNCIA EM SAÚDE",
+      "finalidade_acao": "RECURSOS ORIUNDOS DO FUNDO RIO DOCE - DECRETO N. 12.412, DE 18 DE MARCO DE 2025",
+      "competencia": "Única em 2025",
+      "ano_pagamento": "2025",
+      "mes_pagamento": "12",
+      "portaria_ms": "8118",
+      "processo_sei": "25000.213384/2025-16",
+      "tipo_documento_pagamento": "OB",
+      "documento_siafi": "074847",
+      "data_siafi": "22/12/2025",
+      "banco": "001",
+      "agencia": "001120",
+      "conta_corrente": "0000909025",
+      "valor_liquido_centavos": 72755339,
+      "trilha_origem": {
+        "url_api": "https://consultafns.saude.gov.br/recursos/consulta-detalhada/detalhe-pagamento?ano=2025&estado=ES&municipio=320150&cpfCnpjUg=14578805000121&acoes=70022&page=1&count=50",
+        "url_publica": "https://consultafns.saude.gov.br/#/detalhada"
+      }
+    }
+  ]
+}

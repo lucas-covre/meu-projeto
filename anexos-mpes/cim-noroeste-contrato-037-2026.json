@@ -1,0 +1,64 @@
+{
+  "descricao": "Extrato de trabalho do Contrato de Programa 037/2026 com o CIM Noroeste, fonte 289902000001. Valores em centavos.",
+  "identificadores": {
+    "contrato": "037/2026",
+    "dispensa": "000008/2026",
+    "processo": "010379/2026",
+    "pncp_compra": "compras/2026/11",
+    "pncp_contrato": "contratos/2026/4",
+    "credor": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+    "cnpj_credor": "02.236.721/0001-20",
+    "fonte_recurso": "289902000001 - ACORDO SAMARCO - SAUDE",
+    "vigencia": "2026-06-01 a 2026-12-31",
+    "valor_contrato_centavos": 800000000
+  },
+  "empenhos": [
+    {
+      "empenho": "0002206/2026",
+      "valor_centavos": 550000000,
+      "acao": "2.110",
+      "liquidacao": "0003017/2026",
+      "pagamento": "0004424/2026",
+      "data_pagamento": "2026-06-16"
+    },
+    {
+      "empenho": "0002207/2026",
+      "valor_centavos": 200000000,
+      "acao": "2.113",
+      "liquidacao": "0003018/2026",
+      "pagamento": "0004425/2026",
+      "data_pagamento": "2026-06-16"
+    },
+    {
+      "empenho": "0002208/2026",
+      "valor_centavos": 50000000,
+      "acao": "2.104",
+      "liquidacao": "0003019/2026",
+      "pagamento": "0004426/2026",
+      "data_pagamento": "2026-06-16"
+    }
+  ],
+  "atos": [
+    {
+      "titulo": "Decreto 32.657/2026",
+      "data": "2026-03-18",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/59DABB3E9DEA4614A5564A95D74A3F2C.RTF"
+    },
+    {
+      "titulo": "Decreto 32.739/2026",
+      "data": "2026-04-14",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/FCCD44941B4544F7B567B8122DCA0613.pdf"
+    },
+    {
+      "titulo": "Decisão administrativa PNCP — Dispensa 000008/2026",
+      "data": "2026-05-27",
+      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/11/arquivos/1"
+    },
+    {
+      "titulo": "Contrato de Programa 037/2026",
+      "data": "2026-06-01",
+      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/contratos/2026/4/arquivos/1"
+    }
+  ],
+  "observacao": "Cadeia contratual e orçamentária comprovada por chave. Relatórios públicos de atendimentos, notas fiscais e extrato da conta do consórcio não localizados. Distinto do Contrato de Programa 015/2025 (SAMU)."
+}

@@ -1,0 +1,2048 @@
+{
+  "meta": {
+    "gerado_em": "2026-12-08T13:07:04Z",
+    "titulo": "Revisão documental objetiva — Hospital Maternidade São José / Fundação Social Rural de Colatina (2020–2026) e atos públicos atribuíveis por período",
+    "escopo": "Verificação da hipótese de tratamento indevido à Fundação Social Rural de Colatina (Hospital Maternidade São José) e de atos públicos atribuíveis ao secretário Raul Edmo Teixeira Amiti (2025–2026) e a outros responsáveis em cada período (2021–2024, esfera estadual SESA-ES/CIB e esfera federal MS/FNS), incluindo elementos que contrariem a hipótese.",
+    "principios_metodologicos": [
+      "Uso exclusivo de documentos e bases públicas abertas, sem contato com órgãos, sem autenticação, sem protocolo e sem uso do nome ou conta do usuário.",
+      "Não presunção de favorecimento, dolo ou irregularidade por cargo, assinatura formal, volume elevado de repasse ou achado de auditoria de gestão anterior.",
+      "Separação rigorosa entre atos e fatos da gestão 2021–2024 (set/2022–jan/2024 no Convênio 22/2022; início do Convênio 001/2024 em fev/2024) e da gestão 2025–2026, sem atribuição retrospectiva.",
+      "Registro segregado de ato, signatário, data, competência, motivação, benefício demonstrado e limite probatório.",
+      "Validação estrita de identidade por CNPJ e classificação explícita do vínculo por chave entre instrumentos, empenhos, liquidações e pagamentos."
+    ],
+    "imputa_irregularidade_ou_favorecimento": false,
+    "arquivo_entregue": "revisao-sao-jose.json"
+  },
+  "cobertura": {
+    "periodo_principal_execucao_financeira": "2025-01 a 2026-11 (PortalTP Colatina) e 2025-01 a 2026-10 (TCE-ES CidadES em dados.json)",
+    "periodo_historico_instrumentos_e_auditorias": "2014–2023 (série histórica de pagamentos na Auditoria CGM 025/2023, p. 8) e 2020–2026 (API PortalTP convênios, PDFs originais e auditorias CGM/SEMUS/DENASUS)",
+    "periodo_auditado_cgm_025_2023": "2022-09 a 2024-01 (17 meses do Convênio 22/2022, amostra detalhada no 2º quadrimestre jan–abr/2023)",
+    "fontes_consultadas": [
+      {
+        "sistema": "Portal da Transparência de Colatina — APIs JSON",
+        "endpoints": [
+          "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_convenios?ano=2020..2026",
+          "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_convenios_gmp_recebidos?ano=2020..2026",
+          "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_contratos?ano=2020..2026",
+          "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_contratos_fiscais?ano=2020..2026",
+          "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_documentos?tipoElementoId={56,63,420,460,518,527,535,653,1024,1434,1462,2146,2526,3249,3350}&ano=2022..2026",
+          "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_empenhos?ano=2025..2026&mes=01..12",
+          "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_liquidacoes?ano=2025..2026&mes=01..12",
+          "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_pagamentos?ano=2025..2026&mes=01..12",
+          "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_subvencoes?ano=2025&mes={02,10,11,12}"
+        ],
+        "cobertura_efetiva": "292 registros em json_convenios e 178 em json_convenios_gmp_recebidos (99 do FMS: 46 FSRC, 36 Santa Casa, 13 APAE, 4 FES); 36 PDFs originais em tid=2526 (Contratos de Gestão/Convênios Saúde); 81 relatórios em tid=56 (CGM); 30 documentos em tid=535 (Auditoria Interna em Saúde); 22 de 24 meses com dados em empenhos/liquidações/pagamentos 2025–2026 (2025-11 e 2026-12 retornaram 0 registros; 2025-02, 2025-10 e 2025-12 vieram parciais na API PortalTP)."
+      },
+      {
+        "sistema": "TCE-ES CidadES — Dados Abertos (dados.json local)",
+        "url": "https://dados.es.gov.br/dataset/tcees-empenho",
+        "cobertura_efetiva": "12.438 registros do FMS Colatina de 2025-01 a 2026-10 (6.509 em 2025; 5.929 em 2026), incluindo 302 registros da Fundação Social Rural de Colatina (R$ 330.802.481,64), 135 da Santa Casa (R$ 33.190.320,63), 91 do CIM Noroeste (R$ 35.133.512,94) e 10 de Raul Edmo Teixeira Amiti (R$ 11.951,00)."
+      },
+      {
+        "sistema": "Portal da Transparência do Hospital São José (entidade privada)",
+        "url": "https://hsaojose.org.br/transparencia",
+        "cobertura_efetiva": "12 arquivos públicos baixados e examinados (Edital/Ata/Homologação Cotação Prévia SESA-ES 005/2024 Termo de Fomento 043/2024; planilhas Captação de Recursos 2020–2024; Demonstrações Contábeis 2022–2025)."
+      },
+      {
+        "sistema": "Normativos Federais (DOU/MS/DENASUS), Estaduais (SESA-ES/CIB-ES/E-Docs) e Municipais (LegOnline/DOM-ES)",
+        "cobertura_efetiva": "Portaria SAES/MS nº 1.768/2024 (DOU 03/06/2024, renovação CEBAS); Comunicado DENASUS/SEAUD-ES nº 19877-01/2025 (28/02/2025); Portarias SESA-ES nº 076-R/2022, 042-R/2023, 046-R/2024, 064-R/2024, 166-R/2024 e 015-R/2026; Decreto Municipal nº 30.028/2025 (nomeação Raul Amiti) e Decreto nº 33.477/2026 (Coordenadoria de Contratos e Monitoramento); 6 Relatórios de Monitoramento E-Docs (2024–2026); Atas CMS 2024 e 2026."
+      }
+    ],
+    "limites_cobertura_resumo": [
+      "O texto integral do termo inicial do Convênio 22/2022 e os PDFs do 3º, 5º, 6º e 7º aditivos de 2022/2023 não foram todos localizados na mesma pasta; contudo, o 1º, 2º, 4º e 8º aditivos do Convênio 22/2022 (PDFs originais) e o Relatório CGM 025/2023 (39 p.) documentam integralmente as cláusulas e a linha do tempo.",
+      "No Convênio 001/2024, o PDF do 6º Termo Aditivo (14/07/2025, R$ 1.774.433,41) e os PDFs dos dois Apostilamentos (001/2025 e 002/2025) não estão publicados em tid=2526, constando apenas seus metadados em json_convenios; os PDFs do termo inicial e dos Aditivos 1, 2, 3, 4, 5, 7, 8, 9, 10, 11 e 12 foram lidos integralmente.",
+      "Não foram localizados os processos administrativos internos completos (notas fiscais, atestos, guias de prestação de contas, extratos bancários da conta específica Banestes ag. 0117 c/c 37.884.905) nem o relatório final de conclusão da Auditoria DENASUS 19877-01/2025."
+    ]
+  },
+  "identidade_e_segregacao_cnpj": {
+    "entidade_objeto": {
+      "razao_social": "Fundação Social Rural de Colatina",
+      "nome_fantasia": "Hospital e Maternidade São José (HMSJ)",
+      "cnpj": "27.502.715/0001-07",
+      "cnpj_numerico": "27502715000107",
+      "cnes": "2448521",
+      "natureza_juridica": "Fundação Privada sem fins lucrativos (instituída em 12/08/1968)",
+      "sede": "Ladeira Cristo Rei, nº 514, Centro, Colatina/ES, CEP 29701-400",
+      "certificacao_cebas": {
+        "vigencia_anterior": "Até 31/12/2023 (Portaria MS nº 179, de 15/02/2023)",
+        "protocolo_renovacao_tempestivo": "25000.087400/2023-47 (art. 37, §2º, LC 187/2021)",
+        "renovacao_deferida": "Portaria SAES/MS nº 1.768, de 23/05/2024 (DOU 03/06/2024), com validade de 01/01/2024 a 31/12/2026 (confirmado nas Demonstrações Contábeis 2025, Nota 24, p. 22)."
+      },
+      "conta_bancaria_especifica_convenio_001_2024": "Banestes, Agência 0117, C/C nº 37.884.905 (Cláusula 9.1 do Convênio 001/2024, p. 21)",
+      "dirigentes_verificados_em_documentos_oficiais": {
+        "diretor_presidente": "Antônio Carlos Freitas da Silva (signatário de 2022 a 2026)",
+        "vice_presidente": "Sebastião Camilo de Araújo Netto (DODE Convênio 001/2024 p. 33 e Aditivo 12 p. 2)",
+        "diretor_geral_e_clinico": "Octacílio Prata Calixto (DODE Convênio 001/2024 p. 33 e Aditivo 12 p. 2)",
+        "representante_no_cms_2026": "Lucas Venturini Castro (posse registrada na Ata CMS 11/02/2026, p. 1 e p. 6)",
+        "vinculo_pessoal_ou_societario_com_raul_amiti": "Nenhum vínculo societário, diretivo ou estatutário entre Raul Edmo Teixeira Amiti e a Fundação Social Rural de Colatina foi localizado nas fontes públicas consultadas."
+      },
+      "filiais_no_portaltp_2025_2026": "Nenhuma filial localizada; todos os 70 eventos de empenho, 270 de liquidação e 267 de pagamento no PortalTP 2025–2026 concentram-se exclusivamente no CNPJ matriz 27.502.715/0001-07 e na UG Fundo Municipal de Saúde de Colatina."
+    },
+    "orgaos_publicos_envolvidos": [
+      {
+        "orgao": "Fundo Municipal de Saúde de Colatina (FMS)",
+        "cnpj": "14.578.805/0001-21",
+        "codigo_ug_tcees": "019E0500002"
+      },
+      {
+        "orgao": "Prefeitura Municipal de Colatina (Ente Concedente)",
+        "cnpj": "27.165.729/0001-74"
+      },
+      {
+        "orgao": "Fundo Estadual de Saúde do Espírito Santo (FES / SESA-ES)",
+        "cnpj": "06.893.466/0001-40"
+      }
+    ],
+    "homonimos_segregados_e_descartados": [
+      {
+        "nome": "SAO JOSE CONSTRUTORA DE EDIFICIOS LTDA",
+        "cnpj": "34.126.311/0001-13",
+        "motivo_exclusao": "Empresa privada de construção civil (Contrato PNCP 14578805000121-2-000016/2026, nº 000073-ADS, R$ 8.759.236,01, manutenção predial por adesão à ARP 0344/2025-1 e-Compras.AM). Sem qualquer vínculo jurídico com o Hospital Maternidade São José."
+      },
+      {
+        "nome": "SAO JOSE DISTRIBUICAO LTDA",
+        "cnpj": "56.210.262/0001-35",
+        "motivo_exclusao": "Empresa privada fornecedora de mobiliário na Prefeitura Municipal de Colatina (ARP nº 000158/2026, R$ 70.044,00). Sem vínculo com o Hospital Maternidade São José."
+      },
+      {
+        "nome": "Obras de água em São José de Cantão (SANEAR)",
+        "cnpj": "N/A (localidade rural)",
+        "motivo_exclusao": "Referência geográfica (Rua Vicente Ribon, São José de Cantão) em contratos/dispensas do SANEAR (ex.: Dispensa 113/2022, Contratos 43/2022 e 51/2022)."
+      }
+    ],
+    "comparaveis_identificados_por_cnpj": [
+      {
+        "entidade": "Sociedade Provedora da Santa Casa de Misericórdia de Colatina (Hospital Dilo Binda)",
+        "cnpj": "13.769.132/0001-24",
+        "cnes": "2448637",
+        "papel_comparavel": "Principal comparável hospitalar filantrópico local (101 leitos — 10 UTI, 16 maternidade, 23 cirurgia geral, 20 saúde mental, 26 clínica médica —, média/alta complexidade e PA 24h; contratualizada sob Convênios 11/2023, 12/2023 e novo Convênio 024/2026 assinado por Raul Amiti em 21/05/2026)."
+      },
+      {
+        "entidade": "Associação de Pais e Amigos dos Excepcionais de Colatina (APAE)",
+        "cnpj": "27.091.495/0001-68",
+        "papel_comparavel": "Entidade filantrópica conveniada ao FMS (CER IV / Rede de Cuidados à Pessoa com Deficiência — Convênios 12/2021 e 034/2026 + termos de fomento de emendas parlamentares)."
+      },
+      {
+        "entidade": "Consórcio Público da Região Noroeste (CIM Noroeste)",
+        "cnpj": "02.236.721/0001-20",
+        "papel_comparavel": "Consórcio público interfederativo (2º maior credor do FMS em 2025–2026: R$ 35,13 mi TCE-ES; contratos de programa SAMU 192, consultas/exames e execução de recursos Acordo Samarco)."
+      }
+    ]
+  },
+  "documentos_originais": [
+    {
+      "id": "DOC-01",
+      "titulo": "Relatório de Auditoria Governamental CGM 025/2023 (Processo 3000/2024) — Convênio 22/2022 HMSJ",
+      "orgao": "Controladoria-Geral do Município de Colatina (CGM)",
+      "data": "2024-01-30 (criação) / 2024-05-15 (assinatura) / 2024-08-02 (publicação)",
+      "paginas": 39,
+      "paginas_chave": "p. 1-3 (resumo/índice), p. 4-8 (perfil assistencial e série histórica 2014-2023), p. 9-16 (questões, limitações e análise do 2º quadrimestre jan-abr/2023), p. 17-32 (Achados 2.1 a 2.7 e conclusão), p. 33-39 (Anexo I matriz de risco dos 7 achados)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/56/1a13ee7303ded4d6a225b865edf89878.pdf",
+      "arquivo_local": "anexos-mpes/auditoria-hospital-sao-jose.pdf"
+    },
+    {
+      "id": "DOC-02",
+      "titulo": "Relatório de Auditoria CGM — Contas de Gestão 2025 do FMS (Processo 6.837/2025)",
+      "orgao": "Controladoria-Geral do Município de Colatina (CGM)",
+      "data": "2026-03-11",
+      "paginas": 78,
+      "paginas_chave": "p. 1 (Ordenador de Despesa: Raul Edmo Teixeira Amiti), p. 12 (Quadro 01 contas BB Rio Doce na fonte 1.899.0200.0001), p. 20-31 (despesa sem prévio empenho), p. 59-65 (passivos antigos 2018-2020), p. 76-77 (Recomendações I a IX, inclusive Rec. VI contra atestos genéricos e exigindo motivação para anulações de empenho)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/C89B949A1C6D414784497A1B10273042.pdf",
+      "arquivo_local": "anexos-mpes/pca-fundo-saude-2025.pdf"
+    },
+    {
+      "id": "DOC-03",
+      "titulo": "Convênio de Contratualização nº 001/2024 (Processo 001886/2024) — FMS Colatina x Fundação Social Rural de Colatina",
+      "orgao": "Prefeitura Municipal de Colatina / SEMUS / FMS",
+      "data": "2024-02-01",
+      "paginas": 78,
+      "paginas_chave": "p. 1 (partes, CNPJ 27.502.715/0001-07, base legal art. 184 Lei 14.133/2021, Lei 8.080/90, Portarias SESA 076-R/2022 e 042-R/2023), p. 15-20 (Cláusulas 6ª e 7ª: R$ 111.723.349,56/12 meses, pré-fixado 70%/30% e pós-fixado), p. 21 (conta Banestes ag. 0117 c/c 37.884.905), p. 22-24 (Cláusula 10ª: Comissão e tabela de desconto Score), p. 25-28 (Cláusulas 11ª a 14ª: auditoria independente, vedação de retroatividade, prestação de contas), p. 31 (assinatura Michel Fernando Barth e Antônio Carlos Freitas da Silva), p. 32-78 (Anexo I DODE 01/02/2024 a 31/01/2025)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/12CDF619E5434049B48FF6993E24AAA7.pdf"
+    },
+    {
+      "id": "DOC-04",
+      "titulo": "1º Termo Aditivo ao Convênio 001/2024 (Processo 09621/2024 — Portaria SESA 046-R)",
+      "orgao": "SEMUS / FMS Colatina",
+      "data": "2024-05-10",
+      "paginas": 2,
+      "paginas_chave": "p. 1-2 (+R$ 8.101.049,76 — 23 novos leitos com recurso estadual, Ofício SEMUS/GS 344/2024)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/E01E071ED5A344E8871BD5425B262095.pdf"
+    },
+    {
+      "id": "DOC-05",
+      "titulo": "2º Termo Aditivo ao Convênio 001/2024 (Processo 028292/2024 — Portaria GM/MS 5.585/2024)",
+      "orgao": "SEMUS / FMS Colatina",
+      "data": "2024-12-27 (assinaturas digitais em 2024-12-30)",
+      "paginas": 49,
+      "paginas_chave": "p. 1-2 (+R$ 600.000,00, vigência 01/12/2024 a 31/01/2025, Portaria GM/MS 5.585/2024 e Resolução CIR Central Norte 060/2022, assinado por Michel Fernando Barth e Antônio Carlos Freitas da Silva)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/A0AD40F3C2E0450CB7EC6716F907BD01.pdf"
+    },
+    {
+      "id": "DOC-06",
+      "titulo": "3º Termo Aditivo ao Convênio 001/2024 (Processo 1125/2025 — Prorrogação 01/02/2025 a 31/05/2025)",
+      "orgao": "SEMUS / FMS Colatina",
+      "data": "2025-01-31",
+      "paginas": 48,
+      "paginas_chave": "p. 1-2 (prorrogação por 4 meses, R$ 42.041.583,08, Ofício SEMUS/GS 032/2025, assinado por Raul Edmo Teixeira Amiti e Antônio Carlos Freitas da Silva)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/0AAE686E13E948EE96247FE74D3C26F9.pdf"
+    },
+    {
+      "id": "DOC-07",
+      "titulo": "4º Termo Aditivo ao Convênio 001/2024 (Processo 004128/2025 — Rede Alyne / Portaria GM/MS 6.220/2024)",
+      "orgao": "SEMUS / FMS Colatina",
+      "data": "2025-03-25",
+      "paginas": 47,
+      "paginas_chave": "p. 1-2 (PDF digitalizado lido visualmente: +R$ 1.630.277,28, Portaria GM/MS 6.220 de 22/12/2024, Ofício SEMUS/GS 097/2025, fontes federais 160000000003 e 160000000018, assinado digitalmente em 25/03/2025 por Raul Edmo Teixeira Amiti e Antônio Carlos Freitas da Silva)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/57F11364883E48EF86612B2AB42020DA.pdf"
+    },
+    {
+      "id": "DOC-08",
+      "titulo": "5º Termo Aditivo ao Convênio 001/2024 (Processo 11227/2025 — Prorrogação 01/06/2025 a 30/09/2025)",
+      "orgao": "SEMUS / FMS Colatina",
+      "data": "2025-05-30",
+      "paginas": 49,
+      "paginas_chave": "p. 1-2 (prorrogação por 4 meses, R$ 43.466.619,16, Ofício SEMUS/GS 288/2025, assinado por Raul Edmo Teixeira Amiti e Antônio Carlos Freitas da Silva)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/1712F1222A914EC5A67F74AB4B077EC0.pdf"
+    },
+    {
+      "id": "DOC-09",
+      "titulo": "7º Termo Aditivo ao Convênio 001/2024 (Portaria GM/MS 7.120/2025)",
+      "orgao": "SEMUS / FMS Colatina",
+      "data": "2025-08-11",
+      "paginas": 49,
+      "paginas_chave": "p. 1-2 (+R$ 1.531.830,16 de 15/08/2025 a 30/09/2025, Portaria GM/MS 7.120 de 10/06/2025, assinado digitalmente por Raul Edmo Teixeira Amiti e Antônio Carlos Freitas da Silva)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/B1F3BCA0F0B040E1887041880A3DA4EC.pdf"
+    },
+    {
+      "id": "DOC-10",
+      "titulo": "8º Termo Aditivo ao Convênio 001/2024 (Prorrogação 01/10/2025 a 31/01/2026)",
+      "orgao": "SEMUS / FMS Colatina",
+      "data": "2025-09-30",
+      "paginas": 52,
+      "paginas_chave": "p. 1-2 (+R$ 44.896.172,12, Ofício SEMUS/GS 502/2025, relatório CAOFI e Notas de Pré-Empenho 169-171/2025, fontes federais/estaduais 160000000003, 162100000004 e 160000000018, assinado por Raul Edmo Teixeira Amiti e Antônio Carlos Freitas da Silva)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/490F179D7FA94C838260B6FC72FD0BB9.pdf"
+    },
+    {
+      "id": "DOC-11",
+      "titulo": "9º Termo Aditivo ao Convênio 001/2024 (Processo 2188/2026 — Prorrogação 12 meses 01/02/2026 a 31/01/2027)",
+      "orgao": "SEMUS / FMS Colatina",
+      "data": "2026-01-30",
+      "paginas": 57,
+      "paginas_chave": "p. 1-3 (R$ 134.688.516,36 incluindo R$ 180.000,00 Portaria GM/MS 7.648/2025 Banco de Leite Humano; Ofício SEMUS/GS 016/2026; Cláusula 4ª p. 2 inclui fontes 160000000003, 162100000004, 160000000018 e 189902000001 Acordo Samarco; assinado digitalmente em 30/01/2026 por Raul Edmo Teixeira Amiti e Antônio Carlos Freitas da Silva)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/E9C8DD1A0E154D2B91B5914660542DCB.pdf"
+    },
+    {
+      "id": "DOC-12",
+      "titulo": "10º Termo Aditivo ao Convênio 001/2024 (Processo 007170/2026 — Resolução CIB 005/2026 e Portaria SESA 015-R/2026)",
+      "orgao": "SEMUS / FMS Colatina",
+      "data": "2026-05-04 (assinaturas digitais 2026-05-05 e 2026-05-06)",
+      "paginas": 2,
+      "paginas_chave": "p. 1-2 (PDF digitalizado lido visualmente: +R$ 2.566.047,00 com efeitos financeiros a partir de março/2026, Ofício SEMUS/GS 168/2026, Resolução CIB/SUS-ES 005/2026 e Portaria Estadual 015-R de 06/03/2026; fontes 160000000003, 162100000004 e 262100000004; assinado por Raul Edmo Teixeira Amiti e Antônio Carlos Freitas da Silva)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/60EBA1888FF74B58927C363B4CA03D1C.pdf"
+    },
+    {
+      "id": "DOC-13",
+      "titulo": "11º Termo Aditivo ao Convênio 001/2024 (Portaria GM/MS 9.760/2025 — Programa Agora Tem Especialistas)",
+      "orgao": "SEMUS / FMS Colatina",
+      "data": "2026-06-29",
+      "paginas": 2,
+      "paginas_chave": "p. 1-2 (+R$ 2.277.770,82 com efeitos financeiros a partir de maio/2026, sendo R$ 2.097.770,82 da Portaria GM/MS 9.760/2025; Ofício SEMUS/GS 363/2026 e despacho da Auditoria-SEMUS; fonte federal 160000000003; assinado por Raul Edmo Teixeira Amiti e Antônio Carlos Freitas da Silva)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/DC419FBDE0F145C6805C0DEAEB7989DE.pdf"
+    },
+    {
+      "id": "DOC-14",
+      "titulo": "12º Termo Aditivo / DODE atualizado do Convênio 001/2024 (01/09/2026 a 31/01/2027)",
+      "orgao": "SEMUS / FMS Colatina",
+      "data": "2026-10-01 / 2026-10-05 (assinaturas digitais)",
+      "paginas": 56,
+      "paginas_chave": "p. 1-2 (DODE 01/09/2026 a 31/01/2027 e estrutura administrativa da FSRC), p. 14-16 (leitos, valores unitários de consulta Portaria SESA 166-R/2024, 2.987 consultas autorregulação + 1.263 regulação municipal/mês, item 9.2 Comissão SESA/SEMUS), p. 55-56 (prazo de 48h úteis para correção na avaliação in loco; assinaturas digitais Antônio Carlos Freitas da Silva em 01/10/2026 e Raul Edmo Teixeira Amiti em 05/10/2026)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/ACD170D96C2447FD98588B09542D6DB7.pdf"
+    },
+    {
+      "id": "DOC-15",
+      "titulo": "Relatórios de Monitoramento Quadrimestral do Convênio 001/2024 (1ºQ 2024 ao 6ºQ 2026 — 6 documentos E-Docs)",
+      "orgao": "Equipe Conjunta de Monitoramento SESA-ES (SRSC/NRA-Colatina) e SEMUS Colatina",
+      "data": "2024-08-20 a 2026-03-12",
+      "paginas": "123 páginas totais (22 + 19 + 19 + 18 + 25 + 20)",
+      "paginas_chave": "1ºQ (E-Docs 2024-CZCPMG, p. 1, 20-22: 86,18%); 2ºQ (E-Docs 2024-30LDZ4, p. 1, 17-19: 91,75%); 3ºQ (E-Docs 2025-GN3H5B, p. 1, 17-19: 99,50%); 4ºQ (E-Docs 2025-KS2R5B, p. 1, 17-18: 100,00%); 5ºQ (E-Docs 2025-29TBGS, p. 1, 24-25: 98,75%); 6ºQ (E-Docs 2026-BVKXM7, p. 1, 16-20: 100,00%)",
+      "urls": [
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/E0C521D216F145F3B156938C7F4E6110.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/051F1BCCB134446C939C6C1650099000.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/D10948F086434335A6C392B0098A943C.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/899710D2E8974939A707DC8F7BC61799.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/179714C4F2A440108A99624B5953E237.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/C4CCB5AC91C6459CADA67D2E9490C3A1.pdf"
+      ]
+    },
+    {
+      "id": "DOC-16",
+      "titulo": "Termos Aditivos 01, 02, 04 e 08 ao Convênio 22/2022 e Convênio 031/2023 (Piso Nacional da Enfermagem)",
+      "orgao": "SEMUS / FMS Colatina (gestão 2021–2024)",
+      "data": "2022-10-10 a 2024-03-06",
+      "paginas": "96 páginas combinadas (2 + 2 + 44 + 46 + 2)",
+      "paginas_chave": "Aditivo 02 (09/08/2023, +R$ 1.679.302,92, Michel Barth); Aditivo 04 (31/08/2023, R$ 18.253.267,76, 01/09 a 31/10/2023, Michel Barth); Aditivo 08 (28/12/2023, Proc. 030890/2023, prorrogação jan/2024, p. 1-2 lidas visualmente, Michel Barth); Convênio 031/2023 Aditivo 02 (06/03/2024, R$ 8.650.009,55, Michel Barth)",
+      "urls": [
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/1398E2DBB15EAF14A9EF46CE41EF3D84.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/09E6F6A4B8A78C67486CBD4446C99034.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/C6E5CE20384E68DE15A6AB4AB001839D.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/10FFD0D81A70E08888343EDBE21C5619.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/57B62CE67F511AA189F2C55D842EF80A.pdf"
+      ]
+    },
+    {
+      "id": "DOC-17",
+      "titulo": "Comunicado de Auditoria DENASUS/SEAUD-ES nº 19877-01/2025 — Oncologia (UNACON) Hospital São José",
+      "orgao": "Ministério da Saúde / DENASUS / SEAUD-ES",
+      "data": "2025-02-28",
+      "paginas": 4,
+      "paginas_chave": "p. 1-2 (endereçado a Raul Edmo Teixeira Amiti, auditando produção SIA/SIH de oncologia do período jul/2023 a jun/2024 — gestão anterior — no Hospital São José, CNES 2448521)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/141/eb156cd34b375a8619762e6b84184036.pdf"
+    },
+    {
+      "id": "DOC-18",
+      "titulo": "Planos Anuais de Auditoria de Saúde (PAAS 2025 e PAAS 2026) e Conclusão PAAS 2025",
+      "orgao": "Auditoria Interna em Saúde / SEMUS Colatina",
+      "data": "2025 e 2026",
+      "paginas": "20 páginas combinadas (8 + 3 + 9)",
+      "paginas_chave": "PAAS 2025 p. 4 (estudo de impacto do Convênio 001/2024, orientação técnica à Comissão de Monitoramento para Protocolo de Monitoramento de Convênios, diagnóstico PS Pediátrico HMSJ); PAAS 2026 p. 2-3 (ações simétricas de gestão de convênios para HMSJ e Santa Casa, prestação de contas de emendas parlamentares, continuidade Auditoria Oncologia HMSJ, estudo OPME HMSJ); Conclusão PAAS 2025 (9 p. não pesquisáveis/imagem)",
+      "urls": [
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/141/6e6a547217779dcbbbbbda6275792fba.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/DAA18F9919E44A59A0CE618F07737FE5.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/141/f82831af0dc156d3fff12ea049303ec5.pdf"
+      ]
+    },
+    {
+      "id": "DOC-19",
+      "titulo": "Ata da Reunião Ordinária do Conselho Municipal de Saúde de Colatina (11/02/2026) e Atas 2024/2026",
+      "orgao": "Conselho Municipal de Saúde de Colatina (CMS)",
+      "data": "2026-02-11 (e atas de fev/mar 2024 e fev/mar 2026)",
+      "paginas": 6,
+      "paginas_chave": "p. 1 (posse de Lucas Venturini Castro como titular do H.M. São José; férias de Raul Amiti cobertas por Lucas Freitas Roque), p. 3-4 linhas 149-173 (presidenta Teany Moreira relata repasses de 2025 ao HMSJ sem passagem pelo CMS e cobra envio de aditivos; Lucas Roque explica fluxo InvestSUS de emendas carimbadas e nova Portaria GM/MS 10.619 de 19/01/2026), p. 5-6 (assinaturas)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/8AF8CBA09CAF462483CE0C0B7EE54608.pdf"
+    },
+    {
+      "id": "DOC-20",
+      "titulo": "Demonstrações Contábeis 2025, 2024 e 2023 e Planilhas de Captação de Recursos (Portal da Transparência do Hospital São José)",
+      "orgao": "Fundação Social Rural de Colatina (CNPJ 27.502.715/0001-07)",
+      "data": "2026-02-27 (assinatura Demonstrações 2025)",
+      "paginas": "23 p. (2025), 25 p. (2024), 26 p. (2023)",
+      "paginas_chave": "2025 p. 1-6 (receita líquida R$ 176,73 mi; convênios R$ 139,18 mi; subvenções R$ 37,15 mi; superávit R$ 26,95 mi), p. 7-8 (189.880 atendimentos SUS em 2025; 100% SUS após ago/2025), p. 22 (Nota 24: CEBAS renovado pela Portaria SAES/MS 1.768/2024, DOU 03/06/2024, válido 01/01/2024 a 31/12/2026; Nota 25: 99,91% internações SUS em 2025 vs 94,26% em 2024). Ausente relatório de auditoria independente nos 3 exercícios publicados.",
+      "urls": [
+        "https://hsaojose.org.br/transparencia",
+        "https://hsaojose.org.br/api/public/transparencia/cmu3bh5e200081mlhhceu7ppq/arquivo",
+        "https://hsaojose.org.br/api/public/transparencia/cmu3bh5tb00091mlh799hbdy5/arquivo",
+        "https://hsaojose.org.br/api/public/transparencia/cmu3bh4lg00031mlhx7utaord/arquivo"
+      ]
+    },
+    {
+      "id": "DOC-21",
+      "titulo": "Auditorias CGM anteriores sobre contratualizações hospitalares e monitoramento (Ação 016/2021, Ação 006/2022 e Ação 004/2024)",
+      "orgao": "Controladoria-Geral do Município de Colatina (CGM)",
+      "data": "2021, 2022 e 2024 (Proc. 7588/2024)",
+      "paginas": "80 páginas combinadas (26 + 6 + 48)",
+      "paginas_chave": "Ação 016/2021 p. 14-19 (deficiências históricas comuns a HMSJ e Santa Casa; p. 19 registra que o valor de complementação municipal de exames pago à Santa Casa era maior que o pago ao HMSJ; p. 22 conclui que os instrumentos são os recomendados pelas normas SUS); Ação 004/2024 p. 1-11, 27-29 (monitoramento apenas de PAFIs 2021-2022, sem cobrir ainda a Ação 025/2023)",
+      "urls": [
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/33EFF4A221713D2BABAEDDEAA512A948.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/35679264C234DFA00331D9855D94A744.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/56/928fa024f405a3d66ed6bd3b0a654a60.pdf"
+      ]
+    },
+    {
+      "id": "DOC-22",
+      "titulo": "Instrumentos comparáveis vigentes — Tabela FMS 2025, Convênios Santa Casa (012/2023 e 024/2026 + Aditivos 1 e 2) e APAE (034/2026 + Auditoria 2025)",
+      "orgao": "SEMUS / FMS Colatina",
+      "data": "2023 a 2026",
+      "paginas": "312 páginas combinadas",
+      "paginas_chave": "Instrumentos vigentes FMS 2025 (p. 1: quadro comparativo mensal HMSJ R$ 10,84 mi x Santa Casa R$ 1,25 mi x APAE R$ 44 mil x CIM Noroeste R$ 155 mil); Santa Casa Convênio 024/2026 Aditivo 1 (01/07/2026, p. 1-2: +R$ 204.732,91 Portaria GM/MS 9.760/2025, assinado por Raul Amiti e Maria Emília Brumatti); Santa Casa Aditivo 2 (17/08/2026, p. 1-4: DODE 01/09/2026 a 31/05/2027, 101 leitos, assinado por Raul Amiti); APAE Convênio 034/2026 (assinado por Raul Amiti) e Auditoria APAE 2025 (p. 11-12)",
+      "urls": [
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/195/439c3389711b688340b41da247a0d113.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/195/49bbd9d0858cb07640b80be8a44b2b9f.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/FEA513145113439093B591B8C47B0511.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/A1125D07E56C4720BFA6BCE291D3BFA6.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/8B119E7675C549679CF1D48E289190D6.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/F045BA431AAD4005A2BE09057CDCA71B.pdf",
+        "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/141/6e4078c4ed2f3e903dd56f44e742dac5.pdf"
+      ]
+    },
+    {
+      "id": "DOC-23",
+      "titulo": "DOM/ES Edição nº 2.769 (27/05/2025, p. 96) — Portarias SEMUS 21/2025 e 22/2025 (publicado sob rótulo de Comissões de Monitoramento)",
+      "orgao": "SEMUS Colatina / DOM-ES",
+      "data": "2025-05-27",
+      "paginas": 1,
+      "paginas_chave": "p. 1 (contém Portaria SEMUS 21/2025 designando gestor/fiscais do Contrato 022/2025 com CIM Noroeste e início da Portaria 22/2025 de sindicância, ambas de Raul Amiti; NÃO contém portaria de designação da Comissão do Convênio 001/2024)",
+      "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/195/6be4a92310fe919f0fd7ba9d754938b2.pdf"
+    }
+  ],
+  "selecao_e_justificativas_juridicas": {
+    "regime_juridico": "Participação complementar de entidade filantrópica sem fins lucrativos no SUS por meio de Convênio de Contratualização (CF/88 art. 199 §1º; Lei nº 8.080/1990 arts. 24 e 25 — preferência legal a entidades filantrópicas; Lei nº 14.133/2021 art. 184; Portaria de Consolidação MS nº 2/2017 Anexo XXIV; Portaria Estadual SESA-ES nº 076-R/2022 atualizada pela Portaria nº 042-R/2023). Por força do art. 3º, IV, da Lei nº 13.019/2014 (MROSC), convênios e contratos com entidades filantrópicas no âmbito do SUS possuem regime próprio, distinto do chamamento público geral de OSCs.",
+    "justificativa_assistencial_e_exclusividade_regional": "Segundo o Plano Municipal de Saúde 2022–2025 (transcrito na Auditoria CGM 025/2023, pp. 6-7) e o DODE do Convênio 001/2024 (Aditivo 12, pp. 14-16), o Hospital Maternidade São José é hospital geral filantrópico de média e alta complexidade com mais de 200 leitos (211 leitos contratualizados no 6º quadrimestre), único prestador de referência para a Região Central Norte do ES em UNACON (Oncologia de alta complexidade), Cardiologia e Hemodinâmica 24h, Maternidade de Alto Risco, 20 leitos de UTI Neonatal, 10 leitos de UTI Pediátrica, 40 leitos de UTI Adulto e único Banco de Leite Humano das regiões Norte e Central do Estado. Em 2025, 99,91% das internações foram SUS (189.880 atendimentos SUS; 100% SUS a partir de setembro/2025).",
+    "origem_das_deliberacoes_de_valor": "Os valores e metas do componente pré-fixado (leitos e incentivos) e pós-fixado (produção ambulatorial/hospitalar, APACs, FAEC e OPME) são parametrizados por portarias federais do Ministério da Saúde, portarias estaduais da SESA-ES (076-R/2022, 042-R/2023, 061-R/2023, 046-R/2024, 166-R/2024, 015-R/2026) e pactuações na CIB/SUS-ES e CIR Central Norte — não por fixação discricionária unilateral do Secretário Municipal de Saúde.",
+    "observacao_sobre_termos_de_fomento_emendas": "Os 22 Termos de Fomento firmados com a FSRC em 2025–2026 (e mais de 10 similares com a Santa Casa no mesmo período) correspondem a transferências fundo a fundo de emendas parlamentares federais (individuais, de bancada e de comissão — Propostas InvestSUS/FNS) com beneficiário e finalidade já indicados na origem legislativa e validados pelo Ministério da Saúde, conforme registrado nos objetos em json_convenios, nas fontes contábeis do PortalTP e na Ata CMS de 11/02/2026 (pp. 3-4)."
+  },
+  "convenio_22_2022_e_instrumentos_anteriores": {
+    "serie_historica_pagamentos_2014_2023_cgm_p8": [
+      {
+        "ano": 2014,
+        "total_pago_brl": 23905758.48
+      },
+      {
+        "ano": 2015,
+        "total_pago_brl": 24039389.24
+      },
+      {
+        "ano": 2016,
+        "total_pago_brl": 22075320.55
+      },
+      {
+        "ano": 2017,
+        "total_pago_brl": 32481699.71
+      },
+      {
+        "ano": 2018,
+        "total_pago_brl": 33872207.2
+      },
+      {
+        "ano": 2019,
+        "total_pago_brl": 43990308.31
+      },
+      {
+        "ano": 2020,
+        "total_pago_brl": 53905374.73
+      },
+      {
+        "ano": 2021,
+        "total_pago_brl": 56802802.0
+      },
+      {
+        "ano": 2022,
+        "total_pago_brl": 73222149.62
+      },
+      {
+        "ano": 2023,
+        "total_pago_brl": 124713446.77
+      }
+    ],
+    "nota_serie_historica": "A curva crescente desde 2014 (R$ 23,91 mi -> R$ 53,91 mi em 2020 -> R$ 73,22 mi em 2022 -> R$ 124,71 mi em 2023 -> R$ 168,24 mi em 2025) atravessa três gestões municipais distintas e reflete a adesão à Política Estadual de Contratualização (Portaria SESA 076-R/2022), a ampliação de leitos/serviços de alta complexidade (ex.: +23 leitos em 2024, Radioterapia em 2026), o Piso Nacional da Enfermagem (a partir de out/2023) e a expansão das emendas parlamentares federais.",
+    "instrumentos_anteriores_publicos_2020_2023": [
+      {
+        "ano": 2020,
+        "numero": "000002/2020",
+        "processo": "033310",
+        "data_assinatura": "2020-03-19",
+        "categoria": "Fornecimento de Materiais Hospitalares",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 700000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a Cooperacao Financeira objetivando a efetuacao dos pagamentos as empresas Macmed Comercio de Material Hospitalar LTDA, Biotronik Comercial Medica LTDA, Medtronic Comercial LTDA, U.L. Quimica e Cientifica LTDA, Emil"
+      },
+      {
+        "ano": 2020,
+        "numero": "000003/2020",
+        "processo": "008990",
+        "data_assinatura": "2020-05-29",
+        "categoria": "Pagamentos a empresas",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 500000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a Cooperacao Financeira objetivando a realizacao dos pagamentos as empresas Medical Suture Comercio LTDA, Emilcardio Produtos Hospitalares e Medtronic Comercial LTDA que fornecem materiais hospitalares a Fundacao So"
+      },
+      {
+        "ano": 2021,
+        "numero": "000008/2021",
+        "processo": "016989",
+        "data_assinatura": "2021-10-01",
+        "categoria": "Convenio",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 54690747.86,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "1.1 - O presente convenio tem por objetivo integrar a CONVENENTE ao Sistema Unico de Saude   SUS e definir a sua insercao na rede regionalizada e hierarquizada de acoes e servicos de saude hospitalar e/ou ambulatorial, em seus diversos niveis de complexid",
+        "observacao_api": "Registro apareceu 3 vezes em json_convenios_gmp_recebidos (snapshots de valor/situação); mantida a última versão consolidada."
+      },
+      {
+        "ano": 2022,
+        "numero": "000003/2022",
+        "processo": "000434",
+        "data_assinatura": "2022-04-20",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 957490.49,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira de R$ 957.490,49 (novecentos e cinquenta e sete mil e quatrocentos e noventa reais e quarenta e nove centavos) sem apresentar contrapartida, para pagamentos vencidos e a vencer de materiais c"
+      },
+      {
+        "ano": 2022,
+        "numero": "000004/2022",
+        "processo": "000435",
+        "data_assinatura": "2022-04-20",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 150000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira de R$ 150.000,00 (cento e cinquenta mil reais) sem apresentar contrapartida, para pagamentos vencidos e a vencer de materiais consignados, servicos de terceiros, contas de consumo (agua, ener"
+      },
+      {
+        "ano": 2022,
+        "numero": "000017/2022",
+        "processo": "005961",
+        "data_assinatura": "2022-05-13",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 250000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o auxilio financeiro no valor de R$ 250.000,00 (duzentos e cinquenta mil reais), sem apresentar contrapartida, para pagamentos vencidos e a vencer de materiais consignados, servicos de terceiros, contas de consumo ("
+      },
+      {
+        "ano": 2022,
+        "numero": "000022/2022",
+        "processo": "020644",
+        "data_assinatura": "2022-09-29",
+        "categoria": "Convenio",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 155458499.89,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "1.1 - O presente CONVENIO tem por objeto integrar o HOSPITAL SAO JOSE ao Sistema Unico de Saude   SUS da rede complementar e, definir a sua insercao na rede regionalizada e hierarquizada de acoes e servicos de saude, que contempla a atencao hospitalar e a"
+      },
+      {
+        "ano": 2022,
+        "numero": "000024/2022",
+        "processo": "029064",
+        "data_assinatura": "2022-12-26",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 360000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o repasse de R$ 360.000,00 (trezentos e sessenta mil reais), sem apresentar contrapartida, para pagamentos vencidos e a vencer de materiais consignados, servicos de terceiros, contas de consumo (agua, energia eletri"
+      },
+      {
+        "ano": 2023,
+        "numero": "000003/2023",
+        "processo": "000401",
+        "data_assinatura": "2023-03-16",
+        "categoria": "Convenio",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 135881.45,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "O presente convenio tem por objeto a transferencia de recursos ao Fundo Municipal de Saude de Colatina, repasse imediato em parcela unica, referente ao Auxilio Financeiro destinado as entidades filantropicas e sem fins lucrativos de acordo com a Lei Compl"
+      },
+      {
+        "ano": 2023,
+        "numero": "000007/2023",
+        "processo": "000401",
+        "data_assinatura": "2023-06-26",
+        "categoria": "Convenio",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 4587376.29,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "O presente Convenio tem por objeto a transferencia de recursos referente ao auxilio financeiro destinado as entidades filantropicas e sem fins lucrativos que complementam o Sistema Unico de Saude   SUS, de acordo com a Portaria GM/MS Nº 443, de 03 de abri"
+      },
+      {
+        "ano": 2023,
+        "numero": "000026/2023",
+        "processo": "020384",
+        "data_assinatura": "2023-10-11",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 3500000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira de R$ 3.500.000,00 (tres milhoes e quinhentos mil reais) sem inclusao de contrapartida, para pagamentos vencidos e a vencer de materiais, medicamentos (mat/med), materiais consignados, servic"
+      },
+      {
+        "ano": 2023,
+        "numero": "000027/2023",
+        "processo": "020382",
+        "data_assinatura": "2023-10-11",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 3500000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "1.1 - Constitui objeto deste Termo de Fomento a cooperacao financeira de R$ 3.500.000,00 (tres milhoes e quinhentos mil reais) sem inclusao de contrapartida, para pagamentos vencidos e a vencer de materiais, medicamentos (mat/med), materiais consignados,"
+      },
+      {
+        "ano": 2023,
+        "numero": "000031/2023",
+        "processo": "025081",
+        "data_assinatura": "2023-10-25",
+        "categoria": "Convenio",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 34854585.22,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "O presente Convenio tem por objeto o repasse financeiro no valor total de R$ 5.507.077,22 (cinco milhoes, quinhentos e sete mil, setenta e sete reais e vinte e dois centavos) sem apresentar contrapartida, para pagamentos do piso nacional da enfermagem e s"
+      },
+      {
+        "ano": 2023,
+        "numero": "000035/2023",
+        "processo": "029017",
+        "data_assinatura": "2023-12-26",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 250000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira de R$250.000,00 (duzentos e cinquenta mil reais) sem inclusao de contrapartida, para pagamentos vencidos e a vencer de materiais, medicamentos (mat/med), materiais consignados, servicos de t"
+      },
+      {
+        "ano": 2023,
+        "numero": "000036/2023",
+        "processo": "029018",
+        "data_assinatura": "2023-12-26",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 500000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira de R$500.000,00 (quinhentos mil reais) sem inclusao de contrapartida, para pagamentos vencidos e a vencer de materiais, medicamentos (mat/med), materiais consignados, servicos de terceiros, c"
+      }
+    ],
+    "convenio_22_2022_detalhamento": {
+      "numero": "000022/2022",
+      "processo_origem": "020644/2022",
+      "assinatura": "2022-09-29",
+      "vigencia_total": "2022-09-01 a 2024-01-31 (17 meses: 12 meses iniciais + prorrogações pelos Aditivos 4, 6, 7 e 8)",
+      "valor_anual_inicial_brl": 106289053.68,
+      "valor_acumulado_portaltp_brl": 155458499.89,
+      "gestao_e_signatario_publico": "Gestão 2021–2024; Secretário Municipal de Saúde Michel Fernando Barth (verificado nos PDFs originais dos Aditivos 2, 4 e 8).",
+      "signatario_entidade": "Antônio Carlos Freitas da Silva (Diretor-Presidente da Fundação Social Rural de Colatina).",
+      "aditivos_registrados_auditoria_025_2023_p31": [
+        {
+          "aditivo": "1º Aditivo",
+          "data": "2022-10-10",
+          "alteracao": "Sem alteração de prazo e valor (ajuste Cláusula 5.10 / Cláusula 7ª, Proc. 225/2023)"
+        },
+        {
+          "aditivo": "2º Aditivo",
+          "data": "2023-08-09",
+          "alteracao": "+R$ 1.679.302,92 (aumento teto mensal FAEC/atenção especializada, Proc. 014641/2023, fonte federal 160000000003, assinado por Michel Barth em 14/08/2023)"
+        },
+        {
+          "aditivo": "3º Aditivo",
+          "data": "2023-08-18",
+          "alteracao": "Alteração de valor (Portaria GM/MS)"
+        },
+        {
+          "aditivo": "4º Aditivo",
+          "data": "2023-08-31",
+          "alteracao": "Prorrogação por 60 dias (01/09/2023 a 31/10/2023) e valor R$ 18.253.267,76 (Proc. 020129/2023, Ofício SEMUS/GS 464/2023, assinado por Michel Barth)"
+        },
+        {
+          "aditivo": "5º Aditivo",
+          "data": "2023-10-10",
+          "alteracao": "Alteração de valor (aumento teto mensal FAEC ambulatorial e hospitalar)"
+        },
+        {
+          "aditivo": "6º Aditivo",
+          "data": "2023-10-31",
+          "alteracao": "Prorrogação por 1 mês (nov/2023) e valor"
+        },
+        {
+          "aditivo": "7º Aditivo",
+          "data": "2023-11-30",
+          "alteracao": "Prorrogação por 1 mês (dez/2023) e valor"
+        },
+        {
+          "aditivo": "8º Aditivo",
+          "data": "2023-12-28",
+          "alteracao": "Prorrogação por 1 mês (01/01/2024 a 31/01/2024, Proc. 030890/2023, Ofício SEMUS/GS 804/2023, assinado por Michel Barth e Antônio Carlos Freitas da Silva; objeto do Achado 2.1 sobre CEBAS)"
+        }
+      ],
+      "recalculo_2o_quadrimestre_cgm_pp11_16": "Na amostra auditada (jan–abr/2023), a CGM confirmou por recálculo aritmético que (a) o pagamento de 20% pré-fixado (R$ 5.705.480,21 em 26/06/2023, com desconto de 5% no Score, embora fora do prazo contratual) estava matematicamente conforme à decisão do Secretário; e (b) os repasses pós-fixados de FAEC (jan–abr/2023: R$ 1.620.257,22) e OPME padronizadas (jan–abr/2023: R$ 1.128.267,29) coincidiram ao centavo com a produção aprovada em SIA/SIH e AIH — porém a CGM ressalvou a fragilidade da validação independente in loco e citou atribuição de score máximo nos itens 7.1 e 9.1 apesar de justificativas de adequação em andamento (p. 14)."
+    }
+  },
+  "saneamento_auditoria_025_2023": {
+    "referencia": "Relatório de Auditoria Governamental CGM nº 025/2023 (Processo 3000/2024, criado em 30/01/2024, assinado em 15/05/2024, publicado em 02/08/2024, 39 páginas; auditores Bianca Simonassi e Franco, Elaine Souza Pereira, Jonathan Bruno Blunck Gervasio; líder Nildemar Antonio Botti).",
+    "observacao_monitoramento_cgm": "Não foi localizado no PortalTP (tid=56) relatório posterior de monitoramento da CGM sobre o PAFI 2023 / Ação 025/2023. A Auditoria de Monitoramento CGM 004/2024 (Proc. 7588/2024, 48 p.) cobriu apenas PAFIs 2021 e 2022; os relatórios CGM publicados em 2026 (PAFI 2025 Ações 14 e 15 e PCA 2025 do FMS) não reexaminaram os 7 achados da Auditoria 025/2023.",
+    "avaliacao_item_a_item": [
+      {
+        "achado": "2.1 Falta de controle quanto à manutenção da certificação CEBAS (LC 187/2021)",
+        "classificacao_cgm_2024": "Oportunidade de melhoria do controle (sem distorção relevante, pois a própria CGM confirmou protocolo tempestivo nº 25000.087400/2023-47 no Governo Federal — pp. 17-20 e 33).",
+        "status_saneamento_2025_2026": "sanado_no_merito_material_com_lacuna_de_autuacao_interna",
+        "evidencia_publica_verificada": "A renovação do CEBAS da Fundação Social Rural de Colatina foi formalmente deferida pelo Ministério da Saúde via Portaria SAES/MS nº 1.768, de 23/05/2024 (DOU 03/06/2024), com vigência de 01/01/2024 a 31/12/2026 (confirmada na Nota Explicativa 24 das Demonstrações Contábeis 2025 do HMSJ, p. 22). Assim, durante todo o período 2024–2026 a entidade manteve certificação filantrópica vigente.",
+        "limite_ou_pendencia": "Como os autos integrais dos aditivos 2025–2026 não estão integralmente digitalizados no PortalTP, não é possível comprovar se a certidão CEBAS passou a ser juntada rotineiramente em cada processo de pagamento; ademais, a vigência atual expira em 31/12/2026, exigindo renovação tempestiva."
+      },
+      {
+        "achado": "2.2 Ausência de designação formal da Comissão de Acompanhamento, Monitoramento e Avaliação (Portaria SESA 076-R/2022)",
+        "classificacao_cgm_2024": "Distorção que enseja risco grave e necessidade de correções (pp. 20-22 e 34).",
+        "status_saneamento_2025_2026": "nao_comprovado_ato_formal_de_comissao_do_convenio_001_2024",
+        "evidencia_publica_verificada": "Em 2024–2026 passaram a existir e ser publicados 6 Relatórios Conjuntos de Monitoramento SESA-ES/SEMUS assinados eletronicamente via E-Docs por 2 enfermeiras da SESA-ES e 1 enfermeira efetiva da SEMUS (Cristiane Targino Fiszpan Techio), que também foi designada para função de chefia na Coordenadoria de Contratos e Monitoramento pelo Decreto nº 33.477/2026; além disso, o PAAS 2025 (p. 4) registra orientação técnica da Auditoria de Saúde à coordenação da Comissão de Monitoramento para criação do Protocolo de Monitoramento de Convênios. Contudo, o arquivo publicado em tid=2526 sob o rótulo 'Portarias/SEMUS sobre a composição das Comissões de Monitoramento' (DOM/ES 27/05/2025, p. 96) traz apenas a Portaria SEMUS 21/2025 (Contrato 022/2025 CIM Noroeste) e início da Portaria 22/2025 (sindicância), sem portaria específica instituindo a comissão paritária do Convênio 001/2024 (2 representantes da concedente + 2 da convenente, conforme Cláusula 10.1 do próprio Convênio 001/2024, p. 22).",
+        "limite_ou_pendencia": "Lacuna de publicação/indexação no DOM-ES e API vazia de json_legislacao_portarias no PortalTP impedem descartar existência de portaria interna não indexada; porém, nos documentos públicos abertos, o ato formal paritário da Comissão do Convênio 001/2024 não foi localizado."
+      },
+      {
+        "achado": "2.3 Acompanhamento 'in loco' insatisfatório na execução dos serviços contratualizados",
+        "classificacao_cgm_2024": "Distorção que enseja risco grave e necessidade de correções (pp. 22-26 e 35; criticou atuação de apenas 1 enfermeira municipal e amostragem de 10% sem metodologia demonstrada).",
+        "status_saneamento_2025_2026": "sanado_parcialmente_com_persistencia_estrutural",
+        "evidencia_publica_verificada": "Houve evolução documental relevante frente ao Convênio 22/2022: foram publicados 6 relatórios quadrimestrais completos (18 a 25 páginas cada) cobrindo de fev/2024 a jan/2026 (1ºQ a 6ºQ do Convênio 001/2024), com verificação física de leitos, exames, etiquetas/invólucros de OPMEs não padronizadas em prontuários e apuração mensal de Score (86,18% no 1ºQ; 91,75% no 2ºQ; 99,50% no 3ºQ; 100% no 4ºQ; 98,75% no 5ºQ; 100% no 6ºQ), assinados em conjunto por 2 enfermeiras da SESA-ES e 1 da SEMUS. Entretanto, todos os 6 relatórios (inclusive o 6ºQ de 12/03/2026, p. 19) registram que o monitoramento continuou restrito à amostragem de 10% (pactuada com a chefia estadual NEAM-SESA) e com apenas 1 enfermeira representando a SEMUS — mantendo parcialmente as fragilidades estruturais apontadas pela CGM.",
+        "limite_ou_pendencia": "O 1ºQ (86,18%) e o 2ºQ (91,75%) de 2024 ficaram abaixo de 95%, o que acionaria glosa de 20% e 10% sobre os 30% do pré-fixado conforme Cláusula 10.5 (p. 23); os sistemas públicos não permitem verificar o encontro de contas individual da glosa. Nos 4 quadrimestres sob 2025–2026 (3ºQ a 6ºQ), os scores foram ≥98,75% (faixa de 0% de desconto na Cláusula 10.5)."
+      },
+      {
+        "achado": "2.4 Controle Social Insuficiente (Conselho Municipal de Saúde — Lei Municipal 3.740/1991)",
+        "classificacao_cgm_2024": "Distorção que enseja risco grave e necessidade de correções (pp. 26-27 e 36).",
+        "status_saneamento_2025_2026": "nao_sanado_em_2025_com_compromisso_de_adequacao_em_2026",
+        "evidencia_publica_verificada": "A Ata da Reunião Ordinária do CMS de 11/02/2026 (pp. 3-4, linhas 149-173) comprova documentalmente que a presidenta do CMS, Teany Moreira, registrou que em 2025 'teve recursos que foram repassados para o Hospital São José e não passou pelo Conselho e questionou o secretário Raul em reunião', cobrando que todos os aditivos da Prefeitura para entidades de saúde sejam submetidos ao CMS. Na mesma ata, o secretário interino Lucas Freitas Roque argumentou que as emendas entram carimbadas pelo MS, são reportadas no RAG/Portal da Transparência e informou que, a partir da Portaria GM/MS nº 10.619 de 19/01/2026, toda emenda parlamentar e modificação passará a ser inserida em ação submetida ao Conselho e ao DigiSUS. Em 11/02/2026, o HMSJ passou também a ter representante titular empossado no CMS (Lucas Venturini Castro).",
+        "limite_ou_pendencia": "Apenas 1 documento de 2025 e 3 atas de fev–mar/2026 constam publicados em tid=518; não há atas públicas de abr–dez/2026 confirmando se os Aditivos 10, 11 e 12 e os Termos de Fomento de 2026 foram efetivamente deliberados pelo CMS."
+      },
+      {
+        "achado": "2.5 Ausência de publicidade e transparência dos recursos públicos recebidos no site da entidade (LAI art. 2º e Decreto 7.724/2012 art. 63)",
+        "classificacao_cgm_2024": "Distorção que enseja risco grave e necessidade de correções (pp. 27-30 e 37).",
+        "status_saneamento_2025_2026": "sanado_parcialmente",
+        "evidencia_publica_verificada": "Em contraste com a inspeção da CGM de 2024 (que nada encontrou em hmsaojose.org.br), o endereço atualmente redireciona para https://hsaojose.org.br/transparencia, que publica 12 documentos: Demonstrações Contábeis de 2022, 2023, 2024 e 2025; quadros de Captação de Recursos (emendas parlamentares) de 2020 a 2024; e documentos da Cotação Prévia 005/2024 (Termo de Fomento SESA 043/2024). Contudo, permanecem ausentes no portal do hospital exigências literais do art. 63 do Decreto 7.724/2012 e do convênio: estatuto social, relação nominal completa de dirigentes, cópia integral do Convênio 001/2024 e seus aditivos, planilhas de captação de 2025–2026 e relatórios de auditoria independente.",
+        "limite_ou_pendencia": "O cumprimento é parcial; a transparência dos instrumentos municipais continua concentrada no PortalTP da Prefeitura, não no sítio da entidade."
+      },
+      {
+        "achado": "2.6 Displicência na publicação de relatórios de auditoria em saúde (PDFs não pesquisáveis)",
+        "classificacao_cgm_2024": "Oportunidade de melhoria do controle (pp. 30-31 e 38).",
+        "status_saneamento_2025_2026": "sanado_parcialmente",
+        "evidencia_publica_verificada": "Verificação técnica direta dos PDFs publicados em tid=535 (Auditoria Interna em Saúde) em 2025–2026: PAAS 2025 (8 p., 11.720 bytes de texto), PAAS 2026 (3 p., 20.830 bytes), Auditoria APAE 2025 (12 p., 19.686 bytes) e Comunicado DENASUS Oncologia HMSJ (4 p., 12.141 bytes com OCR) são pesquisáveis. Porém, o documento 'Conclusão Plano Auditoria Anual 2025' (9 p., 2,87 MB) foi publicado como imagem digitalizada não pesquisável (apenas 9 bytes de texto), assim como o 4º e o 10º Aditivos do Convênio 001/2024 em tid=2526.",
+        "limite_ou_pendencia": "Melhora expressiva na maioria dos relatórios novos, mas ainda com reincidência pontual de PDFs-imagem sem OCR."
+      },
+      {
+        "achado": "2.7 Ausência de prestação de contas (Cláusula 14ª do Convênio 22/2022)",
+        "classificacao_cgm_2024": "Distorção que enseja risco grave e necessidade de correções (pp. 31-32 e 39; registrou que não houve prestações de contas parciais nem final do Convênio 22/2022 até maio/2024, apenas entrega incompleta de auditoria independente).",
+        "status_saneamento_2025_2026": "nao_comprovado_em_fontes_publicas",
+        "evidencia_publica_verificada": "Não foram localizados em fontes públicas (PortalTP tid=56, 527, 535, 2526, TCE-ES ou hsaojose.org.br) os pareceres técnico, financeiro e jurídico de aprovação ou reprovação das prestações de contas parciais e final do Convênio 22/2022, nem das prestações de contas parciais dos 12 aditivos do Convênio 001/2024 (igualmente exigidas pela Cláusula 14.1, p. 26). Também não constam publicados relatórios de auditoria independente anexos às Demonstrações Contábeis 2023–2025 do hospital (exigidos pela Cláusula 11.1, d, p. 25). Como elemento mitigador parcial, o PAAS 2026 (p. 3) instituiu ação específica da Auditoria de Saúde para análise técnica e parecer de prestação de contas dos Termos de Fomento de emendas parlamentares (2025–2026), e a Auditoria de Saúde emitiu pareceres de prestação de contas de emendas da Santa Casa em 2024–2025.",
+        "limite_ou_pendencia": "Ausência de publicação pública de pareceres de prestação de contas não prova, por si só, inexistência de prestação de contas interna ou desvio de verba; configura lacuna documental crítica e pendência de controle a ser verificada nos processos administrativos internos."
+      }
+    ]
+  },
+  "execucao_financeira_2025_2026_e_vinculos": {
+    "resumo_tcees_dados_json_2025_a_2026_10": {
+      "total_fms_2025_brl": 312093818.29,
+      "total_fms_2026_jan_out_brl": 296334821.8,
+      "fsrc_2025_brl": 168241428.62,
+      "fsrc_2025_participacao_fms_pct": 53.91,
+      "fsrc_2026_jan_out_brl": 162561053.02,
+      "fsrc_2026_jan_out_participacao_fms_pct": 54.86,
+      "fsrc_total_2025_2026_out_brl": 330802481.64,
+      "fsrc_por_fonte_recurso_tcees": [
+        {
+          "ano": 2025,
+          "codigo_fonte": "600",
+          "fonte_recurso": "TRANSFERÊNCIAS FUNDO A FUNDO DE RECURSOS DO SUS PROVENIENTES DO GOVERNO FEDERAL - Bloco de Manutenção das Ações e Serviços Públicos de Saúde",
+          "qtd_registros": 86,
+          "valor_pago_brl": 93769921.9
+        },
+        {
+          "ano": 2025,
+          "codigo_fonte": "621",
+          "fonte_recurso": "TRANSFERÊNCIAS FUNDO A FUNDO DE RECURSOS DO SUS PROVENIENTES DO GOVERNO ESTADUAL",
+          "qtd_registros": 65,
+          "valor_pago_brl": 65080969.19
+        },
+        {
+          "ano": 2025,
+          "codigo_fonte": "605",
+          "fonte_recurso": "ASSISTÊNCIA FINANCEIRA DA UNIÃO DESTINADA À COMPLEMENTAÇÃO AO PAGAMENTO DOS PISOS SALARIAIS PARA PROFISSIONAIS DA ENFERMAGEM.",
+          "qtd_registros": 13,
+          "valor_pago_brl": 9379737.53
+        },
+        {
+          "ano": 2025,
+          "codigo_fonte": "500",
+          "fonte_recurso": "RECEITA DE IMPOSTOS E DE TRANSFERÊNCIA DE IMPOSTOS - SAÚDE",
+          "qtd_registros": 1,
+          "valor_pago_brl": 10800.0
+        },
+        {
+          "ano": 2026,
+          "codigo_fonte": "600",
+          "fonte_recurso": "TRANSFERÊNCIAS FUNDO A FUNDO DE RECURSOS DO SUS PROVENIENTES DO GOVERNO FEDERAL - Bloco de Manutenção das Ações e Serviços Públicos de Saúde",
+          "qtd_registros": 73,
+          "valor_pago_brl": 104519025.8
+        },
+        {
+          "ano": 2026,
+          "codigo_fonte": "621",
+          "fonte_recurso": "TRANSFERÊNCIAS FUNDO A FUNDO DE RECURSOS DO SUS PROVENIENTES DO GOVERNO ESTADUAL",
+          "qtd_registros": 53,
+          "valor_pago_brl": 52648457.4
+        },
+        {
+          "ano": 2026,
+          "codigo_fonte": "605",
+          "fonte_recurso": "ASSISTÊNCIA FINANCEIRA DA UNIÃO DESTINADA À COMPLEMENTAÇÃO AO PAGAMENTO DOS PISOS SALARIAIS PARA PROFISSIONAIS DA ENFERMAGEM.",
+          "qtd_registros": 11,
+          "valor_pago_brl": 5393569.82
+        }
+      ],
+      "fsrc_por_tipo_pagamento_tcees": [
+        {
+          "ano_pagamento": 2025,
+          "tipo_valor_pago": "despesa_orcamentaria",
+          "exercicio_empenho": 2025,
+          "qtd_registros": 144,
+          "valor_pago_brl": 157108038.85
+        },
+        {
+          "ano_pagamento": 2025,
+          "tipo_valor_pago": "restos_a_pagar_nao_processados",
+          "exercicio_empenho": 2024,
+          "qtd_registros": 21,
+          "valor_pago_brl": 11133389.77
+        },
+        {
+          "ano_pagamento": 2026,
+          "tipo_valor_pago": "despesa_orcamentaria",
+          "exercicio_empenho": 2026,
+          "qtd_registros": 114,
+          "valor_pago_brl": 150627025.29
+        },
+        {
+          "ano_pagamento": 2026,
+          "tipo_valor_pago": "restos_a_pagar_nao_processados",
+          "exercicio_empenho": 2025,
+          "qtd_registros": 23,
+          "valor_pago_brl": 11934027.73
+        }
+      ],
+      "participacao_recursos_proprios_municipais_fsrc": {
+        "2025_brl": 10800.0,
+        "2025_pct": 0.0064,
+        "2026_jan_out_brl": 0.0,
+        "2026_pct": 0.0,
+        "interpretacao": "99,994% dos pagamentos à FSRC em 2025 e 100,00% em jan–out/2026 no TCE-ES originaram-se de transferências vinculadas federais (SUS Bloco Manutenção/MAC/FAEC/Emendas + Piso da Enfermagem) e estaduais (Fundo Estadual de Saúde SESA-ES), e não de impostos próprios municipais."
+      }
+    },
+    "resumo_portaltp_2025_2026_fsrc": {
+      "2025": {
+        "qtd_empenhos_unicos": 34,
+        "qtd_eventos_empenho": 34,
+        "empenhado_bruto_brl": 115502631.05,
+        "anulado_empenho_brl": 246916.4,
+        "empenhado_liquido_brl": 115255714.65,
+        "qtd_eventos_liquidacao": 122,
+        "liquidado_liquido_brl": 118114642.04,
+        "qtd_eventos_pagamento": 122,
+        "pago_liquido_brl": 118179546.01,
+        "por_fonte_recurso": [
+          {
+            "fonte_recurso": "162100000004 - MAC - MEDIA E ALTA COMPLEXIDADE ESTADUAL",
+            "qtd_empenhos_unicos": 5,
+            "empenhado_bruto_brl": 43332507.86,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 43332507.86
+          },
+          {
+            "fonte_recurso": "160000000003 - BLOCO ATENCAO ESPECIALIZADA SAUDE FEDERAL   MANUTENCAO DAS ACOES DE SAUDE",
+            "qtd_empenhos_unicos": 8,
+            "empenhado_bruto_brl": 42675046.43,
+            "anulado_brl": 246916.4,
+            "empenhado_liquido_brl": 42428130.03
+          },
+          {
+            "fonte_recurso": "160500000000 - ASSISTENCIA FINANCEIRA DA UNIAO DESTINADA A COMPLEMENTACAO AO PAGAMENTO DOS PISOS SALARIAIS PARA PROFISSIONAIS DA ENFERMAGEM.",
+            "qtd_empenhos_unicos": 12,
+            "empenhado_bruto_brl": 8681829.32,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 8681829.32
+          },
+          {
+            "fonte_recurso": "160000000018 - FAEC - Atencao especializada",
+            "qtd_empenhos_unicos": 5,
+            "empenhado_bruto_brl": 8463247.44,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 8463247.44
+          },
+          {
+            "fonte_recurso": "160000000033 - Emenda parlamentar Paulo Foleto - Proposta InvestSUS: 36000667718202500",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 6000000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 6000000.0
+          },
+          {
+            "fonte_recurso": "160000000036 - Emenda Parlamentar Marcos do Val - Proposta InvestSUS: 36000667544202500",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 4350000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 4350000.0
+          },
+          {
+            "fonte_recurso": "160000000032 - Emenda parlamentar Victor Linhalis - Proposta 36000667796202500",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 1000000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 1000000.0
+          },
+          {
+            "fonte_recurso": "160000000035 - Emenda parlamentar Fabiano Contarato - Proposta InvestSUS: 36000667763202500",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 1000000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 1000000.0
+          }
+        ]
+      },
+      "2026": {
+        "qtd_empenhos_unicos": 28,
+        "qtd_eventos_empenho": 36,
+        "empenhado_bruto_brl": 197527617.22,
+        "anulado_empenho_brl": 5105054.1,
+        "empenhado_liquido_brl": 192422563.12,
+        "qtd_eventos_liquidacao": 148,
+        "liquidado_liquido_brl": 174544060.08,
+        "qtd_eventos_pagamento": 145,
+        "pago_liquido_brl": 174375644.67,
+        "por_fonte_recurso": [
+          {
+            "fonte_recurso": "162100000004 - MAC - MEDIA E ALTA COMPLEXIDADE ESTADUAL",
+            "qtd_empenhos_unicos": 3,
+            "empenhado_bruto_brl": 65919750.84,
+            "anulado_brl": 598770.04,
+            "empenhado_liquido_brl": 65320980.8
+          },
+          {
+            "fonte_recurso": "160000000003 - BLOCO ATENCAO ESPECIALIZADA SAUDE FEDERAL - MANUTENCAO DAS ACOES DE SAUDE",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 56414907.52,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 56414907.52
+          },
+          {
+            "fonte_recurso": "160000000067 - Emenda Parlamentar custeio MAC - Bancada do ES Proposta nº 36000795000202600 (Sao Jose)",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 10500000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 10500000.0
+          },
+          {
+            "fonte_recurso": "160000000018 - FAEC - Atencao especializada",
+            "qtd_empenhos_unicos": 4,
+            "empenhado_bruto_brl": 9446423.74,
+            "anulado_brl": 170969.14,
+            "empenhado_liquido_brl": 9275454.6
+          },
+          {
+            "fonte_recurso": "160500000000 - ASSISTENCIA FINANCEIRA DA UNIAO DESTINADA A COMPLEMENTACAO AO PAGAMENTO DOS PISOS SALARIAIS PARA PROFISSIONAIS DA ENFERMAGEM.",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 9751751.92,
+            "anulado_brl": 1793460.32,
+            "empenhado_liquido_brl": 7958291.6
+          },
+          {
+            "fonte_recurso": "160000000052 - Emenda de bancada nº 71090002 - Hospital Sao Jose (Rede Alyne)",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 7682603.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 7682603.0
+          },
+          {
+            "fonte_recurso": "160000000003 - BLOCO ATENCAO ESPECIALIZADA SAUDE FEDERAL   MANUTENCAO DAS ACOES DE SAUDE",
+            "qtd_empenhos_unicos": 3,
+            "empenhado_bruto_brl": 7415035.14,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 7415035.14
+          },
+          {
+            "fonte_recurso": "260000000046 - Emenda Parlamentar MAC - Josias Da Vitoria Proposta InvestSUS: 36000672540202500",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 5000000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 5000000.0
+          },
+          {
+            "fonte_recurso": "160000000076 - Emenda Parlamentar custeio MAC - Bancada do ES Proposta nº 36000815917202600 (Sao Jose)",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 5000000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 5000000.0
+          },
+          {
+            "fonte_recurso": "160000000053 - Emenda nº 43840004 - Gilvan da Federal (Hospital Sao Jose)",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 3900000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 3900000.0
+          },
+          {
+            "fonte_recurso": "160000000073 - Emenda Parlamentar custeio MAC - Comissao da Saude Proposta nº 36000808578202600 (Sao Jose)",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 3650000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 3650000.0
+          },
+          {
+            "fonte_recurso": "260000000003 - BLOCO ATENCAO ESPECIALIZADA SAUDE FEDERAL   MANUTENCAO DAS ACOES DE SAUDE",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 3500000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 3500000.0
+          },
+          {
+            "fonte_recurso": "160000000063 - Emenda Parlamentar custeio MAC - Comissao de Assuntos Sociais Proposta nº 36000782276202600 (Sao Jose)",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 1392000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 1392000.0
+          },
+          {
+            "fonte_recurso": "260000000045 - Emenda de Bancada MAC - Comissao de Saude Proposta InvestSUS: 36000701579202500",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 1228000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 1228000.0
+          },
+          {
+            "fonte_recurso": "160000000059 - Emenda Parlamentar custeio MAC - Comissao de Assuntos Sociais Proposta nº 36000773503202600 (Sao Jose)",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 1200000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 1200000.0
+          },
+          {
+            "fonte_recurso": "262100000004 - MAC - MEDIA E ALTA COMPLEXIDADE ESTADUAL",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 1109000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 1109000.0
+          },
+          {
+            "fonte_recurso": "160000000058 - Emenda Parlamentar custeio MAC - Paulo Foletto Proposta nº 36000773380202600 (Sao Jose)",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 1000000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 1000000.0
+          },
+          {
+            "fonte_recurso": "260000000044 - Emenda Parlamentar MAC - Fabiano Contarato Proposta InvestSUS: 36000702208202500",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 500000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 500000.0
+          },
+          {
+            "fonte_recurso": "160000000060 - Emenda Parlamentar custeio MAC - Helder Salomao Proposta nº 36000773550202600 (Sao Jose)",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 300000.0,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 300000.0
+          },
+          {
+            "fonte_recurso": "160000000080 - Custeio do Programa Agora tem Especialistas MAC - Mutirao",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 76290.46,
+            "anulado_brl": 0.0,
+            "empenhado_liquido_brl": 76290.46
+          },
+          {
+            "fonte_recurso": "189902000001 -  ACORDO SAMARCO - SAUDE",
+            "qtd_empenhos_unicos": 1,
+            "empenhado_bruto_brl": 2541854.6,
+            "anulado_brl": 2541854.6,
+            "empenhado_liquido_brl": 0.0
+          }
+        ]
+      }
+    },
+    "conciliacao_mensal_portaltp_vs_tcees_fsrc": {
+      "sintese": "Dos 22 meses com sobreposição (2025-01 a 2026-10), 18 meses conciliam ao centavo exato (diferença R$ 0,00), incluindo todos os 10 meses de 2026-01 a 2026-10. Em 2026-11, o PortalTP já registra R$ 11.814.591,65 posteriores ao corte TCE-ES (2026-10). Apenas em 4 meses de 2025 (fev, out, nov e dez/2025) a API PortalTP (tanto json_pagamentos quanto json_subvencoes) retorna dados parciais ou vazios (0 linhas em 2025-11), explicando integralmente a diferença entre o total 2025 do PortalTP (R$ 118,18 mi) e do TCE-ES (R$ 168,24 mi).",
+      "meses": [
+        {
+          "competencia": "2025-01",
+          "pago_portaltp_brl": 9526191.41,
+          "pago_tcees_brl": 9526191.41,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2025-02",
+          "pago_portaltp_brl": 19644.9,
+          "pago_tcees_brl": 15551389.53,
+          "diferenca_portaltp_menos_tcees_brl": -15531744.63,
+          "status_conciliacao": "lacuna_extracao_portaltp_2025"
+        },
+        {
+          "competencia": "2025-03",
+          "pago_portaltp_brl": 17522881.75,
+          "pago_tcees_brl": 17522881.75,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2025-04",
+          "pago_portaltp_brl": 9764372.87,
+          "pago_tcees_brl": 9764372.87,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2025-05",
+          "pago_portaltp_brl": 8910531.82,
+          "pago_tcees_brl": 8910531.82,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2025-06",
+          "pago_portaltp_brl": 2534707.61,
+          "pago_tcees_brl": 2534707.61,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2025-07",
+          "pago_portaltp_brl": 17631202.53,
+          "pago_tcees_brl": 17631202.53,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2025-08",
+          "pago_portaltp_brl": 17822318.76,
+          "pago_tcees_brl": 17822318.76,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2025-09",
+          "pago_portaltp_brl": 23052103.52,
+          "pago_tcees_brl": 23052103.52,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2025-10",
+          "pago_portaltp_brl": 2230013.02,
+          "pago_tcees_brl": 9823487.26,
+          "diferenca_portaltp_menos_tcees_brl": -7593474.24,
+          "status_conciliacao": "lacuna_extracao_portaltp_2025"
+        },
+        {
+          "competencia": "2025-11",
+          "pago_portaltp_brl": 0.0,
+          "pago_tcees_brl": 10565632.57,
+          "diferenca_portaltp_menos_tcees_brl": -10565632.57,
+          "status_conciliacao": "lacuna_extracao_portaltp_2025"
+        },
+        {
+          "competencia": "2025-12",
+          "pago_portaltp_brl": 9165577.82,
+          "pago_tcees_brl": 25536608.99,
+          "diferenca_portaltp_menos_tcees_brl": -16371031.17,
+          "status_conciliacao": "lacuna_extracao_portaltp_2025"
+        },
+        {
+          "competencia": "2026-01",
+          "pago_portaltp_brl": 9053771.82,
+          "pago_tcees_brl": 9053771.82,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2026-02",
+          "pago_portaltp_brl": 10566998.88,
+          "pago_tcees_brl": 10566998.88,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2026-03",
+          "pago_portaltp_brl": 9086646.99,
+          "pago_tcees_brl": 9086646.99,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2026-04",
+          "pago_portaltp_brl": 25233565.13,
+          "pago_tcees_brl": 25233565.13,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2026-05",
+          "pago_portaltp_brl": 21233475.89,
+          "pago_tcees_brl": 21233475.89,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2026-06",
+          "pago_portaltp_brl": 27575090.18,
+          "pago_tcees_brl": 27575090.18,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2026-07",
+          "pago_portaltp_brl": 19321860.22,
+          "pago_tcees_brl": 19321860.22,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2026-08",
+          "pago_portaltp_brl": 9778184.25,
+          "pago_tcees_brl": 9778184.25,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2026-09",
+          "pago_portaltp_brl": 19343404.79,
+          "pago_tcees_brl": 19343404.79,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2026-10",
+          "pago_portaltp_brl": 11368054.87,
+          "pago_tcees_brl": 11368054.87,
+          "diferenca_portaltp_menos_tcees_brl": 0.0,
+          "status_conciliacao": "conciliado_ao_centavo"
+        },
+        {
+          "competencia": "2026-11",
+          "pago_portaltp_brl": 11814591.65,
+          "pago_tcees_brl": 0.0,
+          "diferenca_portaltp_menos_tcees_brl": 11814591.65,
+          "status_conciliacao": "posterior_ao_corte_tcees_2026_10"
+        }
+      ]
+    },
+    "caso_empenho_samarco_0000563_2026": {
+      "empenho_anulado": "0000563/2026",
+      "data_emissao": "2026-02-10",
+      "fonte_inicial": "189902000001 - ACORDO SAMARCO - SAUDE",
+      "valor_bruto_brl": 2541854.6,
+      "previsao_contratual": "Cláusula Quarta do 9º Termo Aditivo ao Convênio 001/2024 (30/01/2026, p. 2) incluiu expressamente a fonte 189902000001 - ACORDO SAMARCO - SAUDE entre as dotações orçamentárias do aditivo.",
+      "data_anulacao_integral": "2026-08-24",
+      "valor_liquidado_e_pago_na_fonte_samarco_brl": 0.0,
+      "empenho_substituto_mesma_data": {
+        "empenho": "0003311/2026",
+        "data_emissao": "2026-08-24",
+        "fonte_recurso": "160000000018 - FAEC - Atencao especializada (Federal SUS)",
+        "valor_brl": 2541854.6
+      },
+      "leitura_probatoria": "A emissão em 10/02/2026 na fonte Acordo Samarco (respaldada pela dotação inserida no Aditivo 09 em 30/01/2026) constitui ponto de atenção quanto à compatibilidade com o Plano de Ação do Rio Doce; contudo, a anulação integral em 24/08/2026 com liquidação e pagamento iguais a R$ 0,00, acompanhada de reempenho no mesmo dia e no mesmo centavo sob fonte federal FAEC (0003311/2026), afasta demonstração de desembolso indevido de recursos do Acordo Samarco em favor do HMSJ."
+    },
+    "anulacao_piso_enfermagem_para_santa_casa_2026": {
+      "empenho_fsrc": "0000044/2026 (Piso da Enfermagem, original R$ 9.751.751,92 em 14/01/2026)",
+      "anulacao_2026_06_25_brl": 1197745.74,
+      "correlacao_comparavel": "Coincide ao centavo com o Convênio nº 000038/2026 (09/07/2026, R$ 1.197.745,74) firmado com a Sociedade Provedora da Santa Casa de Misericórdia de Colatina para repasse do Piso Nacional da Enfermagem — evidenciando realocação orçamentária da verba vinculada da FSRC para o hospital comparável, e não concentração exclusiva.",
+      "outras_anulacoes_0000044_2026_brl": 595714.58
+    },
+    "classificacao_vinculo_por_chave": [
+      {
+        "camada": "Empenho -> Liquidação -> Pagamento (PortalTP e TCE-ES)",
+        "nivel_vinculo": "verificavel_por_chave_exata",
+        "chave": "Número do empenho + ano + CNPJ 27.502.715/0001-07 (PortalTP) e empenho + exercício + nome do credor + competência (TCE-ES).",
+        "resultado": "100% rastreável no ciclo financeiro de 2026 (todos os 10 meses conciliados ao centavo entre PortalTP e TCE-ES) e em 8 de 12 meses de 2025."
+      },
+      {
+        "camada": "Termos de Fomento de Emendas Parlamentares 2026 -> Empenhos 2026",
+        "nivel_vinculo": "verificavel_por_valor_exato_e_fonte_nominal",
+        "chave": "CNPJ 27.502.715/0001-07 + coincidência exata de valor + número da emenda/proposta na fonte de recurso (ex.: Termo 016/2026 R$ 7.682.603,00 <-> Empenho 0002082/2026 Emenda 71090002; Termo 028/2026 R$ 10.500.000,00 <-> Empenho 0002405/2026; Termo 041/2026 R$ 5.000.000,00 <-> Empenho 0002896/2026 Emenda 71090004; Termo 036/2026 R$ 3.650.000,00 <-> Empenho 0002566/2026; Termo 015/2026 R$ 3.900.000,00 <-> Empenho 0001903/2026 Emenda 43840004).",
+        "resultado": "Vínculo forte por tripla convergência (CNPJ + valor exato + identificação nominal da emenda na fonte contábil), embora o campo 'convenio' não exista na API json_empenhos."
+      },
+      {
+        "camada": "Convênio 001/2024 e Aditivos -> Empenhos MAC/FAEC 2025–2026",
+        "nivel_vinculo": "provavel_forte_sem_chave_estrangeira_explicita",
+        "chave": "CNPJ 27.502.715/0001-07 + datas imediatamente posteriores aos aditivos + fontes idênticas às da Cláusula 4ª (ex.: Aditivo 09 em 30/01/2026 -> Empenhos 0000562 a 0000565/2026 em 10/02/2026 totalizando R$ 123,64 mi para 11 meses de 2026; Aditivo 11 em 29/06/2026 R$ 2.277.770,82 -> Empenho 0002565/2026 em 03/07/2026 R$ 2.277.770,82 exatos).",
+        "resultado": "Vínculo materialmente consistente, limitado apenas pela ausência do campo número do convênio/processo nas APIs contábeis do PortalTP e TCE-ES."
+      },
+      {
+        "camada": "Pagamentos diretos em nome de Raul Edmo Teixeira Amiti (dados.json / PortalTP)",
+        "nivel_vinculo": "verificavel_sem_vinculo_com_hmsj",
+        "chave": "10 empenhos/pagamentos em 2025–2026 totalizando R$ 11.951,00: 6 de diárias no país (R$ 7.891,00), 2 de outros materiais de consumo/suprimento (R$ 1.200,00), 1 restituição (R$ 450,00) e 1 indenização (R$ 2.410,00).",
+        "resultado": "Despesas rotineiras funcionais do titular da pasta; sem qualquer vínculo com a Fundação Social Rural de Colatina.",
+        "pagamentos": [
+          {
+            "ano": 2025,
+            "data_pagamento": "2025-03-26",
+            "empenho": "0000850/2025",
+            "pagamento": "0002133/2025",
+            "elemento_despesa": "33901414000 - DIARIAS NO PAIS",
+            "valor_brl": 408.0
+          },
+          {
+            "ano": 2025,
+            "data_pagamento": "2025-04-17",
+            "empenho": "0001196/2025",
+            "pagamento": "0002888/2025",
+            "elemento_despesa": "33901414000 - DIARIAS NO PAIS",
+            "valor_brl": 136.0
+          },
+          {
+            "ano": 2025,
+            "data_pagamento": "2025-04-17",
+            "empenho": "0001200/2025",
+            "pagamento": "0002889/2025",
+            "elemento_despesa": "33901414000 - DIARIAS NO PAIS",
+            "valor_brl": 68.0
+          },
+          {
+            "ano": 2025,
+            "data_pagamento": "2025-05-29",
+            "empenho": "0001821/2025",
+            "pagamento": "0003680/2025",
+            "elemento_despesa": "33901414000 - DIARIAS NO PAIS",
+            "valor_brl": 3347.0
+          },
+          {
+            "ano": 2025,
+            "data_pagamento": "2025-06-26",
+            "empenho": "0001941/2025",
+            "pagamento": "0004470/2025",
+            "elemento_despesa": "33901414000 - DIARIAS NO PAIS",
+            "valor_brl": 3728.0
+          },
+          {
+            "ano": 2025,
+            "data_pagamento": "2025-08-06",
+            "empenho": "0002517/2025",
+            "pagamento": "0005631/2025",
+            "elemento_despesa": "33903099000 - OUTROS MATERIAIS DE CONSUMO",
+            "valor_brl": 600.0
+          },
+          {
+            "ano": 2025,
+            "data_pagamento": "2025-12-11",
+            "empenho": "0003295/2025",
+            "pagamento": "0008780/2025",
+            "elemento_despesa": "33901414000 - DIARIAS NO PAIS",
+            "valor_brl": 204.0
+          },
+          {
+            "ano": 2025,
+            "data_pagamento": "2025-12-19",
+            "empenho": "0003208/2025",
+            "pagamento": "0009091/2025",
+            "elemento_despesa": "33909302000 - RESTITUICOES",
+            "valor_brl": 450.0
+          },
+          {
+            "ano": 2026,
+            "data_pagamento": "2026-03-24",
+            "empenho": "0000973/2026",
+            "pagamento": "0002208/2026",
+            "elemento_despesa": "33909301000 - INDENIZACOES",
+            "valor_brl": 2410.0
+          },
+          {
+            "ano": 2026,
+            "data_pagamento": "2026-10-27",
+            "empenho": "0004029/2026",
+            "pagamento": "0008167/2026",
+            "elemento_despesa": "33903099000 - OUTROS MATERIAIS DE CONSUMO",
+            "valor_brl": 600.0
+          }
+        ]
+      }
+    ],
+    "instrumentos_fsrc_2024_2026_portaltp": [
+      {
+        "ano": 2024,
+        "numero": "000001/2024",
+        "processo": "001886",
+        "data_assinatura": "2024-02-01",
+        "categoria": "Convenio",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 395357614.29,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "O presente CONVENIO DE CONTRATUALIZACAO tem por objeto integrar o HOSPITAL SAO JOSE ao Sistema Unico de Saude   SUS da rede complementar e, definir a sua insercao na rede regionalizada e hierarquizada de acoes e servicos de saude, que contempla a atencao"
+      },
+      {
+        "ano": 2024,
+        "numero": "000003/2024",
+        "processo": "003983",
+        "data_assinatura": "2024-04-26",
+        "categoria": "Convenio",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 3675000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "O presente Convenio tem por objeto o repasse financeiro no valor total de R$ 3.675.000,00 (tres milhoes, seiscentos e setenta e cinco mil reais) sem apresentar contrapartida, para custeio de Upgrade do Aparelho Acelerador Linear, com recurso da Portaria G"
+      },
+      {
+        "ano": 2024,
+        "numero": "000007/2024",
+        "processo": "013093",
+        "data_assinatura": "2024-06-20",
+        "categoria": "Convenio",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 400000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o repasse no valor de R$ 400.000,00 (quatrocentos mil reais), em parcela unica, sem apresentar contrapartida, para pagamentos vencidos e a vencer  de materiais, medicamentos (mat/med), materiais consignados, servico"
+      },
+      {
+        "ano": 2024,
+        "numero": "000008/2024",
+        "processo": "013095",
+        "data_assinatura": "2024-06-20",
+        "categoria": "Convenio",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 3696907.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o repasse no valor de R$ 3.696.907,00 (tres milhoes e seiscentos e noventa e seis mil e novecentos e sete reais), em parcela unica, sem apresentar contrapartida, para pagamentos vencidos e a vencer de materiais, med"
+      },
+      {
+        "ano": 2024,
+        "numero": "000009/2024",
+        "processo": "010591",
+        "data_assinatura": "2024-06-21",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 2200000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o repasse no valor de R$ 2.200.000,00 (dois milhoes e duzentos mil reais), em parcela unica, sem apresentar contrapartida, para custeio de despesas com fornecedores de materiais, medicamentos (mat/med), materiais co"
+      },
+      {
+        "ano": 2024,
+        "numero": "000010/2024",
+        "processo": "011811",
+        "data_assinatura": "2024-07-16",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 600000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o repasse no valor de R$ 600.000,00 (seiscentos mil reais), em parcela unica, sem apresentar contrapartida, para pagamentos vencidos e a vencer de materiais, medicamentos (mat/med), materiais consignados, servicos d"
+      },
+      {
+        "ano": 2024,
+        "numero": "000013/2024",
+        "processo": "014925",
+        "data_assinatura": "2024-08-02",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 1000000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o repasse no valor de R$ 1.000.000,00 (um milhao  de reais), em parcela unica, sem inclusao de contrapartida, objetivando pagamentos vencidos e a  vencer de materiais, medicamentos (mat/med), materiais consignados"
+      },
+      {
+        "ano": 2025,
+        "numero": "000001/2025",
+        "processo": "000333",
+        "data_assinatura": "2025-02-26",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 2620000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira de R$ 2.620.000,00 (dois milhoes e seiscentos e vinte mil reais), mantendo a contrapartida das metas qualitativas, para pagamentos vencidos e a vencer de materiais, medicamentos(mat/med), mat"
+      },
+      {
+        "ano": 2025,
+        "numero": "000002/2025",
+        "processo": "028300",
+        "data_assinatura": "2025-02-26",
+        "categoria": "Fomento",
+        "situacao": "TERMINO DE PRAZO",
+        "valor_registrado_portaltp_brl": 3880000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira de R$ 3.880.000,00 (tres milhoes e oitocentos e oitenta mil reais) mantendo a contrapartida das metas qualitativas, para pagamentos vencidos e a vencer de materiais, medicamentos(mat/med), ma"
+      },
+      {
+        "ano": 2025,
+        "numero": "000008/2025",
+        "processo": "016724",
+        "data_assinatura": "2025-09-24",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 4350000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira no valor de R$ 4.350.000,00 (quatro milhoes e trezentos e cinquenta mil reais), para pagamentos vencidos e a vencer de materiais, medicamentos(mat/med), materiais consignados, contas de consu"
+      },
+      {
+        "ano": 2025,
+        "numero": "000009/2025",
+        "processo": "016725",
+        "data_assinatura": "2025-09-24",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 1000000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira no valor de R$ 1.000.000,00 (um milhao de reais), para pagamentos vencidos e a vencer de servicos de tecnologia da informacao e comunicacao, mantendo a contrapartida das metas qualitativas do"
+      },
+      {
+        "ano": 2025,
+        "numero": "000010/2025",
+        "processo": "016728",
+        "data_assinatura": "2025-09-24",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 6000000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira no valor de R$ 6.000.000,00 (seis milhoes de reais), para pagamentos vencidos e a vencer de materiais, medicamentos(mat/med), materiais consignados, contas de consumo(agua, energia eletrica,"
+      },
+      {
+        "ano": 2025,
+        "numero": "000011/2025",
+        "processo": "016730",
+        "data_assinatura": "2025-09-26",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 1000000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira no valor de R$ 1.000.000,00 (um milhao de reais), para pagamentos vencidos e a vencer de materiais, medicamentos(mat/med), materiais consignados, contas de consumo(agua, energia eletrica, gas"
+      },
+      {
+        "ano": 2025,
+        "numero": "000012/2025",
+        "processo": "020471",
+        "data_assinatura": "2025-11-05",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 6000000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira no valor de R$ 6.000.000,00 (seis milhoes de reais), para pagamentos vencidos e a vencer de materiais, medicamentos(mat/med), materiais consignados, materiais de consumo e a contratacao de se"
+      },
+      {
+        "ano": 2025,
+        "numero": "000013/2025",
+        "processo": "020474",
+        "data_assinatura": "2025-11-05",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 250000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira no valor de R$ 250.000,00 (duzentos e cinquenta mil reais), para pagamentos vencidos e a vencer de servicos de terceiros, mantendo a contrapartida das metas qualitativas do contrato firmado e"
+      },
+      {
+        "ano": 2025,
+        "numero": "000014/2025",
+        "processo": "020473",
+        "data_assinatura": "2025-11-05",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 500000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a cooperacao financeira no valor de R$ 500.000,00 (quinhentos mil reais), para pagamentos vencidos e a vencer de servicos de terceiros, mantendo a contrapartida das metas qualitativas do contrato firmado entre o Mun"
+      },
+      {
+        "ano": 2026,
+        "numero": "000007/2026",
+        "processo": "025634",
+        "data_assinatura": "2026-03-16",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 1228000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o auxilio financeiro no valor de R$ 1.228.000,00 (um milhao e duzentos e vinte e oito mil reais), para pagamentos vencidos e a vencer de materiais, medicamentos(mat/med), materiais consignados, materiais de consumo"
+      },
+      {
+        "ano": 2026,
+        "numero": "000011/2026",
+        "processo": "025633",
+        "data_assinatura": "2026-03-24",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 500000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o auxilio financeiro no valor de R$ 500.000,00 (quinhentos mil reais), Emenda Parlamentar nº 60060004, Proposta de Incremento 36000702208202500, para pagamentos vencidos e a vencer materiais, medicamentos (mat/med),"
+      },
+      {
+        "ano": 2026,
+        "numero": "000012/2026",
+        "processo": "025627",
+        "data_assinatura": "2026-03-27",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 5000000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento, o Auxilio financeiro no valor de R$ 5.000.000,00 (cinco milhoes de reais) para pagamentos vencidos e a vencer materiais, medicamentos (mat/med), materiais consignados, materiais de consumo e a contratacao de servic"
+      },
+      {
+        "ano": 2026,
+        "numero": "000015/2026",
+        "processo": "006016",
+        "data_assinatura": "2026-04-23",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 3900000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o auxilio financeiro no valor de R$ 3.900.000,00 (tres milhoes e novecentos mil reais), Emenda Parlamentar MAC de nº 43840004, nº da Proposta 36000717890202500, para pagamentos vencidos e a vencer de materiais de co"
+      },
+      {
+        "ano": 2026,
+        "numero": "000016/2026",
+        "processo": "006014",
+        "data_assinatura": "2026-04-24",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 7682603.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o auxilio financeiro no valor de R$ 7.682.603,00 (sete milhoes, seiscentos e oitenta e dois mil, seiscentos e tres reais), Emenda Parlamentar nº 71090002, referente a proposta de nº 36000720253202500, com despesas d"
+      },
+      {
+        "ano": 2026,
+        "numero": "000017/2026",
+        "processo": "007869",
+        "data_assinatura": "2026-04-24",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 3500000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o auxilio financeiro no valor de R$ 3.500.000,00 (tres milhoes e quinhentos mil reais), Emenda Parlamentar MAC de nº 63000667615202500, para pagamentos vencidos e a vencer materiais, medicamentos (mat/med), a contra"
+      },
+      {
+        "ano": 2026,
+        "numero": "000026/2026",
+        "processo": "016489",
+        "data_assinatura": "2026-06-19",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 1392000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Auxilio financeiro no valor de R$ 1.392.000,00 (um milhao, trezentos e noventa e dois mil reais), Emenda Parlamentar custeio MAC de nº 36000782276202600, para pagamentos com materiais de consumo (mat/med) e contratacao de servicos especializados, com vist"
+      },
+      {
+        "ano": 2026,
+        "numero": "000028/2026",
+        "processo": "016482",
+        "data_assinatura": "2026-06-19",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 10500000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento com o Auxilio financeiro no valor de R$ 10.500.000,00 (dez milhoes e quinhentos mil reais), Emenda Parlamentar nº 71090004, para pagamentos vencidos e a vencer materiais, medicamentos (mat/med) e a contratacao de se"
+      },
+      {
+        "ano": 2026,
+        "numero": "000029/2026",
+        "processo": "016483",
+        "data_assinatura": "2026-06-19",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 1000000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o Auxilio financeiro no valor de R$ 1.000.000,00 (um milhao de reais), Emenda Parlamentar custeio MAC de nº 36000773380202600, para pagamentos vencidos e a vencer de materiais de consumo (mat/med), indispensavel ao"
+      },
+      {
+        "ano": 2026,
+        "numero": "000030/2026",
+        "processo": "016487",
+        "data_assinatura": "2026-06-19",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 300000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento a transferencia de recursos financeiros referentes ao incremento temporario no valor de R$ 300.000,00 (trezentos mil reais) para custeio das despesas com contratacao de servicos especializados prestados por pessoa j"
+      },
+      {
+        "ano": 2026,
+        "numero": "000033/2026",
+        "processo": "016492",
+        "data_assinatura": "2026-06-24",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 1200000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento com o Auxilio financeiro no valor de R$ 1.200.000,00 (um milhao e duzentos mil reais), Emenda Parlamentar nº 60060002, para pagamentos com materiais de consumo (mat/med) e contratacao de servicos especializados, com"
+      },
+      {
+        "ano": 2026,
+        "numero": "000036/2026",
+        "processo": "018371",
+        "data_assinatura": "2026-06-30",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 3650000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento, o auxilio financeiro no valor de R$ 3.650.000,00 (tres milhoes, seiscentos e cinquenta mil reais), Emenda Parlamentar custeio MAC - Comissao da Saude Proposta nº 36000808578202600 (Sao Jose) para custeio das despes"
+      },
+      {
+        "ano": 2026,
+        "numero": "000041/2026",
+        "processo": "021487",
+        "data_assinatura": "2026-07-27",
+        "categoria": "Fomento",
+        "situacao": "Vigente",
+        "valor_registrado_portaltp_brl": 5000000.0,
+        "cnpj_favorecido": "27.502.715/0001-07",
+        "nome_favorecido": "FUNDACAO SOCIAL RURAL DE COLATINA",
+        "objeto_resumo_api": "Constitui objeto deste Termo de Fomento o incremento temporario no valor de R$ 5.000.000,00 (cinco milhoes de reais), Emenda Parlamentar nº 71090004, para custeio com pessoal e encargos sociais, destinando-se a manutencao e qualificacao da retaguarda hosp"
+      }
+    ]
+  },
+  "comparaveis": {
+    "quadro_quantitativo_2025_2026": [
+      {
+        "entidade": "Fundação Social Rural de Colatina (HMSJ)",
+        "cnpj": "27.502.715/0001-07",
+        "porte_e_perfil": "Hospital geral filantrópico média e alta complexidade (>200 / 211 leitos contratualizados; 70 leitos UTI — 40 adulto, 20 neonatal, 10 pediátrico; UNACON oncologia; cardiologia/hemodinâmica 24h; maternidade alto risco; único Banco de Leite Humano regional; 99,91% internações SUS em 2025)",
+        "pago_tcees_2025_brl": 168241428.62,
+        "pago_tcees_2026_jan_out_brl": 162561053.02,
+        "pago_portaltp_2026_jan_nov_brl": 174375644.67,
+        "qtd_instrumentos_fms_2020_2026": 46,
+        "instrumentos_por_ano": {
+          "2020": 2,
+          "2021": 3,
+          "2022": 5,
+          "2023": 7,
+          "2024": 7,
+          "2025": 9,
+          "2026": 13
+        },
+        "valor_mensal_tabela_fms_2025_brl": 10841069.29,
+        "qtd_instrumentos_unicos_fms_2020_2026": 44
+      },
+      {
+        "entidade": "Sociedade Provedora da Santa Casa de Misericórdia de Colatina (Hospital Dilo Binda)",
+        "cnpj": "13.769.132/0001-24",
+        "porte_e_perfil": "Hospital filantrópico de média/alta complexidade (101 leitos — 10 UTI, 16 maternidade risco habitual, 23 cirurgia geral, 20 saúde mental, 26 clínica médica) + gestão do Pronto Atendimento Municipal 24h; sem UNACON, sem hemodinâmica 24h, sem UTI Neonatal",
+        "pago_tcees_2025_brl": 16308407.0,
+        "pago_tcees_2026_jan_out_brl": 16881913.63,
+        "pago_portaltp_2026_jan_nov_brl": 18495142.16,
+        "qtd_instrumentos_fms_2020_2026": 36,
+        "instrumentos_por_ano": {
+          "2020": 2,
+          "2021": 2,
+          "2022": 5,
+          "2023": 8,
+          "2024": 5,
+          "2025": 3,
+          "2026": 11
+        },
+        "valor_mensal_tabela_fms_2025_brl": 1246147.62
+      },
+      {
+        "entidade": "Associação de Pais e Amigos dos Excepcionais de Colatina (APAE)",
+        "cnpj": "27.091.495/0001-68",
+        "porte_e_perfil": "Entidade filantrópica ambulatorial especializada (CER IV — Rede de Cuidados à Pessoa com Deficiência e saúde bucal); sem internação hospitalar",
+        "pago_tcees_2025_brl": 5757029.14,
+        "pago_tcees_2026_jan_out_brl": 7417318.26,
+        "pago_portaltp_2026_jan_nov_brl": 7848760.42,
+        "qtd_instrumentos_fms_2020_2026": 13,
+        "instrumentos_por_ano": {
+          "2021": 2,
+          "2023": 3,
+          "2024": 3,
+          "2025": 1,
+          "2026": 4
+        },
+        "valor_mensal_tabela_fms_2025_brl": 44000.0
+      },
+      {
+        "entidade": "Consórcio Público da Região Noroeste (CIM Noroeste)",
+        "cnpj": "02.236.721/0001-20",
+        "porte_e_perfil": "Consórcio público interfederativo (contratos de programa SAMU 192, exames/consultas regionais e ações de saúde; não é hospital)",
+        "pago_tcees_2025_brl": 17653695.81,
+        "pago_tcees_2026_jan_out_brl": 17479817.13,
+        "pago_portaltp_2026_jan_nov_brl": 18091068.05,
+        "qtd_instrumentos_fms_2020_2026": 0,
+        "observacao_instrumentos": "Contratado via Contratos de Programa (8 contratos em 2025–2026 somando R$ 33,27 mi em cruzamentos.json), não via convênio filantrópico."
+      }
+    ],
+    "analise_comparativa_tratamento": [
+      "Simetria normativa na gestão 2025–2026: Raul Edmo Teixeira Amiti celebrou o Convênio de Contratualização nº 024/2026 (21/05/2026, R$ 19,04 mi) integrando a Santa Casa ao mesmo modelo da Política Estadual de Contratualização (Portaria SESA 076-R/2022) já vigente para o HMSJ, e aplicou a mesma Portaria GM/MS nº 9.760/2025 (Programa Agora Tem Especialistas) em ambos os hospitais com dois dias de intervalo (HMSJ Aditivo 11 em 29/06/2026; Santa Casa Aditivo 1 em 01/07/2026).",
+      "Simetria de planejamento e auditoria (PAAS 2026, pp. 2-3): a equipe de Auditoria Interna em Saúde programou ações idênticas de 'Gestão de Convênios — estudo de impacto financeiro e acompanhamento das normas legais' tanto para o HMSJ quanto para a Santa Casa, além de estudos junto à SESA para adesão da Santa Casa à Portaria Estadual.",
+      "Proporcionalidade assistencial: o volume financeiro do HMSJ (~10x o da Santa Casa no TCE-ES 2025–2026) reflete diferença estrutural de porte e complexidade (211 leitos de alta complexidade, 70 UTIs, oncologia UNACON, hemodinâmica 24h, referência regional Centro-Norte e maior captação de emendas parlamentares federais) e não decisão municipal discricionária, já que ~100% dos recursos do HMSJ vêm do FNS e do FES.",
+      "Contraponto histórico documentado pela CGM (Ação 016/2021, p. 19): em 2021, a própria CGM constatou que a complementação municipal para exames clínicos era maior na Santa Casa do que no Hospital São José; adicionalmente, em 2026, R$ 1.197.745,74 foram anulados do empenho de Piso da Enfermagem da FSRC (0000044/2026) e formalizados para a Santa Casa (Convênio 038/2026).",
+      "Assimetria de controle judicial/patrimonial: a Santa Casa responde a procedimento/ACP sobre imóvel público cedido (Hospital Dilo Binda, ACP 5007967-96.2025.8.08.0014 e Inspeção CGM 017894/2025) e teve auditoria interna municipal sobre empréstimos entre contas (Contrato 011/2019, 20/03/2024); o HMSJ, por sua vez, foi alvo de auditoria governamental da CGM (025/2023) e de auditoria federal do DENASUS (19877-01/2025, Oncologia)."
+    ]
+  },
+  "atos_registrados": [
+    {
+      "id_ato": "ATO-01",
+      "periodo_gestao": "2021-2024 (Gestão anterior)",
+      "ato": "Celebração do Convênio de Contratualização nº 22/2022 (Processo 020644/2022) e 8 Termos Aditivos (set/2022 a jan/2024)",
+      "signatario": "Michel Fernando Barth (Secretário Municipal de Saúde — Decreto nº 27.508/2022) e Antônio Carlos Freitas da Silva (Diretor-Presidente da FSRC)",
+      "data": "2022-09-29 (convênio inicial) e 2022-10-10 a 2023-12-28 (Aditivos 1 a 8)",
+      "competencia": "Secretaria Municipal de Saúde / Gestor do Fundo Municipal de Saúde de Colatina (CNPJ 14.578.805/0001-21)",
+      "motivacao": "Adesão do Município à Política Estadual de Contratualização (Portaria SESA-ES nº 076-R/2022; Ofícios SEMUS/GS 456/2022 e 481/2022; Ofícios SESA 1436/2022 e 316/2022) para integrar o HMSJ à rede complementar do SUS com valor inicial anual de R$ 106.289.053,68 (acumulado de R$ 155.458.499,89 em 17 meses).",
+      "beneficio_demonstrado": "Nenhum benefício pessoal ou favorecimento ilícito demonstrado; os valores de repasse da amostra do 2º quadrimestre (pré-fixado 20%, FAEC e OPME) conferiram com recálculos e produção SIA/SIH/AIH (CGM 025/2023, pp. 14-16). Porém, a execução ocorreu sem comissão formalmente designada, sem acompanhamento in loco adequado, sem deliberação documentada no CMS e sem prestação de contas parcial/final apresentada à CGM.",
+      "limite": "Fatos integralmente pertencentes à gestão 2021–2024; não podem ser atribuídos retrospectivamente ao secretário nomeado em 01/01/2025. Relatório CGM 025/2023 é ato de controle interno sem decisão condenatória definitiva externa localizada.",
+      "documento_original": "DOC-01 (pp. 4-39) e DOC-16 (Aditivos 1, 2, 4 e 8)"
+    },
+    {
+      "id_ato": "ATO-02",
+      "periodo_gestao": "2021-2024 (Gestão anterior)",
+      "ato": "Celebração do Convênio de Contratualização nº 001/2024 (Processo 001886/2024) e Aditivos 1 (10/05/2024) e 2 (27/12/2024)",
+      "signatario": "Michel Fernando Barth (Secretário Municipal de Saúde) e Antônio Carlos Freitas da Silva (Diretor-Presidente da FSRC)",
+      "data": "2024-02-01 (termo inicial), 2024-05-10 (Aditivo 1) e 2024-12-27 / ass. digital 2024-12-30 (Aditivo 2)",
+      "competencia": "Secretaria Municipal de Saúde / Gestor do FMS de Colatina",
+      "motivacao": "Continuidade da contratualização hospitalar SUS (01/02/2024 a 31/01/2025, valor inicial R$ 111.723.349,56, sendo 70% fixo / 30% variável por Score no pré-fixado) sob Portarias SESA 076-R/2022 e 042-R/2023 e art. 184 Lei 14.133/2021; Aditivo 1 (+R$ 8.101.049,76, recurso estadual Portaria 046-R para 23 novos leitos); Aditivo 2 (+R$ 600.000,00, Portaria GM/MS 5.585/2024 e Resolução CIR 060/2022).",
+      "beneficio_demonstrado": "Integração assistencial SUS com financiamento federal/estadual e ampliação de 23 leitos; nenhum favorecimento indevido demonstrado. O instrumento foi herdado vigente em 01/01/2025 pela nova gestão.",
+      "limite": "Celebração originária e dois primeiros aditivos praticados integralmente na gestão anterior; o 2º aditivo foi assinado digitalmente em 30/12/2024, dois dias antes da posse de Raul Amiti.",
+      "documento_original": "DOC-03 (pp. 1, 15-32), DOC-04 (pp. 1-2), DOC-05 (pp. 1-2)"
+    },
+    {
+      "id_ato": "ATO-03",
+      "periodo_gestao": "Esfera Federal (Ministério da Saúde)",
+      "ato": "Deferimento da renovação do CEBAS da Fundação Social Rural de Colatina — Portaria SAES/MS nº 1.768/2024",
+      "signatario": "Secretaria de Atenção Especializada à Saúde — Ministério da Saúde (SAES/MS)",
+      "data": "2024-05-23 (publicada no DOU em 2024-06-03)",
+      "competencia": "União / Ministério da Saúde (Lei Complementar nº 187/2021)",
+      "motivacao": "Análise do requerimento tempestivo de renovação de certificação beneficente (Protocolo nº 25000.087400/2023-47), deferindo validade de 01/01/2024 a 31/12/2026.",
+      "beneficio_demonstrado": "Regularidade jurídico-filantrópica da entidade atestada pela União; contraria diretamente qualquer hipótese de repasse municipal a entidade sem certificação beneficente vigente em 2024–2026.",
+      "limite": "Ato federal; não comprova por si só que a SEMUS manteve rotina documental interna de conferência do certificado em todos os processos de pagamento.",
+      "documento_original": "DOC-20 (Demonstrações Contábeis 2025, Nota 24, p. 22) e registro público DOU 03/06/2024"
+    },
+    {
+      "id_ato": "ATO-04",
+      "periodo_gestao": "2025-2026 (Gestão atual)",
+      "ato": "Nomeação de Raul Edmo Teixeira Amiti como Secretário Municipal de Saúde — Decreto Municipal nº 30.028/2025",
+      "signatario": "Renzo Vasconcelos (Prefeito Municipal de Colatina)",
+      "data": "2025-01-01",
+      "competencia": "Chefia do Poder Executivo Municipal (Lei Complementar Municipal nº 128/2022)",
+      "motivacao": "Provimento do cargo de Secretário Municipal de Saúde e ordenação de despesas do Fundo Municipal de Saúde no início do mandato 2025–2028 (matrícula funcional nº 012928).",
+      "beneficio_demonstrado": "Ato regular de investidura administrativa; estabelece o marco temporal estrito (01/01/2025) a partir do qual atos do FMS podem ser atribuídos à nova gestão.",
+      "limite": "A investidura no cargo não permite presumir responsabilidade pessoal por atos anteriores a 01/01/2025 nem por despesas sob outra unidade gestora (ex.: CNPJ Prefeitura/Administração).",
+      "documento_original": "DOC-02 (p. 1), DOC-23 (p. 1) e registro LegOnline"
+    },
+    {
+      "id_ato": "ATO-05",
+      "periodo_gestao": "2025-2026 (Gestão atual)",
+      "ato": "3º, 4º, 5º, 6º, 7º e 8º Termos Aditivos e Apostilamentos 001/2025 e 002/2025 ao Convênio nº 001/2024 (exercício 2025)",
+      "signatario": "Raul Edmo Teixeira Amiti (Secretário Municipal de Saúde) e Antônio Carlos Freitas da Silva (Diretor-Presidente da FSRC) — verificados nos PDFs originais dos Aditivos 3, 4, 5, 7 e 8",
+      "data": "2025-01-31 (Ad. 3), 2025-03-25 (Apost. 1 e Ad. 4), 2025-05-30 (Ad. 5), 2025-07-14 (Ad. 6), 2025-08-11 (Ad. 7), 2025-09-30 (Ad. 8), 2025-10-09 (Apost. 2)",
+      "competencia": "Secretaria Municipal de Saúde / Gestor do FMS de Colatina",
+      "motivacao": "Prorrogações quadrimestrais contínuas do convênio herdado (Ad. 3: fev–mai/2025, R$ 42,04 mi; Ad. 5: jun–set/2025, R$ 43,47 mi; Ad. 8: out/2025–jan/2026, R$ 44,90 mi, instruído com relatório CAOFI e pré-empenhos) e incorporação de portarias federais do Ministério da Saúde (Ad. 4: +R$ 1,63 mi Portaria GM/MS 6.220/2024 Rede Alyne; Ad. 6: +R$ 1,77 mi; Ad. 7: +R$ 1,53 mi Portaria GM/MS 7.120/2025; Apost. 2: +R$ 60 mil Portaria GM/MS 5.659/2024), todas custeadas exclusivamente com fontes federais (160000000003 / 160000000018) e estaduais (162100000004).",
+      "beneficio_demonstrado": "Manutenção da assistência hospitalar de média e alta complexidade SUS sem interrupção e repasse de incentivos federais/estaduais vinculados; nenhum favorecimento indevido ou uso de recurso próprio municipal demonstrado.",
+      "limite": "O PDF do Aditivo 6 (R$ 1.774.433,41) e dos dois apostilamentos não foi localizado em tid=2526 (apenas metadados em json_convenios); persistem lacunas de comprovação pública de aprovação prévia pelo CMS em 2025 (questionada na Ata CMS de 11/02/2026) e de prestações de contas parciais dos aditivos.",
+      "documento_original": "DOC-06 (pp. 1-2), DOC-07 (pp. 1-2), DOC-08 (pp. 1-2), DOC-09 (pp. 1-2), DOC-10 (pp. 1-2) e API json_convenios 2025"
+    },
+    {
+      "id_ato": "ATO-06",
+      "periodo_gestao": "2025-2026 (Gestão atual)",
+      "ato": "9º Termo Aditivo ao Convênio nº 001/2024 (Processo 2188/2026) — Prorrogação anual 2026–2027 com inclusão da fonte Acordo Samarco na Cláusula 4ª",
+      "signatario": "Raul Edmo Teixeira Amiti (assinatura digital em 30/01/2026) e Antônio Carlos Freitas da Silva (assinatura digital em 30/01/2026 16:35-16:36)",
+      "data": "2026-01-30",
+      "competencia": "Secretaria Municipal de Saúde / Gestor do FMS de Colatina",
+      "motivacao": "Prorrogação por 12 meses (01/02/2026 a 31/01/2027) no valor global estimado de R$ 134.688.516,36 (incluindo R$ 180.000,00 em parcela única da Portaria GM/MS 7.648/2025 para o Banco de Leite Humano), conforme Ofício SEMUS/GS 016/2026, DODE, parecer CAOFI e Notas de Pré-Empenho 33-35/2026. Cláusula Quarta (p. 2) elencou fontes SUS federais/estaduais E a fonte 189902000001 — ACORDO SAMARCO — SAÚDE.",
+      "beneficio_demonstrado": "A inclusão da fonte Acordo Samarco na Cláusula 4ª resultou no Empenho 0000563/2026 (R$ 2.541.854,60 em 10/02/2026), porém NÃO produziu benefício financeiro efetivo dessa fonte à entidade porque o empenho foi integralmente anulado em 24/08/2026 com liquidação e pagamento iguais a R$ 0,00, sendo substituído no mesmo dia pelo Empenho 0003311/2026 na fonte federal FAEC (160000000018).",
+      "limite": "Não constam publicados o parecer da CAOFI (tópico 7.1) nem a justificativa formal da anulação de 24/08/2026 (objeto da Recomendação VI da CGM na PCA 2025, p. 77); não há base documental para imputar desvio ou favorecimento diante do desembolso zero na fonte Samarco.",
+      "documento_original": "DOC-11 (pp. 1-3) e API PortalTP json_empenhos 2026-02 e 2026-08"
+    },
+    {
+      "id_ato": "ATO-07",
+      "periodo_gestao": "2025-2026 (Gestão atual) + Esferas Estadual e Federal",
+      "ato": "10º, 11º e 12º Termos Aditivos ao Convênio nº 001/2024 (exercício 2026)",
+      "signatario": "Raul Edmo Teixeira Amiti e Antônio Carlos Freitas da Silva (assinaturas digitais verificadas nos 3 PDFs originais)",
+      "data": "2026-05-04 / ass. 05-06/05/2026 (Ad. 10); 2026-06-29 (Ad. 11); ass. 01/10/2026 e 05/10/2026 (Ad. 12 — DODE 01/09/2026 a 31/01/2027)",
+      "competencia": "Secretaria Municipal de Saúde / Gestor do FMS de Colatina",
+      "motivacao": "Aditivo 10 (+R$ 2.566.047,00, Proc. 007170/2026): implementação da Resolução CIB/SUS-ES nº 005/2026 e Portaria Estadual SESA nº 015-R de 06/03/2026 (radioterapia e consultas especializadas, efeitos desde mar/2026, fontes federal/estadual). Aditivo 11 (+R$ 2.277.770,82): Portaria GM/MS nº 9.760/2025 (Programa Agora Tem Especialistas, efeitos desde mai/2026, fonte federal 160000000003, com despacho da Auditoria-SEMUS). Aditivo 12 (56 p.): atualização do DODE para 01/09/2026 a 31/01/2027 (consulta especializada R$ 50/R$ 75 conforme Portaria SESA 166-R/2024; 4.250 consultas/mês pactuadas).",
+      "beneficio_demonstrado": "Expansão de oferta assistencial SUS (radioterapia, consultas especializadas e Agora Tem Especialistas) financiada 100% por União e Estado. Ponto objetivo de atenção formal: os Aditivos 10 e 11 atribuem efeitos financeiros retroativos a mar/2026 e mai/2026 (acompanhando a vigência das portarias estadual e federal), o que tensiona a vedação literal da Cláusula 12.1.c e 13.5 do Convênio 001/2024 (pp. 25-26), mas o mesmo padrão de repasse vinculado à Portaria GM/MS 9.760/2025 foi aplicado à Santa Casa dois dias depois (Aditivo 1 ao Convênio 024/2026 em 01/07/2026), afastando tratamento seletivo.",
+      "limite": "O PDF do Aditivo 12 publicado em tid=2526 traz o Anexo I (DODE, 56 p.) assinado, sem a folha isolada de termo jurídico caso exista em separado; não há evidência pública de ilegalidade material ou favorecimento pessoal.",
+      "documento_original": "DOC-12 (pp. 1-2), DOC-13 (pp. 1-2), DOC-14 (pp. 1-2, 14-16, 55-56)"
+    },
+    {
+      "id_ato": "ATO-08",
+      "periodo_gestao": "2025-2026 (Gestão atual) + Governo Estadual (SESA-ES)",
+      "ato": "Emissão dos Relatórios de Monitoramento Quadrimestral 3ºQ, 4ºQ, 5ºQ (2025) e 6ºQ (2026) do Convênio 001/2024 (comparados ao 1ºQ e 2ºQ de 2024)",
+      "signatario": "Equipe Conjunta SESA-ES/SEMUS: Gisele Goldner Vendramini Pinto Coelho (SESA-ES), Aline Barcellos Sampaio (SESA-ES) e Cristiane Targino Fiszpan Techio (SEMUS) — assinaturas eletrônicas E-Docs",
+      "data": "2025-03-14 (3ºQ), 2025-08-05 (4ºQ), 2025-11-24 (5ºQ) e 2026-03-12 (6ºQ); precedidos por 2024-08-20 (1ºQ) e 2024-11-13 (2ºQ)",
+      "competencia": "Superintendência Regional de Saúde de Colatina (SRSC/NRA-COL — SESA-ES) em conjunto com a Equipe de Monitoramento da SEMUS Colatina",
+      "motivacao": "Apuração quadrimestral das metas físicas e qualitativas (Score) previstas na Cláusula 10ª do Convênio 001/2024 e Portaria SESA 076-R/2022.",
+      "beneficio_demonstrado": "Os relatórios comprovam monitoramento contínuo conjunto Estado–Município (scores: 86,18% no 1ºQ/2024; 91,75% no 2ºQ/2024; 99,50% no 3ºQ; 100% no 4ºQ; 98,75% no 5ºQ; 100% no 6ºQ/2026), com verificação física de metas e OPMEs. Por outro lado, o monitoramento manteve amostragem de 10% (pactuada com a chefia estadual NEAM-SESA) e apenas 1 servidora municipal, sem portaria pública de comissão paritária completa.",
+      "limite": "Raul Amiti não é signatário desses relatórios técnicos; a adoção da amostra de 10% é diretriz pactuada com a SESA-ES (NEAM), o que limita atribuir o método a escolha unilateral do secretário municipal.",
+      "documento_original": "DOC-15 (6 PDFs E-Docs: 2024-CZCPMG, 2024-30LDZ4, 2025-GN3H5B, 2025-KS2R5B, 2025-29TBGS, 2026-BVKXM7)"
+    },
+    {
+      "id_ato": "ATO-09",
+      "periodo_gestao": "2025-2026 (Gestão atual)",
+      "ato": "Aprovação e execução do PAAS 2025 e PAAS 2026 (Auditoria Interna em Saúde) e recepção da Auditoria DENASUS nº 19877-01/2025 (Oncologia HMSJ)",
+      "signatario": "Equipe de Auditoria Interna em Saúde (Andressa Morelato Citeli Pierozzi, Izadora Lucinda Batista do Nascimento Faé, Marina Bergamini, Mychele Murad Moraes) sob anuência do Gestor Municipal de Saúde (Raul Edmo Teixeira Amiti); Comunicado DENASUS/SEAUD-ES dirigido a Raul Amiti",
+      "data": "2025-02-28 (Comunicado DENASUS), 2025 (PAAS 2025) e 2026 (PAAS 2026)",
+      "competencia": "Auditoria Interna da SEMUS (LC 129/2022 e LC 144/2023) e Controle Interno Federal SUS (DENASUS/SEAUD-ES)",
+      "motivacao": "PAAS 2025/2026: acompanhamento técnico de convênios (HMSJ e Santa Casa), orientação à Comissão de Monitoramento para protocolo de convênios, análise de prestação de contas de emendas parlamentares e acompanhamento da Auditoria DENASUS 19877-01/2025 (verificação da produção SIA/SIH de oncologia do período jul/2023 a jun/2024 no HMSJ).",
+      "beneficio_demonstrado": "Evidencia atuação institucional de controle interno na saúde em 2025–2026 e tratamento simétrico entre HMSJ e Santa Casa no PAAS 2026; além disso, o objeto da auditoria DENASUS de fev/2025 refere-se à produção oncológica de jul/2023 a jun/2024 (período da gestão anterior), não a irregularidade imputada a Raul Amiti.",
+      "limite": "O relatório final da Auditoria DENASUS 19877-01/2025 (citada no PAAS 2026 como processo em continuidade) não está publicado nos canais abertos; a Conclusão do PAAS 2025 foi publicada como PDF-imagem sem texto pesquisável.",
+      "documento_original": "DOC-17 (pp. 1-4) e DOC-18 (PAAS 2025 p. 4; PAAS 2026 pp. 2-3)"
+    },
+    {
+      "id_ato": "ATO-10",
+      "periodo_gestao": "2025-2026 (Gestão atual)",
+      "ato": "Celebração de 22 Termos de Fomento de Emendas Parlamentares com a FSRC em 2025–2026 e discussão no Conselho Municipal de Saúde (Ata 11/02/2026)",
+      "signatario": "FMS / SEMUS Colatina (metadados PortalTP; gestão Raul Edmo Teixeira Amiti) e FSRC; esclarecimentos no CMS prestados pelo Secretário Interino Lucas Freitas Roque (em férias do titular)",
+      "data": "2025-02-26 a 2026-07-27 (22 termos registrados no PortalTP: 9 em 2025 somando R$ 25,60 mi; 13 em 2026 somando R$ 44,84 mi) e 2026-02-11 (Ata CMS)",
+      "competencia": "Secretaria Municipal de Saúde / FMS Colatina (execução de transferências fundo a fundo de emendas parlamentares federais aprovadas no InvestSUS/MS)",
+      "motivacao": "Repasse de emendas parlamentares individuais, de bancada e de comissão da saúde (ex.: Sen. Marcos do Val, Sen. Fabiano Contarato, Dep. Paulo Foletto, Dep. Josias Da Vitória, Dep. Gilvan da Federal, Dep. Helder Salomão, Dep. Victor Linhalis, Bancada Federal / Comissão de Saúde) com destinação vinculada ao custeio MAC/hospitalar da entidade indicada pelo parlamentar.",
+      "beneficio_demonstrado": "Recursos federais carimbados para custeio hospitalar SUS (mesmo mecanismo aplicado em >10 termos de fomento para a Santa Casa em 2025–2026). Contudo, a Ata CMS de 11/02/2026 (pp. 3-4) documenta falha de governança/controle social em 2025 (repasses ao HMSJ que não passaram previamente pelo CMS), seguida do compromisso de submeter aditivos e cumprir a Portaria GM/MS 10.619/2026.",
+      "limite": "Os PDFs assinados individuais dos 22 Termos de Fomento de 2025–2026 não estão anexados em tid=2526 nem em tid=527 (que inclusive exibiu declaração genérica de ausência de parcerias MROSC em 2025–2026), impedindo verificar signatários e planos de trabalho de cada termo isoladamente.",
+      "documento_original": "DOC-19 (pp. 1, 3-4), DOC-20 (Captação 2023-2024) e API PortalTP json_convenios_gmp_recebidos 2025-2026"
+    },
+    {
+      "id_ato": "ATO-11",
+      "periodo_gestao": "2025-2026 (Gestão atual)",
+      "ato": "Aditivos 04/2025 e 05/2025 ao Convênio 031/2023 (Piso Nacional da Enfermagem FSRC) e realocação/anulação parcial em 2026 para Convênio 038/2026 da Santa Casa",
+      "signatario": "FMS / SEMUS Colatina (gestão Raul Edmo Teixeira Amiti) e FSRC / Santa Casa",
+      "data": "2025-12-30 (Aditivos 04/2025 +R$ 800.000,00 e 05/2025 vigência 01/01/2026 a 31/12/2026), 2026-06-25 (Anulação -R$ 1.197.745,74 no Empenho 0000044/2026 da FSRC) e 2026-07-09 (Convênio 038/2026 Santa Casa R$ 1.197.745,74)",
+      "competencia": "FMS / SEMUS Colatina (repasse vinculado da Assistência Financeira da União — Fonte 160500000000)",
+      "motivacao": "Cumprimento da assistência financeira complementar da União para o Piso Nacional da Enfermagem (EC 127/2022 e portarias MS).",
+      "beneficio_demonstrado": "Repasse estritamente vinculado à folha da enfermagem conforme cálculos do Ministério da Saúde; a anulação de R$ 1.197.745,74 no empenho da FSRC coincidindo ao centavo com o convênio da Santa Casa reforça a ausência de tratamento privilegiado exclusivo ao HMSJ.",
+      "limite": "Os PDFs originais dos Aditivos 04/2025 e 05/2025 do Convênio 031/2023 não foram localizados em tid=2526 (constam em json_convenios).",
+      "documento_original": "DOC-16 (Convênio 031/2023) e APIs PortalTP json_convenios e json_empenhos 2026"
+    },
+    {
+      "id_ato": "ATO-12",
+      "periodo_gestao": "2025-2026 (Gestão atual — Comparáveis)",
+      "ato": "Celebração do Convênio de Contratualização nº 024/2026 + Aditivos 1 e 2 (Santa Casa) e Convênio nº 034/2026 (APAE)",
+      "signatario": "Raul Edmo Teixeira Amiti (Secretário Municipal de Saúde) e Maria Emília Brumatti (Diretora-Presidente da Santa Casa) / representante da APAE",
+      "data": "2026-05-21 (Convênio 024/2026), 2026-07-01 (Aditivo 1 Santa Casa), 2026-08-17 (Aditivo 2 Santa Casa) e 2026 (Convênio 034/2026 APAE)",
+      "competencia": "Secretaria Municipal de Saúde / Gestor do FMS de Colatina",
+      "motivacao": "Contratualização da Santa Casa (R$ 19,04 mi, 101 leitos) sob a mesma Portaria SESA 076-R/2022, incorporação da Portaria GM/MS 9.760/2025 (+R$ 204.732,91) e manutenção da rede especializada da APAE.",
+      "beneficio_demonstrado": "Elemento direto que contraria a hipótese de tratamento privilegiado isolado ao HMSJ: demonstra aplicação do mesmo modelo contratual, das mesmas portarias federais/estaduais e de esforços ativos de ampliação da contratualização também para a Santa Casa e a APAE.",
+      "limite": "O PDF do termo inicial do Convênio 024/2026 (27 p.) está digitalizado sem camada de texto pesquisável (validado pelos metadados de json_convenios e pelos textos pesquisáveis dos Aditivos 1 e 2).",
+      "documento_original": "DOC-22 (Convênio 024/2026 e Aditivos 1 e 2; Convênio 034/2026)"
+    },
+    {
+      "id_ato": "ATO-13",
+      "periodo_gestao": "2025-2026 (Gestão atual — Controle Interno PCA 2025)",
+      "ato": "Prestação de Contas Anual (PCA) 2025 do FMS auditada pela CGM (Processo 6.837/2025)",
+      "signatario": "Ordenador de Despesa: Raul Edmo Teixeira Amiti; Relatório assinado por Elaine Souza Pereira e Nildemar Antonio Botti (CGM)",
+      "data": "2026-03-11",
+      "competencia": "Gestor/Ordenador de Despesa do FMS e Unidade Central de Controle Interno (CGM)",
+      "motivacao": "Exame anual obrigatório das contas de gestão 2025 do FMS antes da remessa ao TCE-ES.",
+      "beneficio_demonstrado": "A PCA 2025 NÃO registra achado específico de favorecimento, sobrepreço ou irregularidade nos repasses à Fundação Social Rural de Colatina; seus apontamentos concentram-se em contabilização das contas Rio Doce (899/0200), despesas sem prévio empenho (diárias e afins), passivos antigos de 2018–2020 (subvenções a pagar do Termo de Fomento 05/2018), retenções de INSS e recomendação preventiva contra atestos genéricos e anulações de empenho sem exposição de motivos (Rec. VI, p. 77).",
+      "limite": "Julgamento definitivo da PCA 2025 pelo TCE-ES ainda não consta publicado; ausência de achado específico sobre o HMSJ na PCA 2025 não substitui auditoria específica de cumprimento de metas e prestação de contas do Convênio 001/2024.",
+      "documento_original": "DOC-02 (pp. 1, 12, 20-31, 59-65, 76-77)"
+    }
+  ],
+  "comparacao_periodos_sem_atribuicao_retrospectiva": {
+    "regra_metodologica": "Os fatos auditados pela CGM na Auditoria 025/2023 (set/2022 a jan/2024, Convênio 22/2022) e o período examinado pelo DENASUS (jul/2023 a jun/2024) ocorreram integralmente sob a gestão 2021–2024 (Michel Fernando Barth / Guerino Balestrassi). Raul Edmo Teixeira Amiti assumiu em 01/01/2025 (Decreto 30.028/2025) e responde exclusivamente por atos, omissões e deveres de saneamento/controle a partir dessa data — vedada qualquer atribuição retrospectiva.",
+    "quadro_comparativo": [
+      {
+        "dimensao": "Titularidade da SEMUS / FMS",
+        "periodo_auditado_2022_09_a_2024_01": "Michel Fernando Barth (Decreto 27.508/2022; gestão 2021–2024).",
+        "periodo_atual_2025_2026": "Raul Edmo Teixeira Amiti (Decreto 30.028/2025, desde 01/01/2025), com substituição temporária em férias por Lucas Freitas Roque (ex.: fev/2026)."
+      },
+      {
+        "dimensao": "Instrumento principal de contratualização",
+        "periodo_auditado_2022_09_a_2024_01": "Convênio 22/2022 (R$ 106,29 mi inicial -> R$ 155,46 mi acumulado em 17 meses; 8 aditivos; pré-fixado 80% fixo / 20% variável).",
+        "periodo_atual_2025_2026": "Convênio 001/2024 (assinado na gestão anterior em 01/02/2024 por R$ 111,72 mi; prorrogado e aditado em 2025–2026 pelos Aditivos 3 a 12, atingindo R$ 395,36 mi acumulados até 31/01/2027; pré-fixado 70% fixo / 30% variável)."
+      },
+      {
+        "dimensao": "Volume financeiro e origem das fontes",
+        "periodo_auditado_2022_09_a_2024_01": "Pagamentos anuais totais ao HMSJ: R$ 73,22 mi (2022) e R$ 124,71 mi (2023), com fontes federal, estadual e municipal (CGM 025/2023, pp. 8 e 11).",
+        "periodo_atual_2025_2026": "TCE-ES: R$ 168,24 mi (2025, 53,91% do FMS) e R$ 162,56 mi (jan–out/2026, 54,86% do FMS; PortalTP soma R$ 174,38 mi até nov/2026). Origem: 99,994% (2025) e 100% (2026) de fontes federais e estaduais vinculadas; Empenho 0000563/2026 (R$ 2,54 mi Acordo Samarco) anulado integralmente sem pagamento."
+      },
+      {
+        "dimensao": "Certificação filantrópica (CEBAS)",
+        "periodo_auditado_2022_09_a_2024_01": "Portaria MS 179/2023 válida até 31/12/2023; 8º aditivo (28/12/2023) não juntou comprovante de renovação, mas havia protocolo tempestivo (25000.087400/2023-47).",
+        "periodo_atual_2025_2026": "CEBAS formalmente renovado pela Portaria SAES/MS nº 1.768/2024 (DOU 03/06/2024), válido de 01/01/2024 a 31/12/2026 (regular durante todo 2025–2026)."
+      },
+      {
+        "dimensao": "Monitoramento técnico e Comissão",
+        "periodo_auditado_2022_09_a_2024_01": "Sem portaria de comissão e sem relatórios da comissão nos autos examinados pela CGM (Proc. 000225/2023); pagamento de 20% do 1ºQ atrasado e com score máximo em 2 itens ainda em adequação; 1 enfermeira SEMUS e amostra de 10%.",
+        "periodo_atual_2025_2026": "6 relatórios quadrimestrais conjuntos SESA-ES/SEMUS publicados e assinados via E-Docs (scores 99,50% a 100% em 2025–2026); Decreto 33.477/2026 na Coordenadoria de Contratos/Monitoramento; PAAS 2025 registrou protocolo de monitoramento. Porém, persistem a amostra de 10% (diretriz NEAM-SESA), apenas 1 servidora municipal nos relatórios e ausência pública de portaria paritária específica do Convênio 001/2024."
+      },
+      {
+        "dimensao": "Controle Social (CMS)",
+        "periodo_auditado_2022_09_a_2024_01": "Atas do CMS consultadas pela CGM não registraram manifestação sobre o Convênio 22/2022.",
+        "periodo_atual_2025_2026": "Persistência confirmada em 2025: Ata CMS de 11/02/2026 (pp. 3-4) registrou cobrança formal da presidenta do CMS sobre repasses de 2025 ao HMSJ sem passagem pelo Conselho, com compromisso da gestão em 2026 de enviar aditivos e seguir a Portaria GM/MS 10.619/2026."
+      },
+      {
+        "dimensao": "Transparência da entidade e relatórios de auditoria",
+        "periodo_auditado_2022_09_a_2024_01": "Sítio da entidade sem informações da LAI/Decreto 7.724/2012; 7 PDFs de auditoria em saúde não pesquisáveis.",
+        "periodo_atual_2025_2026": "Sítio hsaojose.org.br/transparencia passou a publicar Demonstrações Contábeis 2022–2025 e Captação 2020–2024 (ainda sem estatuto, dirigentes, convênio integral e auditoria independente); maioria dos novos relatórios de auditoria em saúde é pesquisável, com exceção pontual (Conclusão PAAS 2025 e Aditivos 4 e 10)."
+      },
+      {
+        "dimensao": "Prestação de contas formal",
+        "periodo_auditado_2022_09_a_2024_01": "Nenhuma prestação de contas parcial ou final do Convênio 22/2022 acessada pela CGM até maio/2024.",
+        "periodo_atual_2025_2026": "Permanece sem comprovação pública nos portais abertos a aprovação/publicação das prestações de contas do Convênio 22/2022 e das parciais do Convênio 001/2024; PAAS 2026 incluiu ação de análise de prestação de contas de termos de fomento de emendas."
+      }
+    ]
+  },
+  "elementos_que_contrariam_hipotese_tratamento_indevido": [
+    {
+      "fator": "Origem quase integralmente federal e estadual dos recursos (despesa vinculada, não discricionária municipal)",
+      "evidencia": "No TCE-ES, 99,994% dos pagamentos de 2025 (R$ 168,23 mi de R$ 168,24 mi) e 100,00% de jan–out/2026 (R$ 162,56 mi) à FSRC provieram de transferências vinculadas da União (FNS MAC/FAEC, Emendas Parlamentares e Piso da Enfermagem) e do Estado (FES/SESA-ES), com apenas R$ 10.800,00 de impostos próprios municipais em 2025 e R$ 0,00 em 2026."
+    },
+    {
+      "fator": "Ausência de desembolso de recursos do Acordo Samarco (Rio Doce) à FSRC",
+      "evidencia": "Embora o Aditivo 09 (30/01/2026) tenha incluído a dotação 189902000001 e gerado o Empenho 0000563/2026 (R$ 2.541.854,60 em 10/02/2026), o empenho foi integralmente anulado em 24/08/2026 com R$ 0,00 liquidado e R$ 0,00 pago, sendo substituído no mesmo dia e valor exato pelo Empenho 0003311/2026 na fonte federal FAEC (160000000018)."
+    },
+    {
+      "fator": "Continuidade histórica e base normativa tripartite",
+      "evidencia": "O Convênio 001/2024 foi celebrado pela gestão anterior (01/02/2024) sob a Política Estadual de Contratualização (Portarias SESA 076-R/2022 e 042-R/2023) e preferência constitucional às entidades filantrópicas (art. 199 §1º CF/88; Lei 8.080/90). A série histórica 2014–2023 (CGM 025/2023, p. 8) já mostrava crescimento contínuo de R$ 23,91 mi para R$ 124,71 mi antes da gestão atual."
+    },
+    {
+      "fator": "Perfil assistencial único na Região Central Norte e atendimento praticamente 100% SUS",
+      "evidencia": "O HMSJ possui mais de 200 leitos (211 contratualizados), 70 leitos de UTI (adulto/pediátrico/neonatal), única UNACON oncológica, hemodinâmica 24h e único Banco de Leite Humano da região, tendo registrado 189.880 atendimentos SUS e 99,91% de internações SUS em 2025 (Demonstrações Contábeis 2025, pp. 7 e 22), além de CEBAS renovado pelo Ministério da Saúde até 31/12/2026 (Portaria SAES/MS 1.768/2024)."
+    },
+    {
+      "fator": "Tratamento simétrico e não exclusivo frente aos comparáveis (Santa Casa e APAE)",
+      "evidencia": "Sob Raul Amiti, a Santa Casa foi integrada ao mesmo modelo de contratualização estadual (Convênio 024/2026, R$ 19,04 mi), recebeu aditivo da mesma Portaria GM/MS 9.760/2025 dois dias após o HMSJ, recebeu >10 termos de fomento de emendas parlamentares em 2025–2026, recebeu R$ 1.197.745,74 de Piso da Enfermagem (Convênio 038/2026) no mesmo valor exato anulado do empenho da FSRC (0000044/2026), e figurou com ação simétrica no PAAS 2026. Ademais, a CGM (Ação 016/2021, p. 19) documentou que historicamente a complementação municipal de exames chegou a ser maior na Santa Casa que no HMSJ."
+    },
+    {
+      "fator": "Monitoramento conjunto Estado–Município publicado e ausência de sanção ou vínculo pessoal",
+      "evidencia": "Todos os 6 quadrimestres de 2024–2026 do Convênio 001/2024 têm relatórios técnicos assinados conjuntamente por servidoras da SESA-ES e da SEMUS via E-Docs (scores de 98,75% a 100% em 2025–2026); a PCA 2025 do FMS (CGM) não apontou irregularidade nos repasses ao HMSJ; não há decisão condenatória externa (TCE-ES/MPES/TJES) nem vínculo pessoal/societário identificado entre Raul Amiti e os dirigentes da FSRC (Antônio Carlos Freitas da Silva, Sebastião Camilo de Araújo Netto e Octacílio Prata Calixto)."
+    }
+  ],
+  "fatos_de_atencao_e_fragilidades_de_controle_verificadas": [
+    {
+      "id": "FAT-01",
+      "natureza": "fragilidade_de_controle_interno_e_prestacao_de_contas",
+      "periodo": "2022-2026 (herdado e sem comprovação pública de saneamento integral)",
+      "descricao": "Ausência de comprovação pública da apresentação, análise e aprovação das prestações de contas parciais e final do Convênio 22/2022 (Achado 2.7 da CGM 025/2023) e das prestações de contas parciais dos 12 aditivos do Convênio 001/2024 (Cláusula 14.1, p. 26), bem como ausência de Relatório de Auditoria Independente Anual (Cláusula 11.1.d, p. 25) nas Demonstrações Contábeis 2023–2025 publicadas no sítio do hospital."
+    },
+    {
+      "id": "FAT-02",
+      "natureza": "fragilidade_de_controle_social",
+      "periodo": "2025-2026",
+      "descricao": "Registro formal na Ata do Conselho Municipal de Saúde de 11/02/2026 (pp. 3-4) de que recursos repassados em 2025 ao Hospital São José não passaram pelo CMS, reiterando a fragilidade apontada no Achado 2.4 da Auditoria CGM 025/2023 — com compromisso registrado em ata de envio de aditivos e adesão à Portaria GM/MS 10.619/2026 a partir de 2026."
+    },
+    {
+      "id": "FAT-03",
+      "natureza": "fragilidade_estrutural_de_fiscalizacao",
+      "periodo": "2024-2026",
+      "descricao": "Não foi localizada portaria formal de designação da comissão paritária do Convênio 001/2024 (Cláusula 10.1, p. 22), e o arquivo publicado em tid=2526 sob o rótulo de Comissões de Monitoramento contém apenas portarias alheias (CIM Noroeste e sindicância). Os 6 relatórios conjuntos SESA/SEMUS mantiveram amostragem de 10% (pactuada com NEAM-SESA) e apenas 1 enfermeira municipal."
+    },
+    {
+      "id": "FAT-04",
+      "natureza": "ponto_formal_orcamentario_e_contratual_2026",
+      "periodo": "2026",
+      "descricao": "Inclusão da fonte 189902000001 (Acordo Samarco — Saúde) na Cláusula 4ª do 9º Termo Aditivo (30/01/2026, p. 2) e emissão do Empenho 0000563/2026 (R$ 2.541.854,60 em 10/02/2026), posteriormente corrigida por anulação integral em 24/08/2026 (desembolso R$ 0,00) e reempenho na fonte FAEC (0003311/2026). Ademais, os Aditivos 10 (04/05/2026) e 11 (29/06/2026) atribuíram efeitos financeiros a competências anteriores (mar/2026 e mai/2026) para acompanhar portarias estadual/federal, em tensão literal com a vedação de retroatividade da Cláusula 13.5 (p. 26) — mesma prática observada no comparável Santa Casa."
+    },
+    {
+      "id": "FAT-05",
+      "natureza": "transparencia_ativa_incompleta",
+      "periodo": "2025-2026",
+      "descricao": "O portal hsaojose.org.br/transparencia avançou ao publicar Demonstrações Contábeis 2022–2025 e Captação 2020–2024, mas ainda omite estatuto social, relação nominal de dirigentes, cópia integral do Convênio 001/2024/aditivos, captação 2025–2026 e pareceres de auditoria independente. No PortalTP municipal, faltam o PDF do Aditivo 6, dos 22 Termos de Fomento 2025–2026, dos pareceres de prestação de contas e há lacuna de extração da API contábil em 4 meses de 2025."
+    }
+  ],
+  "lacunas": [
+    "Ausência de relatório público de monitoramento da CGM avaliando o cumprimento das 7 recomendações da Auditoria 025/2023 (a Auditoria de Monitoramento CGM 004/2024 cobriu apenas PAFIs 2021–2022).",
+    "Ausência de publicação dos processos administrativos completos de prestação de contas (parciais e final do Convênio 22/2022; parciais do Convênio 001/2024; termos de fomento 2025–2026), dos extratos da conta específica Banestes (ag. 0117 c/c 37.884.905) e de notas fiscais/atestos individuais nas liquidações.",
+    "Ausência do relatório final e eventuais conclusões da Auditoria Federal DENASUS nº 19877-01/2025 (Oncologia no HMSJ, período jul/2023–jun/2024, ainda em acompanhamento no PAAS 2026).",
+    "Ausência do PDF assinado do 6º Termo Aditivo (14/07/2025, R$ 1.774.433,41), dos dois Apostilamentos de 2025 e dos 22 Termos de Fomento de 2025–2026 em tid=2526/tid=527 (verificados pelos metadados estruturados de json_convenios e json_convenios_gmp_recebidos).",
+    "Ausência de portaria publicada em fonte aberta instituindo formalmente a Comissão paritária do Convênio 001/2024 (APIs json_legislacao_portarias e json_legislacao_decretos do PortalTP retornam 0 registros para 2025–2026).",
+    "Lacuna técnica da API PortalTP em 2025-11 (0 registros) e retorno parcial em 2025-02, 2025-10 e 2025-12 (supridos para pagamentos pela base TCE-ES em dados.json), bem como corte da base TCE-ES em 2026-10 (suprido em 2026-11 pelo PortalTP) e ausência de julgamento final da PCA 2025 do FMS pelo TCE-ES.",
+    "Ausência de comprovação documental pública sobre o encontro de contas de eventuais glosas nos 1º e 2º quadrimestres de 2024 (scores de 86,18% e 91,75%, abaixo do piso de 95% da Cláusula 10.5) e de justificativa documental publicada para a anulação do Empenho 0000563/2026."
+  ],
+  "conclusoes_sem_imputacao": {
+    "sintese_hipotese_tratamento_indevido": "O conjunto documental público examinado NÃO confirma nem sustenta hipótese de tratamento indevido, favorecimento ilícito ou direcionamento privilegiado ao Hospital Maternidade São José / Fundação Social Rural de Colatina, tampouco atribui ilícito pessoal ao secretário Raul Edmo Teixeira Amiti ou a outros gestores.",
+    "sintese_fatores_que_afastam_presuncao_de_favorecimento": "A elevada concentração nominal de pagamentos do FMS na FSRC (53,91% em 2025; 54,86% em jan–out/2026 no TCE-ES) explica-se objetivamente por cinco fatores convergentes verificados em documentos originais: (1) 99,994% em 2025 e 100% em 2026 dos pagamentos decorrem de repasses vinculados da União (FNS MAC/FAEC, Piso da Enfermagem e Emendas Parlamentares) e do Estado (SESA-ES), com participação praticamente nula de recursos próprios municipais; (2) o Empenho 0000563/2026 na fonte Acordo Samarco (R$ 2,54 mi) foi integralmente anulado antes de qualquer pagamento e substituído no mesmo dia por fonte federal FAEC; (3) o HMSJ é o único hospital geral filantrópico de alta complexidade da Região Central Norte (>200 leitos, 70 UTIs, UNACON, hemodinâmica 24h, 99,91% internações SUS, CEBAS vigente até 31/12/2026); (4) a contratualização é contínua desde gestões anteriores sob normas estaduais/federais (Portaria SESA 076-R/2022, Lei 8.080/90); e (5) na gestão 2025–2026 o mesmo modelo contratual, as mesmas portarias federais e ações de auditoria foram aplicados simetricamente aos comparáveis (especialmente a Santa Casa, Convênio 024/2026 e Convênio 038/2026).",
+    "sintese_fragilidades_reais_de_governanca_e_controle": "Em paralelo, a investigação confirma documentalmente fragilidades reais e persistentes de governança, controle e transparência — distintas de favorecimento comprovado — que merecem verificação administrativa/técnica objetiva: (a) ausência de comprovação pública de aprovação das prestações de contas do Convênio 22/2022 e das parciais do Convênio 001/2024, bem como de relatórios de auditoria independente no site do hospital; (b) ausência de deliberação prévia no CMS sobre repasses de 2025 ao HMSJ, registrada na Ata CMS de 11/02/2026; (c) ausência pública de portaria formal instituindo a comissão paritária do Convênio 001/2024 e manutenção da amostra de 10% (diretriz SESA) com 1 servidora municipal nos relatórios conjuntos; (d) tensão formal entre efeitos financeiros retroativos dos Aditivos 10 e 11 (acompanhando portarias estadual/federal) e a Cláusula 13.5, além da inclusão inicial e posterior anulação da fonte Acordo Samarco no Aditivo 09 / Empenho 0000563/2026; e (e) transparência ativa ainda incompleta tanto no portal do hospital quanto nos anexos de termos de fomento do PortalTP.",
+    "separacao_responsabilidades_por_periodo": "Os 7 achados da Auditoria CGM 025/2023 (set/2022–jan/2024) e o período auditado pelo DENASUS (jul/2023–jun/2024) pertencem à gestão 2021–2024 (Michel Fernando Barth), sem atribuição retrospectiva a Raul Edmo Teixeira Amiti (empossado em 01/01/2025). À gestão 2025–2026 cabem, objetivamente, os atos de prorrogação/aditamento do Convênio 001/2024 (Aditivos 3 a 12), os termos de fomento de 2025–2026, a ordenação orçamentária do período (incluindo a correção/anulação do Empenho 0000563/2026) e o dever prospectivo de concluir o saneamento das fragilidades de controle social, formalização de comissão e prestação de contas — sem qualquer imputação de irregularidade definitiva ou desvio, cuja apuração compete exclusivamente aos órgãos de controle competentes (CGM, TCE-ES, DENASUS e MPES)."
+  }
+}

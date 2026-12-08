@@ -1,0 +1,242 @@
+{
+  "casos": [
+    {
+      "id": "rio-doce-empenho-0001325-2026",
+      "resultado": "Divergência aritmética de R$ 646,66 integralmente solucionada em fonte pública (retenção de 4,8% de IRRF vinculada por chave à Liquidação 0004112/2026 e recolhida ao Município via 0006194/2026) e vínculo licitatório comprovado por chave (Pregão Eletrônico 000054/2024 / Processo 013041/2024 / ARP 000156/2024 — licenças Autodesk AutoCAD LT/AEC); a ficha MPES correspondente deve ser revisada/retirada quanto à diferença de R$ 646,66, mantendo-se apenas as lacunas remanescentes de nota fiscal/entrega, extrato bancário e enquadramento no Plano Rio Doce.",
+      "conclusao": "Conferência da divergência e da ficha MPES (mpes.html#rio-doce-empenho-0001325-2026): a diferença de R$ 646,66 entre o pagamento líquido no PortalTP (R$ 12.825,34, ordem 0006182/2026 de 13/08/2026) e o valor bruto no TCE-ES CidadES (R$ 13.472,00, competência 2026-08) NÃO constitui dano nem inconsistência não explicada. A API PortalTP json_transf_extraorcamentarias?ano=2026&mes=08 comprova por chave exata (numero=0004112/2026, 11/08/2026, CNPJ 66.582.784/0001-11, fonte 189902000001) a retenção de R$ 646,66 na conta contábil 218830104002 - IRRF - PRESTADORES DE SERVICOS - PF/PJ (exatos 4,8% sobre R$ 13.472,00) e o respectivo recolhimento bancário de R$ 646,66 em favor da Prefeitura Municipal de Colatina em 14/08/2026 (numero=0006194/2026, Pagamento/Banco), fechando ao centavo R$ 12.825,34 + R$ 646,66 = R$ 13.472,00 — valor bruto também confirmado no Balancete Consolidado de Agosto/2026 (p. 41, Ficha 0000022). Logo, a Diligência 1 da ficha MPES ('identificar bruto, líquido e retenções da ordem 0006182/2026') já está respondida em fonte pública, não subsistindo fundamento para representar ao MPES sobre essa diferença numérica. Quanto ao objeto e instrumento contratual, a API json_ordem_cronologica?ano=2026 liga por chave direta o Empenho 1325 e a Liquidação 4112 à NDA_LICITACAO 0000054/2024 — Pregão Eletrônico 000054/2024 (Processo 013041/2024, homologado em 09/10/2024, R$ 1.445.000,00) e Ata de Registro de Preços nº 000156/2024 (assinada em 14/10/2024 com a Mapdata, vigente) para aquisição de licenças Autodesk AutoCAD LT e AEC, acompanhada da Ordem de Compra 002364/2026 (09/06/2026, chave 00062574, SEC. MUNIC. DE SAUDE, R$ 13.472,00, emitida sob a UG Prefeitura Municipal de Colatina). A dotação de R$ 1.338.154,60 na Ação 2.094 / elemento 44904000000 / fonte 189902000001 já constava na LOA 2026 (Lei 7.377/2025). Contudo, no RDQA do 2º Quadrimestre de 2026 (pp. 79–80), todas as quatro ações do Eixo 3 do Plano de Ação Rio Doce (incluindo Ação 4 — microcomputadores/notebooks, R$ 2.756.500,00) figuram como 'NÃO EXECUTADO', e o Plano de Ação (p. 25) não menciona licenças AutoCAD. Subsistem como lacunas documentais públicas (sem imputar desvio): (a) ausência de nota fiscal, ateste, comprovante de ativação/entrega e tombamento patrimonial em 2026; (b) ausência de extrato bancário público das contas BB 90.902-5/90.903-3 confirmando de qual conta saiu o débito; e (c) ausência de ato específico ou deliberação do CET (art. 5º da Resolução CET nº 62/2025) vinculando a licença AutoCAD a ação do Plano de Ação.",
+      "fontes": [
+        {
+          "titulo": "PortalTP Colatina — Transferências Extraorçamentárias 2026-08 (Retenção IRRF R$ 646,66 na Liquidação 0004112/2026 e recolhimento 0006194/2026)",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_transf_extraorcamentarias?ano=2026&mes=08",
+          "pagina": "Registros JSON: numero=0004112/2026 (11/08/2026, Liquidacao/Desconto, conta 218830104002 - IRRF, Mapdata, fonte 189902000001, valor_receita=646.66) e numero=0006194/2026 (14/08/2026, Pagamento/Banco, PMC, valor_despesa=646.66)"
+        },
+        {
+          "titulo": "PortalTP Colatina — Ordem Cronológica 2026 (chave NDA_LICITACAO 0000054/2024 vinculada ao Empenho 1325 e Liquidação 4112)",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordem_cronologica?ano=2026",
+          "pagina": "Registro JSON: NRO_EMPENHO=1325, NRO_LIQUIDACAO=4112, DAT_LIQUIDACAO=2026-08-11, NRO_PAGAMENTO_ORDEM='Pagamento: 006182/2026 Data: 13/08/2026', VLR_LIQUIDACAO=13472.0, NDA_LICITACAO=0000054/2024"
+        },
+        {
+          "titulo": "PortalTP Colatina — Licitações 2024-10 (Pregão Eletrônico 000054/2024, Processo 013041/2024, AutoCAD LT e AEC)",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_licitacoes?ano=2024&mes=10",
+          "pagina": "Registro JSON: licitacao=000054/2024, processo=013041/2024, abertura/homologacao=2024-10-09, conclusao=2024-10-10, valor_homologado=1445000.0"
+        },
+        {
+          "titulo": "PortalTP Colatina — Atas de Registro de Preços 2024 (ARP 000156/2024 com Mapdata, Processo 013041/2024)",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_atas?ano=2024",
+          "pagina": "Registro JSON: contrato=000156, processo=013041/2024, assinatura=2024-10-14, documento_favorecido=66.582.784/0001-11, situacao=VIGENTE, valor=1445000.0"
+        },
+        {
+          "titulo": "PortalTP Colatina — Ordens de Compra 2026-06 (Ordem 002364/2026, chave 00062574, 09/06/2026, SEC. MUNIC. DE SAUDE, R$ 13.472,00)",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordemcompras?ano=2026&mes=06",
+          "pagina": "Registro JSON: ordem_compra=002364/2026, chave=00062574, unidade_gestora=PREFEITURA MUNICIPAL DE COLATINA, secretaria=SEC. MUNIC. DE SAUDE, valor=13472.0"
+        },
+        {
+          "titulo": "PortalTP Colatina — Empenho 0001325/2026, Liquidação 0004112/2026 e Pagamento 0006182/2026",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_pagamentos?ano=2026&mes=08",
+          "pagina": "Registros JSON: json_empenhos?ano=2026&mes=03 (31/03/2026, R$ 13.472,00), json_liquidacoes?ano=2026&mes=08 (11/08/2026, 0004112/2026, R$ 13.472,00) e json_pagamentos?ano=2026&mes=08 (13/08/2026, 0006182/2026, R$ 12.825,34)"
+        },
+        {
+          "titulo": "PortalTP Colatina — Orçamento de Despesas 2026 (LOA 2026, dotação inicial de R$ 1.338.154,60 em 2.094 / 449040 / 189902000001)",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_orcamento_despesas?ano=2026",
+          "pagina": "Registro JSON: atividade=2.094, fonte_recurso=189902000001, elemento_despesa=44904000000, valor=1338154.6"
+        },
+        {
+          "titulo": "Prefeitura de Colatina — Balancete Mensal Consolidado da Receita e Despesa (Agosto/2026)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/2E5B2EB133904CF5B0744D4E64F02301.pdf",
+          "pagina": "p. 8 (ACORDO SAMARCO - SAÚDE R$ 15.669.584,78) e p. 41 (130001.1012200162.094 / 44904000000 / Ficha 0000022: orçado R$ 1.338.254,60, empenhado/liquidado/pago bruto R$ 13.472,00)"
+        },
+        {
+          "titulo": "SEMUS Colatina — Prestação de Contas das Ações da Secretaria Municipal de Saúde — 2º Quadrimestre 2026 (RDQA)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/10F9F6F51C4749BE8011CCBE2535D199.pdf",
+          "pagina": "pp. 79–80 (Eixo 3 / Ações 1–4 do PES Rio Doce marcadas como NÃO EXECUTADO) e p. 83 (Fundo Rio Doce jun/2026: R$ 3.810.783,64 Estruturação + R$ 9.808.630,63 Manutenção)"
+        },
+        {
+          "titulo": "Plano de Ação Municipal — Programa Especial de Saúde do Rio Doce — Colatina/ES (22/09/2025) e Resolução CET nº 62 (02/10/2025)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/AFD5C7470BBC4ADC9BD1A0BE50D565EC.pdf",
+          "pagina": "p. 25 (Ação 4.3.4 — microcomputadores, workstation, notebooks, monitores e nobreaks, R$ 2.756.500,00; sem previsão de AutoCAD) e Resolução CET 62 p. 1 art. 5º (https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/3142DFA1FFB345358A20171F2002D5E5.pdf)"
+        },
+        {
+          "titulo": "CGM Colatina — Relatório de Auditoria PCA 2025 do FMS (Processo 6.837/2025, 11/03/2026)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/C89B949A1C6D414784497A1B10273042.pdf",
+          "pagina": "p. 12 (Quadro 01: contas BB 90.902-5 e 90.903-3 conciliadas na fonte 1.899.0200.0001 em 31/12/2025) e p. 77 (Recomendação VI contra atestos genéricos)"
+        },
+        {
+          "titulo": "PortalTP Colatina — Bens Intangíveis 2024 (referência de preço unitário R$ 6.736,00 por licença AutoCAD LT/AEC em 2024; 2025–2026 retornam 0 registros)",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_bens_intangiveis?ano=2024",
+          "pagina": "Registros JSON tombamentos 000129514, 000129515 e 001270250 (30/12/2024, R$ 6.736,00 cada, PMC); json_bens_intangiveis?ano=2026 retornou []"
+        }
+      ],
+      "lacunas": [
+        "Inteiro teor em PDF do Edital do Pregão Eletrônico 000054/2024 e da ARP 000156/2024 (Processo 013041/2024) não localizado nas APIs json_documentos (ids 34, 41, 55, 653); consulta direta ao PNCP para PMC 2024 sofreu timeout/reset de conexão.",
+        "Nota fiscal, ateste detalhado, termo de recebimento/ativação das licenças e registro de tombamento em 2026 não constam em API aberta (json_bens_intangiveis?ano=2026 retornou 0 registros; json_materiais_entradas interrompeu registros da Saúde após março/2025). Ausência pública não comprova não entrega.",
+        "Extrato bancário das contas BB 90.902-5 (custeio) e 90.903-3 (investimento) em agosto/2026 não é público em fonte aberta, impedindo confirmar de qual conta saiu o débito total de R$ 13.472,00 e vinculá-lo a uma ordem bancária FNS específica.",
+        "Não localizado ato do CET (art. 5º da Resolução CET nº 62/2025) ou justificativa técnica publicada vinculando a aquisição de licenças AutoCAD na Ação 2.094 a item do Plano de Ação Rio Doce."
+      ],
+      "conferencias": [
+        {
+          "acao": "Conferir afirmações da ficha MPES (mpes.html#rio-doce-empenho-0001325-2026) e buscar a retenção de R$ 646,66 vinculada à Liquidação 0004112/2026 / Ordem 0006182/2026",
+          "resultado": "Premissa da diferença aritmética na ficha MPES superada por prova documental pública: json_transf_extraorcamentarias?ano=2026&mes=08 comprova retenção de IRRF (4,8%, conta 218830104002) de R$ 646,66 em 11/08/2026 na Liquidação 0004112/2026 e recolhimento de R$ 646,66 à Prefeitura em 14/08/2026 (0006194/2026), fechando R$ 12.825,34 + R$ 646,66 = R$ 13.472,00 (também confirmado no Balancete Ago/2026 p. 41). As datas e valores citados na ficha (empenho 31/03, liquidação 11/08, pagamento 13/08) estão corretos, mas a diferença não deve seguir ao MPES como divergência sem explicação."
+        },
+        {
+          "acao": "Rastrear contrato/ata, licitação e ordem de compra ligados por chave ao Empenho 0001325/2026",
+          "resultado": "Confirmado por chave exata: json_ordem_cronologica liga Empenho 1325 / Liquidação 4112 à NDA_LICITACAO 0000054/2024 (Pregão Eletrônico 000054/2024, Processo 013041/2024, ARP 000156/2024 com Mapdata para licenças Autodesk AutoCAD LT e AEC, R$ 1.445.000,00) + Ordem de Compra 002364/2026 (09/06/2026, chave 00062574, SEC. MUNIC. DE SAUDE, R$ 13.472,00)."
+        },
+        {
+          "acao": "Procurar nota fiscal, entrega e tombamento de bens intangíveis em 2025–2026 (PortalTP)",
+          "resultado": "Sem nota fiscal, termo de recebimento ou tombamento publicado em 2026 (json_bens_intangiveis?ano=2026 retornou []; json_bens_novo retornou HTTP 500; json_materiais_entradas sem registros de Saúde após mar/2025). Em 2024 constam 3 tombamentos PMC de licenças AutoCAD LT/AEC a R$ 6.736,00 cada."
+        },
+        {
+          "acao": "Conferir LOA 2026, Decretos de Créditos Suplementares (jan–jun/2026), Balancete Ago/2026, RDQA 2Q 2026, RAG 2025 e PCA 2025",
+          "resultado": "LOA 2026 já previa R$ 1.338.154,60 na Ação 2.094 / 449040 / 189902000001 (nenhum decreto jan–jun/2026 alterou a Ficha 0000022). Balancete Ago/2026 (p. 41) confirma execução bruta de R$ 13.472,00. RDQA 2Q 2026 (pp. 79–80) registra todas as 4 ações do Eixo 3 como 'NÃO EXECUTADO'. Extratos bancários 2026 não publicados."
+        }
+      ]
+    },
+    {
+      "id": "rio-doce-empenho-0002207-2026",
+      "resultado": "Cadeia contratual, processual, orçamentária e de alinhamento ao Plano Rio Doce integralmente comprovada por chaves exatas (NDA_LICITACAO 0000008/2026 -> Processo 010379/2026 -> Contrato de Programa 000037/2026 -> Decretos 32.657/2026 e 32.739/2026 -> Plano de Ação PES Rio Doce e PAS 2026 atualizado); permanecem lacunas sobre comprovantes públicos de execução física/faturamento no sistema restrito do CIM Noroeste, extrato bancário da conta de origem no FMS e ratificação colegiada da CAOFI.",
+      "conclusao": "O vínculo entre o Empenho 0002207/2026 (R$ 2.000.000,00, 10/06/2026, fonte 289902000001 - ACORDO SAMARCO - SAUDE, Ação 2.113 / Ficha 220) e os instrumentos de contratação e planejamento foi comprovado sem inferência por chaves exatas: (1) json_ordem_cronologica?ano=2026 liga o Empenho 2207, a Liquidação 3018 (16/06/2026) e o Pagamento 004425/2026 (16/06/2026, R$ 2.000.000,00) à NDA_LICITACAO 0000008/2026 — mesma chave dos empenhos irmãos 2206 (R$ 5.500.000,00, Ficha 197, Ação 2.110) e 2208 (R$ 500.000,00, Ficha 109, Ação 2.104), somando exatamente R$ 8.000.000,00, acompanhados em 11/06/2026 pelas Ordens de Compra 000552/2026, 000553/2026 (chave 00019481, R$ 2.000.000,00) e 000554/2026; (2) a Dispensa 000008/2026 (art. 75, XI, Lei 14.133/2021; Processo Administrativo 010379/2026; PNCP 14578805000121-1-000011/2026) formalizou o Contrato de Programa nº 037/2026 (PNCP 14578805000121-2-000004/2026; ID CidadES 2026.019E0700001.09.0033), assinado em 01/06/2026 por Renzo de Vasconcelos, Raul Edmo Teixeira Amiti e Augusto Astori Ferreira; (3) a Decisão Administrativa de 27/05/2026 (p. 2, item 2.2.b, e p. 3, item 2.3.e) demonstra expressamente o alinhamento ao PAS 2026 e ao Plano de Ação do Programa Especial de Saúde do Rio Doce e indica as dotações 2.110 (Ficha 197), 2.113 (Ficha 220) e 2.104 (Ficha 109) na fonte 289902000001, reproduzidas na Cláusula 8.2.2 do contrato (p. 4); (4) os atos de autorização orçamentária por superávit financeiro da fonte 289902000001 foram localizados na íntegra: Decreto nº 0032657/2026 (18/03/2026, superávit financeiro art. 43, §1º, I, Lei 4.320/64, abrindo +R$ 8.000.000,00 na Ação 2.113 / 339339 / 289902000001) e Decreto nº 0032739/2026 (14/04/2026, anulação/remanejamento de -R$ 6.000.000,00 da Ação 2.113 para +R$ 5.500.000,00 na 2.110 e +R$ 500.000,00 na 2.104, mantendo exatamente R$ 2.000.000,00 na Ficha 220, confirmado no Balancete de Junho/2026, p. 47); (5) o Contrato 037/2026 (Cláusula 1.1, p. 2, e Anexo I, p. 11) esclarece que o objeto são consultas especializadas, exames laboratoriais e de imagem e apoio diagnóstico da TVSPS na Policlínica e clínicas credenciadas — compatíveis com as Ações 4.1.4 (R$ 7.618.321,00) e 4.1.6 (R$ 8.437.096,00) do Plano de Ação Rio Doce (pp. 17–19), incorporadas na Atualização PMS/PAS 2026 (p. 7) e declaradas 'EXECUTADO' no RDQA 2º Quadrimestre 2026 (p. 76), afastando a dúvida derivada apenas do rótulo orçamentário 'Assistência Hospitalar e Ambulatorial'; (6) a liquidação e pagamento integral em 6 dias (10/06 -> 16/06/2026) decorrem do modelo de 'programação financeira' (teto pré-aportado na conta BANESTES Ag. 180 c/c 30.484.851, Cláusulas 5.1 e 7.1, pp. 2–3). Permanecem lacunas públicas relevantes: os relatórios de prestação de contas e faturamento efetivo ficam restritos ao sistema interno do CIM (Cláusula 7.2, p. 3), não há publicação do contrato/execução em cimnoroeste.es.gov.br (Cláusula 4.1.a), não há extrato bancário público da conta de origem no FMS em junho/2026 e a Decisão Administrativa (pp. 3–4, item 3) registra que a manifestação orçamentária tramitou ad referendum da CAOFI sem ratificação colegiada publicada.",
+      "fontes": [
+        {
+          "titulo": "PortalTP Colatina — Ordem Cronológica 2026 (chave NDA_LICITACAO 0000008/2026 vinculada aos Empenhos 2206, 2207 e 2208)",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordem_cronologica?ano=2026",
+          "pagina": "Registros JSON: NRO_EMPENHO=2207, NRO_LIQUIDACAO=3018 (16/06/2026), Pagamento 004425/2026 (16/06/2026), VLR_LIQUIDACAO=2000000.0, NDA_LICITACAO=0000008/2026 (mesma chave para 2206 R$ 5,5 mi e 2208 R$ 500 mil)"
+        },
+        {
+          "titulo": "PNCP — Decisão Administrativa do Processo 10379/2026 (Dispensa 000008/2026, 27/05/2026, assinada por Raul Edmo Teixeira Amiti)",
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/11/arquivos/1",
+          "pagina": "p. 1 (objeto e R$ 8 mi), p. 2 item 2.2.b (alinhamento ao PAS 2026 e Plano de Ação PES Rio Doce), p. 3 item 2.3.e (dotações 2.110/2.113/2.104, fonte 289902000001, Fichas 197/220/109) e pp. 3–4 item 3 (manifestação ad referendum da CAOFI)"
+        },
+        {
+          "titulo": "PNCP — Contrato de Programa nº 037/2026 (Processo 10379/2026, ID CidadES 2026.019E0700001.09.0033, assinado em 01/06/2026)",
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/contratos/2026/4/arquivos/1",
+          "pagina": "p. 1 (preâmbulo e Dispensa 0008/2026), p. 2 (Cláusula 1.1 TVSPS e Cláusula 4.1 transparência), p. 3 (Cláusula 5.1 programação financeira e Cláusulas 7.1–7.2 conta BANESTES Ag. 180 c/c 30.484.851 e sistema restrito), p. 4 (Cláusula 8.2.2 dotação 2.113 / Ficha 220 / 289902000001), p. 9 (assinaturas 01/06/2026) e p. 11 (Anexo I itens R$ 2 mi + R$ 3 mi + R$ 3 mi)"
+        },
+        {
+          "titulo": "PortalTP Colatina — Decreto nº 0032657/2026 (18/03/2026, abertura de R$ 8.000.000,00 em 2.113 / 339339 / 289902000001 por superávit financeiro)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/59DABB3E9DEA4614A5564A95D74A3F2C.RTF",
+          "pagina": "Art. 1º–2º (superávit financeiro art. 43, §1º, I, Lei 4.320/64, total R$ 15.465.350,56) e Anexo Único (Ação 2.113 / 289902000001 / 33933900000 acréscimo R$ 8.000.000,00)"
+        },
+        {
+          "titulo": "PortalTP Colatina — Decreto nº 0032739/2026 (14/04/2026, remanejamento de R$ 6.000.000,00 de 2.113 para 2.110 e 2.104 na fonte 289902000001)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/FCCD44941B4544F7B567B8122DCA0613.pdf",
+          "pagina": "p. 1 (art. 1º–2º anulação, Lei 7.377/2025) e p. 2 (2.113 redução R$ 6.000.000,00; 2.110 acréscimo R$ 5.500.000,00; 2.104 acréscimo R$ 500.000,00 em 289902000001 / 33933900000)"
+        },
+        {
+          "titulo": "PortalTP Colatina — Ordens de Compra 2026-06 (Ordem 000553/2026, chave 00019481, 11/06/2026, R$ 2.000.000,00)",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_ordemcompras?ano=2026&mes=06",
+          "pagina": "Registros JSON: 000552/2026 (R$ 5.500.000,00), 000553/2026 (chave 00019481, R$ 2.000.000,00) e 000554/2026 (R$ 500.000,00), emitidos em 11/06/2026 para CIM Noroeste"
+        },
+        {
+          "titulo": "Prefeitura de Colatina — Balancete Mensal Consolidado da Receita e Despesa (Junho/2026)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/EC851939AC0E4E24B442F1FE6762C4E5.pdf",
+          "pagina": "pp. 4, 5 e 7 (ACORDO SAMARCO - SAÚDE) e p. 47 (130003.1030200182.113 / 33933900000 / Ficha 0000220: atualizado R$ 2.146.373,79, empenhado/liquidado/pago R$ 2.000.000,00)"
+        },
+        {
+          "titulo": "Plano de Ação Municipal — Programa Especial de Saúde do Rio Doce — Colatina/ES (22/09/2025)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/AFD5C7470BBC4ADC9BD1A0BE50D565EC.pdf",
+          "pagina": "pp. 17–19 (Eixo 1: Ação 4.1.4 consultas especializadas R$ 7.618.321,00; Ação 4.1.5 médicos via CIM Noroeste R$ 4.977.600,00; Ação 4.1.6 exames laboratoriais e de imagem R$ 8.437.096,00)"
+        },
+        {
+          "titulo": "SEMUS Colatina — Atualização do Plano Municipal de Saúde 2026–2029 e PAS 2026 (Setembro/2026)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/081C230D59BE45239B386A7796878258.pdf",
+          "pagina": "pp. 3 e 6–7 (inclusão da Diretriz nº 9 / Meta 9.1.1 — Eixo 1 do PES Rio Doce)"
+        },
+        {
+          "titulo": "SEMUS Colatina — Prestação de Contas das Ações da Secretaria Municipal de Saúde — 2º Quadrimestre 2026 (RDQA)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/10F9F6F51C4749BE8011CCBE2535D199.pdf",
+          "pagina": "p. 61 (Meta 6.1.2: designação de equipe municipal para acompanhamento de consórcios marcada 'NÃO EXECUTADA'), p. 76 (Ações 4.1.4, 4.1.5 e 4.1.6 marcadas 'EXECUTADO') e p. 83 (ingresso Fundo Rio Doce jun/2026: R$ 9.808.630,63 + R$ 3.810.783,64)"
+        },
+        {
+          "titulo": "CGM Colatina — Relatório de Auditoria PCA 2025 do FMS (Processo 6.837/2025, 11/03/2026)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/C89B949A1C6D414784497A1B10273042.pdf",
+          "pagina": "p. 12 (Quadro 01: saldo conciliado em 31/12/2025 de R$ 21.051.986,78 na BB 90.902-5 e R$ 8.179.083,39 na BB 90.903-3 na fonte 1.899.0200.0001, base do superávit financeiro 289902000001 em 2026)"
+        }
+      ],
+      "lacunas": [
+        "Comprovantes de execução física, relatórios mensais de atendimentos/exames e saldo financeiro efetivamente consumido do aporte de R$ 2.000.000,00 não estão em acesso público, pois a Cláusula 7.2 do Contrato 037/2026 (p. 3) restringe a prestação de contas ao sistema informatizado interno do CIM Noroeste.",
+        "Extrato bancário da conta vinculada de origem no FMS (BB 90.902-5 / 90.903-3) em junho/2026 e comprovante bancário da transferência para a conta BANESTES Ag. 180 c/c 30.484.851 não são publicados em fonte aberta.",
+        "Não localizada publicação do Contrato 037/2026 ou prestação de contas específica de Colatina no portal cimnoroeste.es.gov.br (Cláusula 4.1.a), nem ratificação colegiada posterior da CAOFI (Decisão Administrativa pp. 3–4, item 3).",
+        "No RDQA 2º Quadrimestre 2026 (p. 61, Meta 6.1.2), a ação de designação de equipe municipal para acompanhamento de serviços compartilhados em consórcios consta como 'NÃO EXECUTADA', apesar de constarem fiscais associados ao CNPJ do CIM em json_contratos_fiscais?ano=2026."
+      ],
+      "conferencias": [
+        {
+          "acao": "Rastrear contrato, dispensa, processo e ordem de compra ligados por chave ao Empenho 0002207/2026 no PortalTP e PNCP",
+          "resultado": "Confirmado por chaves exatas: json_ordem_cronologica liga Empenho 2207 / Liquidação 3018 / Pagamento 004425/2026 à NDA_LICITACAO 0000008/2026 -> Dispensa 000008/2026 (Processo 010379/2026, PNCP 14578805000121-1-000011/2026) -> Contrato de Programa 037/2026 (PNCP 14578805000121-2-000004/2026, assinado em 01/06/2026, Cláusula 8.2.2 Ficha 220 / 2.113 / 289902000001) + Ordem de Compra 000553/2026 (11/06/2026, chave 00019481, R$ 2.000.000,00)."
+        },
+        {
+          "acao": "Conferir íntegra da Decisão Administrativa (Processo 10379/2026), do Contrato de Programa 037/2026, do Plano de Ação Rio Doce e da Atualização PMS/PAS 2026",
+          "resultado": "Confirmado alinhamento documental expresso ao Plano de Ação PES Rio Doce (Decisão p. 2 item 2.2.b), objeto restrito a consultas especializadas, exames laboratoriais/imagem e apoio diagnóstico da TVSPS (Contrato p. 2 e p. 11; Plano pp. 17–19; PAS 2026 atualizado pp. 6–7) e repasse antecipado via programação financeira para BANESTES Ag. 180 c/c 30.484.851 (Contrato p. 3 Cláusulas 5.1 e 7.1)."
+        },
+        {
+          "acao": "Conferir atos de autorização orçamentária (LOA 2026 e Decretos de Créditos Suplementares jan–jun/2026), Balancete Jun/2026, RDQA 2Q 2026 e PCA 2025",
+          "resultado": "Confirmada abertura do superávit financeiro da fonte 289902000001 pelo Decreto 32.657/2026 (18/03/2026, +R$ 8.000.000,00 na Ação 2.113) e redistribuição pelo Decreto 32.739/2026 (14/04/2026, -R$ 6.000.000,00 da 2.113 para +R$ 5,5 mi na 2.110 e +R$ 500 mil na 2.104), deixando exatamente R$ 2.000.000,00 na Ficha 220 (confirmado no Balancete Jun/2026, p. 47)."
+        },
+        {
+          "acao": "Procurar comprovantes de entrega/execução, notas fiscais e prestação de contas pública no PortalTP e em cimnoroeste.es.gov.br",
+          "resultado": "Sem retenções extraorçamentárias em 2026-06 e sem notas fiscais ou relatórios públicos de atendimentos/saldo do aporte em PortalTP ou cimnoroeste.es.gov.br; prestação de contas vinculada ao sistema restrito do consórcio (Cláusula 7.2)."
+        }
+      ]
+    },
+    {
+      "id": "rio-doce-classificacao-899-frdc",
+      "resultado": "Afirmações da segunda ficha MPES relacionada (mpes.html#rio-doce-classificacao-899-frdc) integralmente confirmadas em fontes primárias e reforçadas por nova evidência de junho/2026: a 2ª parcela do Fundo Rio Doce (Portaria GM/MS nº 11.542/2026, R$ 13.619.414,27) voltou a ser contabilizada sob a mesma fonte municipal 189902000001 - ACORDO SAMARCO - SAUDE, mantendo aglutinados custeio e investimento fora do marcador FRDC.",
+      "conclusao": "Conferência integral das afirmações da ficha MPES (mpes.html#rio-doce-classificacao-899-frdc): (1) confirmados os valores de dezembro/2025 (6 ordens bancárias do FNS totalizando R$ 29.127.168,56 creditadas nas contas BB 90.902-5 e 90.903-3, conciliadas no Quadro 01 da PCA 2025 da CGM, p. 12, com saldo bancário/contábil de R$ 21.051.986,78 + R$ 8.179.083,39 = R$ 29.231.070,17 em 31/12/2025, ambas contabilizadas sob a fonte municipal 1.899.0200.0001 em divergência com a orientação do TCE-ES para uso do complemento FRDC); (2) confirmadas as referências normativas citadas na ficha — LC nº 101/2000 (arts. 8º, parágrafo único, e 50, I) e Portaria GM/MS nº 11.542, de 08/06/2026 (texto integral conferido na BVS/MS: arts. 3º, 5º e 6º condicionam o repasse de 2026 ao Plano de Ação aprovado, vinculam a ASPS sem cômputo no piso do art. 198, §2º da CF e exigem prestação de contas no RAG aprovado pelo CMS; o Anexo da Portaria fixa exatamente R$ 13.619.414,27 para o FMS Colatina, sendo R$ 9.808.630,63 de custeio e R$ 3.810.783,64 de investimento); (3) NOVO ACHADO DE 2026 QUE REFORÇA A FICHA: o RDQA do 2º Quadrimestre de 2026 (p. 83) declara expressamente o ingresso em junho/2026 dos exatos R$ 9.808.630,63 (Manutenção) e R$ 3.810.783,64 (Estruturação) sob a rubrica 'FUNDO RIO DOCE', mas o PortalTP json_execucao_receitas?ano=2026&mes=06 (30/06/2026) comprova que ambos os ingressos — bem como dois lançamentos distintos de rendimentos bancários (R$ 137.044,17 e R$ 73.766,74) — voltaram a ser escriturados na mesma fonte 189902000001 - ACORDO SAMARCO - SAUDE (mesmo código para custeio e investimento, sem adoção do complemento FRDC); (4) complemento normativo recomendável à ficha: incorporar a Resolução CET nº 62, de 02/10/2025 (art. 1º aprova o Plano de Ação de Colatina conforme Nota Técnica nº 57/2025; art. 5º exige justificativa técnica e aprovação do CET para qualquer alteração; art. 6º reproduz a Cláusula 12 do Anexo 8) e os Decretos nº 0032657/2026 e 0032739/2026 (que mobilizaram o superávit financeiro na fonte 289902000001). A ficha permanece substancialmente válida e atualizada para conferência de conciliação bancária e escrituração segregada por conta/finalidade, sem imputar desvio automático.",
+      "fontes": [
+        {
+          "titulo": "Ministério da Saúde — Portaria GM/MS nº 11.542, de 8 de junho de 2026 (BVS Saúde Legis — texto integral e Anexo Colatina/ES)",
+          "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt11542_09_06_2026.html",
+          "pagina": "Arts. 1º–6º (Ação 00XW — Fundo Rio Doce, Fonte 1132, vedação de cômputo no piso do art. 198 §2º CF, prestação de contas via RAG/CMS) e Anexo: ES 320150 COLATINA FMS (14.578.805/0001-21) R$ 9.808.630,63 + R$ 3.810.783,64 = R$ 13.619.414,27"
+        },
+        {
+          "titulo": "PortalTP Colatina — Execução de Receitas 2026-06 (contabilização dos R$ 13.619.414,27 da Portaria 11.542/2026 sob 189902000001)",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_execucao_receitas?ano=2026&mes=06",
+          "pagina": "Registros JSON (30/06/2026): valor_previsto=13619414.8, valor_realizado=9808630.63 e 3810783.64 sob fonte 189902000001 - ACORDO SAMARCO - SAUDE + rendimentos 137044.17 e 73766.74"
+        },
+        {
+          "titulo": "SEMUS Colatina — Prestação de Contas das Ações da Secretaria Municipal de Saúde — 2º Quadrimestre 2026 (RDQA)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/10F9F6F51C4749BE8011CCBE2535D199.pdf",
+          "pagina": "p. 83 ('REESTRUTURAÇÃO DOS SERVIÇOS EM SAÚDE ... FUNDO RIO DOCE – 2º QUADRIMESTRE 2026': jun/2026 Estruturação R$ 3.810.783,64 e Manutenção R$ 9.808.630,63)"
+        },
+        {
+          "titulo": "Ministério da Saúde / CET Rio Doce — Resolução CET nº 62, de 02 de outubro de 2025",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/3142DFA1FFB345358A20171F2002D5E5.pdf",
+          "pagina": "p. 1 (art. 1º aprovação via Nota Técnica nº 57/2025; art. 3º vigência 2 anos; art. 5º exigência de justificativa técnica e aprovação do CET para atualização; art. 6º Cláusula 12 Anexo 8)"
+        },
+        {
+          "titulo": "CGM Colatina — Relatório de Auditoria PCA 2025 do FMS (Processo 6.837/2025, 11/03/2026)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/C89B949A1C6D414784497A1B10273042.pdf",
+          "pagina": "p. 12 (Quadro 01: BB 90.902-5 R$ 21.051.986,78 e BB 90.903-3 R$ 8.179.083,39 conciliados na fonte 1.899.0200.0001 em 31/12/2025)"
+        },
+        {
+          "titulo": "TCE-ES — Orientação para Classificação dos Recursos Oriundos do Fundo Rio Doce",
+          "url": "https://www.tcees.tc.br/wp-content/uploads/formidable/39/Orientacao-para-classificacao-dos-recursos-oriundos-do-Fundo-Rio-Doce.pdf",
+          "pagina": "p. 1 (complemento FRDC para recursos do Fundo Rio Doce; código 899/0200 para repasses diretos da Samarco)"
+        },
+        {
+          "titulo": "Prefeitura de Colatina — Balancetes Mensais Consolidados de Junho/2026 e Agosto/2026",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/2E5B2EB133904CF5B0744D4E64F02301.pdf",
+          "pagina": "Balancete Jun/2026 p. 7 (ACORDO SAMARCO - SAÚDE R$ 15.074.287,50 em https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/EC851939AC0E4E24B442F1FE6762C4E5.pdf) e Balancete Ago/2026 p. 8 (R$ 15.669.584,78)"
+        }
+      ],
+      "lacunas": [
+        "Extratos bancários mensais de 2026 das contas BB Ag. 01120 c/c 90.902-5 (custeio) e c/c 90.903-3 (investimento) não são publicados em acesso aberto, impedindo conciliar quais empenhos de 2026 (R$ 13,27 mi pagos líquidos no PortalTP / R$ 12,31 mi no CidadES sob 899/0200) debitaram cada conta.",
+        "Não consta em fonte pública o razão contábil analítico separando, dentro das fontes 189902000001 e 289902000001, o saldo remanescente de custeio versus investimento, nem eventual nota explicativa ao TCE-ES sobre a manutenção do código 899/0200 em 2026 em vez do complemento FRDC.",
+        "O RAG de 2026 (instrumento previsto no art. 6º da Portaria GM/MS nº 11.542/2026) somente será consolidado após o encerramento do exercício de 2026; o RAG 2025 publicado (https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/522358635A004320A2B517B733349695.pdf) não traz conciliação financeira das contas do Fundo Rio Doce."
+      ],
+      "conferencias": [
+        {
+          "acao": "Conferir afirmações da ficha MPES (mpes.html#rio-doce-classificacao-899-frdc) quanto aos créditos FNS dez/2025, Quadro 01 PCA 2025 e normas citadas",
+          "resultado": "Todas as cifras e normas citadas na ficha estão corretas e verificadas: 6 OBs dez/2025 = R$ 29.127.168,56, Quadro 01 PCA 2025 p. 12 = R$ 29.231.070,17 sob 1.899.0200.0001, Portaria GM/MS nº 11.542/2026 (08/06/2026) arts. 3º–6º confirmados na íntegra (Anexo fixa R$ 13.619.414,27 para Colatina). Recomendável acrescentar a Resolução CET nº 62/2025 (02/10/2025, arts. 1º, 5º e 6º)."
+        },
+        {
+          "acao": "Verificar se a divergência 899/0200 vs FRDC persistiu nos repasses de 2026 (RDQA 2Q 2026, PortalTP json_execucao_receitas 2026-06 e Balancetes Jun/Ago 2026)",
+          "resultado": "Confirmada persistência em 2026: os exatos R$ 9.808.630,63 (custeio) e R$ 3.810.783,64 (investimento) autorizados pela Portaria GM/MS nº 11.542/2026 (Ação 00XW — Fundo Rio Doce) e declarados como 'FUNDO RIO DOCE' no RDQA 2Q 2026 (p. 83) foram contabilizados em 30/06/2026 sob a mesma fonte 189902000001 - ACORDO SAMARCO - SAUDE no PortalTP, mantendo custeio e investimento aglutinados no mesmo código municipal."
+        },
+        {
+          "acao": "Verificar RAG 2025, RDQA 1Q e 2Q 2026, Balancetes 2026 e Decretos 2026 em busca de conciliação bancária por conta das despesas de 2026",
+          "resultado": "Balancetes de Jun/2026 e Ago/2026 trazem apenas totais consolidados da fonte 'ACORDO SAMARCO - SAÚDE' e execuções por ficha orçamentária; não há extrato bancário ou conciliação pública individualizada das contas BB 90.902-5 e 90.903-3 em 2026."
+        }
+      ]
+    }
+  ]
+}

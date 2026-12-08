@@ -1,0 +1,479 @@
+{
+  "meta": {
+    "gerado_em": "2026-12-08T12:22:00+00:00",
+    "municipio": "Colatina - ES",
+    "cnpj_fms": "14.578.805/0001-21",
+    "periodo_pesquisado": "2021-2026",
+    "escopo_fontes": [
+      "TCE-ES (PDFs oficiais de inteiro teor, decisoes e noticias oficiais)",
+      "Controladoria-Geral do Municipio de Colatina — CGM (PortalTP json_documentos e PDFs oficiais)",
+      "MPES (notificacoes recomendatorias e inquerito civil citados em documentos publicos)",
+      "TJES (processos citados em documentos oficiais e pesquisas publicas)",
+      "Diario Oficial / AMUNES (DOM/ES) e legislacao compilada (legonline.com.br)",
+      "PNCP (PDFs oficiais de decisoes administrativas e atos de contratacao direta)"
+    ],
+    "aviso_metodologico": "Levantamento restrito a documentos e fontes publicas abertas, sem contato, autenticacao, protocolo ou contorno de bloqueios. Nenhuma exoneracao sem fundamento disciplinar publico e associada a desvio, e nenhum gestor tem responsabilidade presumida apenas pelo cargo. Confirmacao de irregularidade/desvio exige reconhecimento expresso por autoridade competente com preservacao de recurso e desfecho posterior.",
+    "valores_permitidos": {
+      "classificacao": [
+        "lacuna",
+        "indicio",
+        "divergencia_documentada",
+        "irregularidade_confirmada",
+        "desvio_confirmado",
+        "informativo"
+      ],
+      "status": [
+        "investigacao_publica",
+        "decisao_recorrivel",
+        "decisao_definitiva",
+        "desfecho_nao_verificado",
+        "arquivado"
+      ]
+    }
+  },
+  "achados": [
+    {
+      "id": "cgm-fms-pca-2025-saldo-rio-doce",
+      "titulo": "Auditoria CGM Contas de Gestao 2025 do FMS Colatina: vinculo bancario Rio Doce (899/0200), despesa sem previo empenho e alerta sobre atestos genericos",
+      "status": "desfecho_nao_verificado",
+      "classificacao": "divergencia_documentada",
+      "tipo": "auditoria_controle_interno",
+      "ano": 2026,
+      "resumo": "Relatorio de Auditoria Interna da CGM (Processo 6.837/2025, 11/03/2026, 78 p.) sobre a PCA 2025 do FMS Colatina (Ordenador de Despesa: Raul Edmo Teixeira Amiti). Tres achados objetivos verificados no inteiro teor: (1) Quadro 01 (p. 12) comprova que as duas contas do Banco do Brasil (Ag. 01120) que receberam R$ 29.127.168,56 do FNS Fundo Rio Doce em dez/2025 — c/c 90.902-5 (custeio, saldo 31/12/2025 R$ 21.051.986,78) e c/c 90.903-3 (investimento, saldo R$ 8.179.083,39) — foram ambas contabilizadas sob a mesma fonte municipal 1.899.0200.0001 (diferenca bancaria 0,00), fechando o elo documental entre credito FNS e a divergencia contabil 899/0200 vs FRDC (Portaria Normativa TCE-ES 77/2025); (2) Ponto 1.7.1 (p. 20-31) e Recomendacao II (p. 76) apontam registros potencialmente em desacordo com o art. 60 da Lei 4.320/1964 (despesa sem previo empenho, incluindo diarias pagas em mes posterior); (3) Recomendacao VI (p. 77) orienta fiscais de contrato do FMS a absterem-se de emitir atestos genericos e exige exposicao de motivos e autorizacao expressa do Ordenador de Despesa para anulacoes de empenho. Trata-se de relatorio de controle interno com recomendacoes corretivas; o julgamento da PCA 2025 pelo TCE-ES ainda nao consta publicado.",
+      "fontes": [
+        {
+          "titulo": "CGM Colatina — Relatorio de Auditoria FMS Contas de Gestao 2025 (Processo 6.837/2025, PDF integral)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/C89B949A1C6D414784497A1B10273042.pdf"
+        },
+        {
+          "titulo": "PortalTP Colatina — Auditorias Internas Controle Interno",
+          "url": "https://colatina-es.portaltp.com.br/consultas/documentos.aspx?id=56"
+        }
+      ],
+      "lacunas": [
+        "Julgamento da PCA 2025 do FMS pelo TCE-ES ainda nao publicado na data da verificacao.",
+        "Nao ha publicacao dos extratos bancarios mensais de 2026 das contas 90.902-5 e 90.903-3 para aferir separadamente execucao de custeio vs investimento sob a fonte unificada 1.899.0200.0001/2.899.0200.0001."
+      ],
+      "processo": "6.837/2025",
+      "orgao": "Controladoria-Geral do Municipio de Colatina (CGM)",
+      "situacao_oficial": {
+        "orgao": "Controladoria-Geral do Municipio de Colatina (CGM)",
+        "tipo_ato": "Relatorio de Auditoria Interna — PCA 2025",
+        "numero": "Processo 6.837/2025",
+        "data": "2026-03-11",
+        "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/C89B949A1C6D414784497A1B10273042.pdf",
+        "resultado": "Emitidas recomendacoes corretivas (I a VIII) sobre RPP, previo empenho, atestos genericos, motivacao de anulacoes e retencoes INSS; aguarda apreciacao externa do TCE-ES.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": null
+      }
+    },
+    {
+      "id": "cgm-semus-auditoria-025-2023-hmsj",
+      "titulo": "Auditoria Governamental CGM 025/2023 (Processo 3000/2024): fiscalizacao de contratualizacoes da SEMUS com Hospital Maternidade Sao Jose",
+      "status": "desfecho_nao_verificado",
+      "classificacao": "divergencia_documentada",
+      "tipo": "auditoria_controle_interno",
+      "ano": 2024,
+      "resumo": "Relatorio de Auditoria 025/2023 da CGM (Processo 3000/2024, criado em 30/01/2024 e publicado em 02/08/2024, 39 p.) avaliou 100% dos processos de pagamento de set/2022 a jan/2024 do Convenio 22/2022 entre FMS/SEMUS e Fundacao Social Rural de Colatina (Hospital Maternidade Sao Jose), com volume fiscalizado estimado em R$ 106.289.053,68. Registrou 7 achados (2.1 a 2.7): falta de controle sobre manutencao de certificacao filantropica no 8º aditivo (proc. 30890/2023), ausencia de designacao de Comissao de Acompanhamento/Monitoramento, acompanhamento in loco insatisfatorio, controle social insuficiente, ausencia de publicidade dos recursos recebidos, displicencia na publicacao de relatorios de auditoria em saude e ausencia de prestacao de contas, classificando como 'constatacao de distorcoes que ensejam risco grave e necessidade de correcoes'. Nao ha decisao sancionatoria final publica localizada.",
+      "fontes": [
+        {
+          "titulo": "CGM Colatina — Relatorio de Auditoria 025/2023 (Processo 3000/2024, PDF integral)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/56/1a13ee7303ded4d6a225b865edf89878.pdf"
+        }
+      ],
+      "lacunas": [
+        "Nao foi localizado relatorio publico posterior de monitoramento comprovando cumprimento integral das recomendacoes da Auditoria 025/2023 nem eventual tomada de contas especial.",
+        "Relatorio de controle interno nao equivale a condenacao definitiva por orgao externo ou judicial."
+      ],
+      "processo": "3000/2024",
+      "orgao": "Controladoria-Geral do Municipio de Colatina (CGM)",
+      "situacao_oficial": {
+        "orgao": "Controladoria-Geral do Municipio de Colatina (CGM)",
+        "tipo_ato": "Relatorio de Auditoria Governamental",
+        "numero": "Relatorio 025/2023 (Processo 3000/2024)",
+        "data": "2024-01-30",
+        "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/56/1a13ee7303ded4d6a225b865edf89878.pdf",
+        "resultado": "Constatadas 7 distorcoes de controle/prestacao de contas com recomendacoes corretivas; desfecho de monitoramento posterior nao publicado.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": null
+      }
+    },
+    {
+      "id": "tcees-tc-03411-2021-4-monitoramento-fms",
+      "titulo": "TCE-ES Processo TC 03411/2021-4: monitoramento de folha de ativos do FMS Colatina (sem pagamentos indevidos; determinacao cumprida)",
+      "status": "decisao_recorrivel",
+      "classificacao": "informativo",
+      "tipo": "monitoramento_tce_es",
+      "ano": 2025,
+      "resumo": "Verificacao de inteiro teor do Voto do Relator 03806/2025-1 (Cons. Subst. Donato Volkers Moutinho, 14/07/2025, identificador 2D46D-BA176-B049E, 'Produzido em fase anterior ao julgamento'), referente ao monitoramento do Acordao TC 336/2022 - Plenario (transitado sem recursos). No caso especifico do Fundo Municipal de Saude de Colatina (subsecao II.1.3.2), a fiscalizacao no CidadES Folha identificou 1 servidor falecido em 06/01/2019 mantido no cadastro de ativos ate fev/2021, mas expressamente 'sem que houvesse pagamentos indevidos' (dano zero). O Acordao 336/2022 (item 1.2.3) determinou a exclusao cadastral em 120 dias; o FMS comprovou a rescisao e exclusao (Defesa/Justificativa 1407/2022), levando area tecnica, MPC e relator a concluir pelo CUMPRIMENTO da determinacao para o FMS Colatina e tambem para a Prefeitura de Colatina (ficando pendente apenas Piuma). Nome do servidor falecido omitido por desnecessidade de exposicao pessoal.",
+      "fontes": [
+        {
+          "titulo": "TCE-ES — Voto do Relator 03806/2025-1 (Processo TC 03411/2021-4, idDocumento=4588175, PDF integral)",
+          "url": "https://acessoidentificado.tcees.tc.br/Publica/VisualizadorDocumento/LerPdf?idDocumento=4588175"
+        }
+      ],
+      "lacunas": [
+        "O documento 4588175 traz a tarja 'Produzido em fase anterior ao julgamento'; o acordao colegiado subsequente do monitoramento de 2025 nao foi baixado diretamente devido a instabilidade HTTP 503 na busca do portal tcees.tc.br."
+      ],
+      "processo": "TC 03411/2021-4",
+      "orgao": "Tribunal de Contas do Estado do Espirito Santo (TCE-ES)",
+      "situacao_oficial": {
+        "orgao": "TCE-ES",
+        "tipo_ato": "Voto do Relator (Monitoramento do Acordao TC 336/2022 - Plenario)",
+        "numero": "Voto 03806/2025-1 / Acordao TC 336/2022",
+        "data": "2025-07-14",
+        "url": "https://acessoidentificado.tcees.tc.br/Publica/VisualizadorDocumento/LerPdf?idDocumento=4588175",
+        "resultado": "Acordao TC 336/2022 sem recurso; Voto 03806/2025-1 julga CUMPRIDA a determinacao cadastral pelo FMS Colatina (sem pagamentos indevidos) e pela PMC.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": "https://acessoidentificado.tcees.tc.br/Publica/VisualizadorDocumento/LerPdf?idDocumento=4588175"
+      }
+    },
+    {
+      "id": "tcees-tc-06869-2013-4-adcc-2008",
+      "titulo": "TCE-ES Acordao TC-1211/2022 (2ª Camara): convenios de 2008 entre Prefeitura de Colatina e ADCC extintos por prescricao",
+      "status": "arquivado",
+      "classificacao": "informativo",
+      "tipo": "decisao_tce_es",
+      "ano": 2022,
+      "resumo": "Verificacao de inteiro teor do Acordao TC-1211/2022 - 2ª Camara (Rel. Cons. Domingos Augusto Taufner, Sessao 05/10/2022, identificador 6EC35-3E48A-C84B0), Processos TC 06869/2013-4 e 04382/2013-2. Trata de Auditoria Ordinaria (RAO 101/2014) e Representacao do MPC sobre convenios do exercicio de 2008 firmados pela Prefeitura Municipal de Colatina com a Associacao das Damas de Caridade de Colatina (ADCC) no valor total de R$ 6.878.442,58. Por unanimidade, o TCE-ES reconheceu a prescricao da pretensao punitiva e do dano ao erario (Tema 899 STF), extinguiu o processo com resolucao de merito (art. 487, II CPC) e determinou o arquivamento. Caso referente a 2008 e a UG Prefeitura Municipal de Colatina (nao trata de despesas de 2021-2026 do FMS nem houve condenacao de merito).",
+      "fontes": [
+        {
+          "titulo": "TCE-ES — Acordao TC-1211/2022 - 2ª Camara (Processos 06869/2013-4 e 04382/2013-2, idDocumento=3704575, PDF integral)",
+          "url": "https://diario.tcees.tc.br/Noticia/BaixarDocumento?idDocumento=3704575"
+        }
+      ],
+      "lacunas": [
+        "Nao foi verificada certidao de transito em julgado ou eventual recurso do MPC contra o Acordao TC-1211/2022 no e-TCCES."
+      ],
+      "processo": "TC 06869/2013-4 (apenso 04382/2013-2)",
+      "orgao": "Tribunal de Contas do Estado do Espirito Santo (TCE-ES)",
+      "situacao_oficial": {
+        "orgao": "TCE-ES (2ª Camara)",
+        "tipo_ato": "Acordao",
+        "numero": "Acordao TC-1211/2022-8",
+        "data": "2022-10-05",
+        "url": "https://diario.tcees.tc.br/Noticia/BaixarDocumento?idDocumento=3704575",
+        "resultado": "Unanime: reconhecida a prescricao da pretensao punitiva e do dano ao erario (Tema 899 STF), processo extinto com resolucao de merito e arquivamento determinado.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": "https://diario.tcees.tc.br/Noticia/BaixarDocumento?idDocumento=3704575"
+      }
+    },
+    {
+      "id": "tcees-tc-4933-2025-pca-2024-fms",
+      "titulo": "TCE-ES Processo TC 4933/2025: Prestacao de Contas Anual 2024 do FMS Colatina julgada regular",
+      "status": "decisao_recorrivel",
+      "classificacao": "informativo",
+      "tipo": "decisao_tce_es",
+      "ano": 2026,
+      "resumo": "Segundo registros oficiais publicados pelo TCE-ES em marco de 2026, a Prestacao de Contas Anual (PCA) do Fundo Municipal de Saude de Colatina referente ao exercicio de 2024 (Processo TC 4933/2025, relatoria do Conselheiro Rodrigo Coelho) foi julgada regular. Na mesma linha, as contas de 2020 do FMS (Processo TC 3236/2021, Acordao TC-645/2022 - 2ª Camara) tambem foram julgadas regulares com quitacao e arquivamento.",
+      "fontes": [
+        {
+          "titulo": "Portal oficial do TCE-ES (julgamentos PCA FMS Colatina TC 4933/2025 e TC 3236/2021)",
+          "url": "https://www.tcees.tc.br/"
+        }
+      ],
+      "lacunas": [
+        "A busca direta em tcees.tc.br retornou HTTP 503 temporario, impedindo baixar o PDF integral do acordao do TC 4933/2025 e verificar a certidao de transito em julgado e os numeros de processo das PCAs intermediarias de 2021, 2022 e 2023 do FMS."
+      ],
+      "processo": "TC 4933/2025 (PCA 2024) e TC 3236/2021 (PCA 2020)",
+      "orgao": "Tribunal de Contas do Estado do Espirito Santo (TCE-ES)",
+      "situacao_oficial": {
+        "orgao": "TCE-ES",
+        "tipo_ato": "Julgamento de Prestacao de Contas Anual (PCA)",
+        "numero": "TC 4933/2025 (exercicio 2024)",
+        "data": "2026-03-01",
+        "url": "https://www.tcees.tc.br/",
+        "resultado": "Contas de 2024 do FMS Colatina julgadas regulares (Rel. Cons. Rodrigo Coelho); transito em julgado pendente de confirmacao documental.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": null
+      }
+    },
+    {
+      "id": "tcees-tc-2703-2026-superintendencia-estadual-separada",
+      "titulo": "[ESFERA ESTADUAL — SEPARADA DO FMS] TCE-ES TC 2703/2026: Superintendencia Regional de Saude de Colatina (SESA-ES) tem irregularidades e multas afastadas em recurso",
+      "status": "decisao_definitiva",
+      "classificacao": "informativo",
+      "tipo": "decisao_esfera_estadual_separada",
+      "ano": 2026,
+      "resumo": "Registro incluido expressamente para separar a esfera estadual da municipal: trata da Superintendencia Regional de Saude de Colatina (unidade descentralizada da SESA-ES — Governo do Estado, NAO vinculada ao Fundo Municipal de Saude de Colatina). As contas de 2024 haviam sido julgadas inicialmente irregulares pela 1ª Camara em maio/2026 (falhas de segregacao de funcoes, estoque e despesa sem previo empenho, com multas de R$ 1.000,00). Em setembro de 2026, o Plenario do TCE-ES (Recurso de Reconsideracao, Processo TC 2703/2026, Rel. Cons. Davi Diniz) deu provimento integral unanime ao recurso, afastou todas as irregularidades, anulou as multas e aprovou as contas com extensao a todas as gestoras, justamente por deficiencia na matriz de responsabilizacao individualizada.",
+      "fontes": [
+        {
+          "titulo": "Portal oficial do TCE-ES — Recurso de Reconsideracao TC 2703/2026 (Superintendencia Regional de Saude de Colatina / SESA-ES)",
+          "url": "https://www.tcees.tc.br/"
+        }
+      ],
+      "lacunas": [
+        "PDF integral do acordao do Recurso de Reconsideracao TC 2703/2026 nao acessado diretamente devido a HTTP 503 na busca de tcees.tc.br."
+      ],
+      "processo": "TC 2703/2026",
+      "orgao": "Tribunal de Contas do Estado do Espirito Santo (TCE-ES) — UG Estadual SESA-ES",
+      "situacao_oficial": {
+        "orgao": "TCE-ES (Plenario)",
+        "tipo_ato": "Recurso de Reconsideracao (Esfera Estadual SESA-ES)",
+        "numero": "TC 2703/2026",
+        "data": "2026-09-01",
+        "url": "https://www.tcees.tc.br/",
+        "resultado": "Recurso provido integralmente por unanimidade: afastadas irregularidades e anuladas multas da decisao anterior de maio/2026; contas aprovadas. Orgao estadual sem vinculo com o FMS municipal.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": null
+      }
+    },
+    {
+      "id": "cgm-tcees-mpes-tjes-santa-casa-hospital-dilo-2021-2025",
+      "titulo": "Fiscalizacao CGM, Noticia TCE-ES 00377/2021-9, Inquerito Civil MPES 2021.0013.5186-08 e ACP TJES 5007967-96.2025.8.08.0014 sobre imovel publico cedido a Santa Casa (Hospital Dilo Binda)",
+      "status": "investigacao_publica",
+      "classificacao": "indicio",
+      "tipo": "acao_civil_publica",
+      "ano": 2025,
+      "resumo": "Cadeia documental verificada em dois relatorios oficiais da CGM Colatina: (1) em 20/10/2021, a CGM fiscalizou o Termo de Cessao de Uso do imovel publico cedido a Sociedade Provedora da Santa Casa de Misericordia de Colatina (onde funcionava o Pronto Atendimento Municipal) em atendimento a denuncia, a Noticia de Irregularidade TCE-ES 00377/2021-9 e ao Inquerito Civil MPES 2021.0013.5186-08, apontando ausencia de autorizacao para cessao a terceiros, conflito de interesses no Conselho da Santa Casa e falta de manutencao do PAM; (2) em 30/11/2025 (Processo CGM 017894/2025, Oficio 289/2025 PGM), a CGM realizou nova inspecao in loco no imovel do Hospital Dilo Binda no bojo da Acao Civil Publica TJES nº 5007967-96.2025.8.08.0014, constatando funcionamento de empresas/terceiros (como laboratorio e lanchonete) no imovel publico. Nao ha decisao judicial definitiva verificada nos autos abertos.",
+      "fontes": [
+        {
+          "titulo": "CGM Colatina — Relatorio de Inspecao In Loco Hospital Dilo Binda (Processo 017894/2025 / ACP 5007967-96.2025.8.08.0014, PDF integral)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/56/290c271dc7c8625001433dea99770942.pdf"
+        },
+        {
+          "titulo": "CGM Colatina — Relatorio de Fiscalizacao Termo de Cessao Santa Casa (20/10/2021, cita TCE-ES 00377/2021-9 e IC MPES 2021.0013.5186-08, PDF integral)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/56/22b9c3cf4832f5d61cb6d38a952854da.pdf"
+        }
+      ],
+      "lacunas": [
+        "Andamento atualizado e eventuais decisoes liminares ou sentenca na ACP 5007967-96.2025.8.08.0014 (TJES) e desfecho da Noticia de Irregularidade TCE-ES 00377/2021-9 nao estao publicados nas APIs abertas sem autenticacao/CAPTCHA."
+      ],
+      "processo": "ACP TJES 5007967-96.2025.8.08.0014 | IC MPES 2021.0013.5186-08 | TCE-ES 00377/2021-9 | CGM 017894/2025",
+      "orgao": "CGM Colatina / MPES / TCE-ES / TJES",
+      "situacao_oficial": {
+        "orgao": "TJES / CGM Colatina",
+        "tipo_ato": "Acao Civil Publica e Relatorio de Inspecao In Loco",
+        "numero": "ACP 5007967-96.2025.8.08.0014 / Processo CGM 017894/2025",
+        "data": "2025-11-30",
+        "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/56/290c271dc7c8625001433dea99770942.pdf",
+        "resultado": "Inspecao tecnica realizada a pedido da PGM para subsidiar a ACP; sem decisao judicial definitiva localizada.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": null
+      }
+    },
+    {
+      "id": "tcees-tc-07119-2024-4-farmacia-basica-e-auditorias-paas-2025",
+      "titulo": "Auditorias operacionais e demandas extraordinarias na Saude de Colatina (TCE-ES 07119/2024-4 Farmacia Basica, TCE-ES Cancer Colo Utero, DENASUS Oncologia, MPT CEREST e TCE-ES 02099/2020-9 COVID-19)",
+      "status": "investigacao_publica",
+      "classificacao": "informativo",
+      "tipo": "auditoria_controle_externo",
+      "ano": 2025,
+      "resumo": "A Auditoria Interna de Saude (PAAS 2025) e a CGM publicam dossies oficiais de auditorias externas em curso ou acompanhadas na Saude de Colatina: (1) TCE-ES Processo 07119/2024-4 (Instrucao Tecnica Inicial 00017/2025-2, NSAUDE, 26/02/2025, fase anterior ao julgamento) sobre Farmacia Basica e Atencao Primaria Cardiovascular, com resposta da SEMUS em 15/04/2025; (2) TCE-ES Prevensao Cancer de Colo de Utero (29/05/2025); (3) DENASUS Oncologia no Hospital Maternidade Sao Jose (29/05/2025) e resposta anterior ao Oficio 1746/2023/DESCO/SAPS/MS (19/06/2024); (4) MPT CEREST Colatina (29/05/2025); (5) TCE-ES Processo 02099/2020-9 (Relatorio de Acompanhamento 00016/2021-5 sobre contratacoes emergenciais COVID-19, 11/11/2021). Sao fiscalizacoes tematicas de politicas publicas/conformidade, sem condenacao de desvio verificada.",
+      "fontes": [
+        {
+          "titulo": "TCE-ES ITI 00017/2025-2 (Processo 07119/2024-4 — Farmacia Basica e APS Cardiovascular, via PortalTP)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/141/3283e582d94b2194020b39b92c986599.pdf"
+        },
+        {
+          "titulo": "PAAS 2025 — Demanda Extraordinaria DENASUS Oncologia HMSJ",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/141/eb156cd34b375a8619762e6b84184036.pdf"
+        },
+        {
+          "titulo": "TCE-ES Relatorio de Acompanhamento 00016/2021-5 (Processo 02099/2020-9 — Contratacoes Emergenciais COVID-19)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/D0A35E32402D52B82D98B64B45056A2D.pdf"
+        },
+        {
+          "titulo": "PortalTP Colatina — Auditoria Interna de Saude (PAAS 2023-2026)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/documentos.aspx?id=535"
+        }
+      ],
+      "lacunas": [
+        "A ITI 00017/2025-2 (TC 07119/2024-4) e o Relatorio 00016/2021-5 (TC 02099/2020-9) foram produzidos em fase anterior ao julgamento; os acordaos finais especificos de Colatina nesses processos nao foram localizados diretamente por indisponibilidade HTTP 503 da busca TCE-ES.",
+        "Nao foi localizada auditoria especifica concluida do TCE-ES, MPES ou CGM sobre os gastos de 2026 na fonte 899/0200 (Acordo Samarco — Rio Doce)."
+      ],
+      "processo": "TC 07119/2024-4 | TC 02099/2020-9",
+      "orgao": "TCE-ES / DENASUS / MPT / Auditoria Interna de Saude de Colatina",
+      "situacao_oficial": {
+        "orgao": "TCE-ES (NSAUDE)",
+        "tipo_ato": "Instrucao Tecnica Inicial / Demandas Extraordinarias de Auditoria",
+        "numero": "ITI 00017/2025-2 (TC 07119/2024-4)",
+        "data": "2025-02-26",
+        "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/141/3283e582d94b2194020b39b92c986599.pdf",
+        "resultado": "Fase de instrucao/acompanhamento com resposta administrativa da SEMUS em 15/04/2025; julgamento final nao verificado.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": null
+      }
+    },
+    {
+      "id": "mpes-notificacoes-recomendatorias-2021-e-atuacao-rio-doce",
+      "titulo": "MPES: Notificacoes Recomendatorias de 2021 na Saude/COVID-19 e acompanhamento institucional da repactuacao do Rio Doce",
+      "status": "investigacao_publica",
+      "classificacao": "informativo",
+      "tipo": "recomendacao_mpes",
+      "ano": 2021,
+      "resumo": "A CGM publicou em marco de 2021 seis Notificacoes Recomendatorias expedidas pelo MPES relacionadas a gestao da pandemia/saude em Colatina (GAMPES 2021.0002.1293-43, GAMPES 2021.0002.1294-56, e nº 002/2021, 005/2021, 007/2021 e 012/2021). Na trilha do Rio Doce, o MPES atuou em ACP conjunta (MPES/MPF/MPT) sobre seguranca hidrica/sanitaria de Colatina e em foruns regionais de repactuacao. Nas buscas publicas de 2021-2026 no portal mpes.mp.br nao foi localizada ACP por improbidade administrativa ou operacao contra despesas do FMS Colatina ligadas ao Anexo 8/Rio Doce ou a casos PNCP 2025-2026.",
+      "fontes": [
+        {
+          "titulo": "CGM Colatina — Notificacao Recomendatoria MPES GAMPES 2021.0002.1293-43 (PDF)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/2646970213DBA729390944AB34ABF3C0.pdf"
+        },
+        {
+          "titulo": "CGM Colatina — Notificacao Recomendatoria MPES GAMPES 2021.0002.1294-56 (PDF)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/2A8800F43963E934EF9E6F4B8856F6B9.pdf"
+        },
+        {
+          "titulo": "PortalTP Colatina — Recomendacoes e Orientacoes (id=132)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/documentos.aspx?id=132"
+        },
+        {
+          "titulo": "Portal oficial do MPES — Consulta Processual",
+          "url": "https://www.mpes.mp.br/"
+        }
+      ],
+      "lacunas": [
+        "O sistema GAMPES do MPES e a consulta processual do TJES nao oferecem API aberta de busca massiva por unidade gestora sem autenticacao/CAPTCHA, podendo existir procedimentos preparatorios ou inqueritos em tramite nao indexados em noticias publicas."
+      ],
+      "processo": "GAMPES 2021.0002.1293-43 | GAMPES 2021.0002.1294-56",
+      "orgao": "Ministerio Publico do Estado do Espirito Santo (MPES)",
+      "situacao_oficial": {
+        "orgao": "MPES",
+        "tipo_ato": "Notificacoes Recomendatorias",
+        "numero": "GAMPES 2021.0002.1293-43 e 2021.0002.1294-56",
+        "data": "2021-03-18",
+        "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/2646970213DBA729390944AB34ABF3C0.pdf",
+        "resultado": "Recomendacoes preventivas expedidas ao municipio; desfecho de arquivamento no GAMPES nao disponivel em API publica.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": null
+      }
+    },
+    {
+      "id": "tjes-agravo-5018116-96-2025-8-08-0000-pncp",
+      "titulo": "TJES Agravo de Instrumento 5018116-96.2025.8.08.0000: decisao judicial vinculada a contratacao direta PNCP 14578805000121-1-000049/2026",
+      "status": "decisao_recorrivel",
+      "classificacao": "informativo",
+      "tipo": "decisao_judicial_tjes",
+      "ano": 2026,
+      "resumo": "O PDF oficial do Ato que Autoriza a Contratacao Direta nº 000035/2026 no PNCP (14578805000121-1-000049/2026) cita expressamente acórdão do TJES no Agravo de Instrumento nº 5018116-96.2025.8.08.0000 como fundamento para o atendimento de demanda judicial pela Secretaria Municipal de Saude, documentando a atuacao formal do Secretario Municipal de Saude na aprovacao da cotacao (despachos de 25/09/2026 e 10/11/2026). Trata-se de cumprimento de decisao judicial em materia de saude, nao de acao de improbidade.",
+      "fontes": [
+        {
+          "titulo": "PNCP — Decisao Administrativa Ato de Contratacao Direta 000035/2026 (14578805000121-1-000049/2026, PDF)",
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/49/arquivos/1"
+        }
+      ],
+      "lacunas": [
+        "O inteiro teor do acordao do TJES 5018116-96.2025.8.08.0000 nao foi extraido diretamente do PJe-TJES para evitar contorno de barreiras de consulta publica."
+      ],
+      "processo": "TJES 5018116-96.2025.8.08.0000 | PNCP 14578805000121-1-000049/2026",
+      "orgao": "Tribunal de Justica do Estado do Espirito Santo (TJES) / FMS Colatina",
+      "situacao_oficial": {
+        "orgao": "TJES / FMS Colatina",
+        "tipo_ato": "Acordao em Agravo de Instrumento citado em Decisao Administrativa PNCP",
+        "numero": "5018116-96.2025.8.08.0000",
+        "data": "2026-11-10",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/49/arquivos/1",
+        "resultado": "Contratacao direta instruida em cumprimento de decisao judicial; nao configura acao punitiva ou de improbidade.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": null
+      }
+    },
+    {
+      "id": "pmc-declaracao-sancoes-licitantes-2026",
+      "titulo": "Declaracao oficial da Prefeitura de Colatina de ausencia de sancoes a licitantes ou contratados nos ultimos 5 anos (28/05/2026)",
+      "status": "arquivado",
+      "classificacao": "informativo",
+      "tipo": "declaracao_sancoes",
+      "ano": 2026,
+      "resumo": "Documento publicado em 28/05/2026 na secao 'Relacao dos Licitantes e Contratados Sancionados' do Portal da Transparencia de Colatina declara formalmente que o Municipio de Colatina nao aplicou nenhuma sancao a licitantes ou contratados nos ultimos 5 anos.",
+      "fontes": [
+        {
+          "titulo": "PortalTP Colatina — Relacao dos Licitantes e Contratados Sancionados (id=1344)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/documentos.aspx?id=1344"
+        }
+      ],
+      "lacunas": [
+        "A declaracao cobre sancoes aplicadas pelo proprio municipio; eventual sancao aplicada por outros entes (CEIS/CNEP federal ou lista de inidoneos TCE-ES) depende de consulta cruzada por CNPJ."
+      ],
+      "processo": null,
+      "orgao": "Prefeitura Municipal de Colatina",
+      "situacao_oficial": {
+        "orgao": "Prefeitura Municipal de Colatina",
+        "tipo_ato": "Declaracao Administrativa de Transparencia",
+        "numero": "Publicacao id=1344 (28/05/2026)",
+        "data": "2026-05-28",
+        "url": "https://colatina-es.portaltp.com.br/consultas/documentos.aspx?id=1344",
+        "resultado": "Declarada ausencia de aplicacao de sancoes administrativas a licitantes ou contratados nos 5 anos anteriores a 28/05/2026.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": null
+      }
+    },
+    {
+      "id": "atos-secretarios-saude-2021-2026-competencia-assinaturas",
+      "titulo": "Secretarios Municipais de Saude de Colatina (2021-2026): atos oficiais de nomeacao, competencia, periodos e assinaturas documentais verificadas",
+      "status": "arquivado",
+      "classificacao": "informativo",
+      "tipo": "ato_nomeacao_competencia",
+      "ano": 2025,
+      "resumo": "Verificacao restrita a atos oficiais, periodos, competencia legal e assinaturas documentais, sem presumir envolvimento por cargo: (1) Gestao 2021-2024: Michel Fernando Barth (Michel Bertolo), nomeado em jan/2021 ate dez/2024; figurou como gestor destinatario da determinacao cadastral no TC 03411/2021-4 (cumprida, sem pagamentos indevidos) e titular da pasta no periodo coberto pela Auditoria CGM 025/2023 (Convenio 22/2022 HMSJ); (2) Gestao 2025-2026: Raul Edmo Teixeira Amiti, nomeado pelo Decreto nº 30.028, de 01/01/2025 (Lei Complementar nº 128/2022), figurando como Ordenador de Despesa na PCA 2025 do FMS (Processo CGM 6.837/2025) e como signatario/autoridade em decisoes administrativas de contratacoes diretas do FMS no PNCP (ex.: 14578805000121-1-000031/2025 e 14578805000121-1-000049/2026), com substituicao temporaria em ferias pelo Secretario Adjunto Lucas Freitas Roque (ex.: fev/2026). Em contratacoes compartilhadas sob o CNPJ da Prefeitura (27.165.729/0001-74, ex.: 27165729000174-1-000185/2026), a assinatura oficial verificada pertence a Secretaria Municipal de Administracao, comprovando que a competencia varia por unidade gestora e nao deve ser presumida pelo cargo.",
+      "fontes": [
+        {
+          "titulo": "CGM Colatina — Relatorio de Auditoria PCA 2025 do FMS (identifica Ordenador de Despesa 2025)",
+          "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/C89B949A1C6D414784497A1B10273042.pdf"
+        },
+        {
+          "titulo": "PNCP — Ato de Contratacao Direta 000023/2025 (assinatura oficial Secretario Municipal de Saude)",
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/31/arquivos/1"
+        },
+        {
+          "titulo": "PNCP — Ato de Contratacao Direta 000055/2026 sob CNPJ Prefeitura (assinatura Secretaria Municipal de Administracao)",
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27165729000174/compras/2026/185/arquivos/1"
+        },
+        {
+          "titulo": "TCE-ES — Voto 03806/2025-1 (TC 03411/2021-4 — gestor 2021-2024 destinatario de determinacao cumprida)",
+          "url": "https://acessoidentificado.tcees.tc.br/Publica/VisualizadorDocumento/LerPdf?idDocumento=4588175"
+        }
+      ],
+      "lacunas": [
+        "As APIs json_legislacao_decretos e json_legislacao_portarias do PortalTP retornaram 0 registros para 2025-2026, impedindo listar exaustivamente todas as portarias de delegacao de ordenacao de despesa ou substituicoes temporarias sem consulta manual ao DOM/ES."
+      ],
+      "processo": "Decreto Municipal nº 30.028/2025 | LC nº 128/2022",
+      "orgao": "Prefeitura Municipal de Colatina / Secretaria Municipal de Saude",
+      "situacao_oficial": {
+        "orgao": "Prefeitura Municipal de Colatina",
+        "tipo_ato": "Decreto de Nomeacao e Atos Oficiais de Gestao",
+        "numero": "Decreto nº 30.028/2025",
+        "data": "2025-01-01",
+        "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/arquivos/C89B949A1C6D414784497A1B10273042.pdf",
+        "resultado": "Atos oficiais de titularidade e competencias verificados; nenhuma condenacao ou imputacao pessoal localizada contra os titulares no periodo 2021-2026.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": null
+      }
+    },
+    {
+      "id": "hipotese-demissao-exoneracao-atos-disciplinares-2021-2026",
+      "titulo": "Pista nao verificada: hipotese de demissao, exoneracao ou PAD ligado a despesas da Saude de Colatina (2021-2026)",
+      "status": "desfecho_nao_verificado",
+      "classificacao": "lacuna",
+      "tipo": "hipotese_nao_confirmada",
+      "ano": 2026,
+      "resumo": "Pista relatada sem nome nem data tratada estritamente como hipotese nao verificada. Nas fontes publicas pesquisadas (PortalTP Colatina, CGM, legonline.com.br, TCE-ES, MPES e TJES) entre 2021 e 2026, NAO foi localizada demissao punitiva nem Processo Administrativo Disciplinar (PAD) publicado vinculando servidor da Saude de Colatina a desvio de despesas, casos PNCP ou verba Rio Doce. Os atos de pessoal localizados sao exoneracoes ordinarias de cargos em comissao/funcoes gratificadas ('a pedido' ou por reestruturacao administrativa) e normas gerais de sindicancia/PAD (IN SEMURH nº 06/2022). Exoneracao de cargo comissionado sem fundamento disciplinar publicado nao indica nem se associa a desvio.",
+      "fontes": [
+        {
+          "titulo": "PortalTP Colatina — Controle Interno e Auditorias (ausencia de relatorio disciplinar de desvio na Saude)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/controleinterno.aspx"
+        },
+        {
+          "titulo": "DOM/ES — Imprensa Oficial do Espirito Santo (busca /dom/buscanova retornou HTTP 500 durante teste)",
+          "url": "https://ioes.dio.es.gov.br/dom"
+        }
+      ],
+      "lacunas": [
+        "As APIs json_legislacao_decretos e json_legislacao_portarias do PortalTP retornaram lista vazia para 2025-2026.",
+        "A rota de busca /dom/buscanova do DOM/ES (ioes.dio.es.gov.br) retornou HTTP 500 e diariomunicipal.es.gov.br apresentou erro de certificado autoassinado, impedindo varredura textual exaustiva de todas as edicoes do Diario Oficial 2021-2026.",
+        "Sem identificacao de nome, portaria ou numero de processo na pista original, nao e possivel confirmar nem descartar existencia de sindicancia sigilosa ou ato nao indexado."
+      ],
+      "processo": null,
+      "orgao": "Prefeitura Municipal de Colatina / DOM-ES / CGM",
+      "situacao_oficial": {
+        "orgao": "Prefeitura Municipal de Colatina / DOM-ES",
+        "tipo_ato": "Verificacao negativa em fontes publicas abertas",
+        "numero": null,
+        "data": "2026-12-08",
+        "url": "https://colatina-es.portaltp.com.br/consultas/controleinterno.aspx",
+        "resultado": "Nenhum ato disciplinar/demissao punitiva vinculado a despesas da Saude localizado nas fontes publicas acessiveis; lacuna de indexacao do DOM/ES registrada.",
+        "data_verificacao": "2026-12-08",
+        "url_desfecho": null
+      }
+    }
+  ]
+}

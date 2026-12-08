@@ -1,0 +1,103 @@
+NOTA DE ENCAMINHAMENTO
+
+Como foi feita a apuração da despesa da Saúde de Colatina e o que os textos ao Ministério Público significam
+
+Colatina/ES, 8 de dezembro de 2026
+
+Excelentíssimo Senhor Vereador,
+
+Este material reúne o resultado de um levantamento independente sobre a despesa pública da Saúde do Município de Colatina, com ênfase nos recursos do Fundo Rio Doce / Acordo Samarco. Junto vão textos prontos para representação ao Ministério Público do Estado do Espírito Santo. Antes de protocolar qualquer peça, é necessário entender como o trabalho foi feito, o que ele demonstra e o que ele, de propósito, não afirma.
+
+1. O que este trabalho é — e o que não é
+
+Não é denúncia anônima, não é relatório de auditoria da Controladoria e não é decisão de órgão de controle. É um dossiê de fontes públicas: cada número, empenho, contrato e trecho de norma tem endereço na internet ou no Portal da Transparência, para quem quiser conferir.
+
+Não se pediu documento a órgão nenhum. Não houve protocolo, ofício, login, senha, nem contorno de CAPTCHA. O que não estava aberto permaneceu lacuna e foi escrito como lacuna.
+
+A inteligência artificial foi usada como ferramenta de leitura, cruzamento e redação, em processamento local. As bases baixadas dos portais públicos não foram enviadas a serviços externos de IA. A máquina não “descobriu desvio”. Ela leu o que os portais já publicam, amarrrou registros que um leitor humano levaria semanas para juntar e redigiu o pedido de apuração com os limites dessa prova.
+
+Por isso nenhum texto afirma roubo, fraude ou desvio. O Ministério Público é quem pode requisitar o que o Portal não mostra — extrato bancário, nota fiscal integral, ateste, escala, medição de obra — e decidir.
+
+2. Como o rastreio foi feito
+
+O caminho seguido é o mesmo da execução da despesa pública, de trás para frente e de frente para trás:
+
+Primeiro, o dinheiro que entra. No Fundo Nacional de Saúde (Consulta Detalhada, API pública), pelo CNPJ do Fundo Municipal de Saúde (14.578.805/0001-21) e pelo código IBGE de Colatina, foram lidas as ordens do Fundo Rio Doce: oito ações, R$ 42.746.582,83, em duas contas do Banco do Brasil — 90.902-5 (manutenção/custeio) e 90.903-3 (estruturação/investimento). As portarias GM/MS 8.118/2025 e 11.542/2026 e o Plano de Ação homologado pelo CET (Resolução nº 62/2025) fecham, na casa dos centavos, esse mesmo volume. O teto divulgado pelo Estado para Colatina (cerca de R$ 93,1 milhões) é outra camada: previsto, ainda não creditado por inteiro. Essas camadas não se somam.
+
+Depois, o dinheiro que sai. No TCE-ES (CidadES) e no Portal da Transparência de Colatina foram lidos empenhos, liquidações e pagamentos da Saúde em 2025 e 2026. A fonte municipal 189902000001 / 289902000001 (“Acordo Samarco — Saúde”) e o marcador do Tribunal 899/0200 identificam a fatia rastreada: até outubro de 2026, R$ 12.309.005,18 pagos nesse marcador. Vinte empenhos do Fundo Municipal nessa fonte foram conferidos um a um. Em 8 de dezembro de 2026 a API municipal não mostrava empenho novo dessa fonte em novembro nem em dezembro.
+
+Em seguida, o contrato e a nota. O Portal da Transparência e o PNCP (portal nacional de contratações) foram cruzados por CNPJ, processo, dispensa e número de contrato. Onde o PDF do contrato ou da decisão administrativa estava publicado, o texto foi lido. Onde a tela da liquidação traz número e chave da nota, isso foi registrado como identificação. Identificação não é o documento. Sem PDF ou DANFSe, o pedido ao Ministério Público é que requisite o inteiro teor.
+
+Por último, o confronto com o Plano. O Plano Municipal prevê eixos (atenção, vigilância, infraestrutura). O Relatório Detalhado do Quadrimestre da própria Secretaria marca o que foi executado e o que não foi. Os decretos municipais de superávit e remanejamento (32.657/2026 e 32.739/2026) mostram como o saldo de 2025 virou dotação de 2026. A orientação do TCE-ES sobre o complemento FRDC e a Resolução CET nº 74/2026 (remanejamento e vedação de troca custeio–investimento nos recursos de 2025) são o parâmetro normativo, não a conclusão de irregularidade.
+
+O elo que o Portal não fecha — o extrato que liga cada ordem do Fundo Nacional de Saúde a cada empenho — ficou explícito em todos os textos. Sem esse elo, não se soma “valor desviado”. A regra usada foi: só se contabiliza aplicação fora da finalidade se houver, ao mesmo tempo, vínculo financeiro à conta, gasto efetivo, incompatibilidade material do objeto e regra vigente na data. Faltando um desses quatro, o total documentado fora da finalidade permanece R$ 0,00.
+
+3. O que os documentos públicos mostram, em síntese
+
+Na prestação de contas de 2025, as duas contas do Fundo Rio Doce (custeio e investimento) foram conciliadas na mesma fonte municipal 1.899.0200.0001, com cerca de R$ 21,05 milhões e R$ 8,18 milhões em 31 de dezembro de 2025.
+
+Em 2026, o superávit dessa fonte abriu, entre outras linhas, R$ 9,52 milhões em locação e serviços. Cerca de R$ 8 milhões saíram no Contrato de Programa 037/2026 com o CIM Noroeste. No conjunto pago sob 899/0200, cerca de 92% foram ao mesmo consórcio.
+
+No Relatório Detalhado do 2º quadrimestre de 2026, o Município registrou como não executados a UBS Maria Ortiz, o mobiliário dessa unidade, a fibra óptica, os computadores e os tablets/linhas dos agentes. Locação de veículos, consultas especializadas e médicos via consórcio aparecem como executados ou em execução.
+
+Isso não prova que o investimento tenha sido “levado”. Prova que o Plano de infraestrutura não aparece executado na prestação de contas do período, enquanto o custeio (consórcio, frota, combustível) aparece. Cabe ao Ministério Público cruzar extrato, empenho e medição.
+
+Houve também apontamentos da própria Controladoria Municipal (SAMU, combustível de 2025 anterior ao empenho, Casa do Homem, Hospital Maternidade São José) e um caso já em juízo (Hospital Dilo Binda), para o qual o texto não pede ação nova: pede juntada na ACP que já existe.
+
+Alguns caminhos começaram como suspeita e não se sustentaram no documento público (frota Vitória Prime com placas conferidas; unidade móvel Belabru com contrato assinado; agrupamento de compras diretas; mobiliário com notas no almoxarifado). Esses quatro ficaram como arquivo, com o aviso “não protocolar”. Enviar ao Ministério Público um pedido que a apuração já rejeitou induz o órgão a trabalhar sobre fato que o próprio dossiê desmentiu.
+
+4. Como a inteligência artificial entrou — e onde parou
+
+A IA leu APIs e PDFs públicos, cruzou CNPJ, empenho, liquidação, pagamento e contrato, reconcilhou diferenças de centavos (retenção de IRRF, estorno), redigiu as representações no molde de peça (fatos, fundamentação, pedidos, o que a peça não afirma, fontes) e organizou a página local de dossiês.
+
+A IA não protocolou nada, não falou com órgão, não inventou nota fiscal, não preencheu lacuna com estimativa e não classificou ninguém como autor de crime. Captcha de portal de nota (Barueri) não foi contornado; as duas NFS-e do empenho 0000812/2026 só entraram no dossiê quando o inteiro teor foi obtido por outro meio lícito e aberto, e conferido com a tela do Portal.
+
+Tudo o que está nos textos pode ser reaberto no Portal da Transparência, no PNCP, no FNS, no CidadES, nos PDFs da Controladoria e no site do CET. Se um link cair, o número do empenho, da portaria ou do contrato permanece.
+
+5. Como usar o pacote
+
+Há duas espécies de texto.
+
+Apto a envio: há documento oficial ou divergência pública bastante para pedir apuração, com o limite da prova no próprio texto e pedido de retorno do protocolo. São essas as peças que podem ir ao Ministério Público.
+
+Não protocolar: a revisão não sustentou o pedido, ou o que resta é lacuna de transparência. Ficam no dossiê para mostrar que o caminho foi examinado e rejeitado.
+
+O Hospital Dilo Binda é apto a envio, porém como encaminhamento à ACP nº 5007967-96.2025.8.08.0014. Não se pede nova ação.
+
+Cada ficha traz o texto, os anexos, as páginas indicadas e as normas citadas. O pedido de cada representação é a instauração do procedimento cabível, a requisição do que o Portal não publica e a comunicação do protocolo. Os valores citados são totais pagos ou empenhados, não estimativa de dano.
+
+6. Peças aptas a envio (não somar os valores entre si)
+
+- SAMU — atestes de execução (apontamento da Controladoria; dez pagamentos de R$ 139.460,37)
+- Combustível 2025 — Prime, despesa anterior ao empenho (processo 3.078/2025)
+- Destinação do Plano — Fundo Rio Doce versus Eixo 3 não executado e superávit em serviços/locação
+- Combustível 0854, 2890 e 3847/2026 — Prime, fonte Samarco, notas identificadas sem PDF
+- Combustível 0000812/2026 — Prime, fonte Samarco, com as duas NFS-e conferidas
+- Casa do Homem — ocupação anterior ao empenho (13.205/2025)
+- Classificação das contas do Fundo Rio Doce (FRDC versus fonte 899/0200)
+- Mapdata — licenças AutoCAD no empenho 0001325/2026
+- CIM Noroeste — Contrato de Programa 037/2026 (R$ 8 milhões)
+- CIM Noroeste — empenho 0000872/2026, anterior aos contratos de 2026
+- CIM Noroeste — Contrato de Programa 027/2026 (PAM)
+- RMV — indenização de ambulâncias, empenho 0002567/2026
+- RMV — locação, Contrato 012/2025, empenho 0002123/2026
+- Hospital Maternidade São José — Auditoria 025/2023, prestação de contas
+- Hospital Dilo Binda — encaminhamento à ACP já existente
+
+Arquivo, não protocolar: Vitória Prime (Contrato 043/2026), Belabru (Contrato 056/2026), agrupamento de contratações diretas, mobiliário 2021–2024.
+
+7. O que se pede ao vereador
+
+Que leia esta nota antes das representações.
+
+Que protocolize no Ministério Público somente os textos marcados como aptos a envio, cada um no seu objeto, sem fundir valores nem transformar saldo em conta em dano.
+
+Que não protocolize os quatro textos de arquivo.
+
+Que, se usar o mandato para ofício ou indicação, mantenha a mesma reserva: pedir apuração e documentos, não imputar desvio.
+
+Que solicite ao Ministério Público o número de protocolo e a comunicação dos encaminhamentos, como cada peça já pede.
+
+O dossiê cabe na fiscalização municipal. A conclusão sobre irregularidade, dano e responsabilidade cabe ao órgão que pode exigir o que o Portal ainda não mostra.
+
+Nestes termos, segue o material para exame e, se assim entender, para encaminhamento ao Ministério Público.

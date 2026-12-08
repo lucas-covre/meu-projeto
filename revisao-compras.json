@@ -1,0 +1,2430 @@
+{
+  "meta": {
+    "gerado_em": "2026-12-08T12:44:02Z",
+    "tarefa": "Próxima conferência — 15 IDs diretas-grupo-* e diretas-par-*",
+    "prioridade": "diretas-par-33a31779dc3d (Brunettis 000001/2025 vs 000024/2024)",
+    "restricoes": "Somente fontes públicas; sem contato/autenticação; não altera UI nem achados-base",
+    "cobertura_ids": [
+      "diretas-grupo-942163c550e8",
+      "diretas-grupo-072c44652d01",
+      "diretas-grupo-77ca65d04329",
+      "diretas-grupo-4750f968db37",
+      "diretas-grupo-940da24813f8",
+      "diretas-grupo-b3fd5c7308a2",
+      "diretas-grupo-37e91d444495",
+      "diretas-grupo-1a839bc6fb7b",
+      "diretas-grupo-5123bd7c3cea",
+      "diretas-grupo-3113807b728f",
+      "diretas-par-efdd80ed8852",
+      "diretas-par-7c944851ed99",
+      "diretas-par-89d9ea6f6326",
+      "diretas-par-0982a3bc7b3f",
+      "diretas-par-33a31779dc3d"
+    ],
+    "n_casos": 15,
+    "atualizado_em": "2026-12-08T12:47:39Z",
+    "resposta_msg_7b0a04b45f36": "Excluídos PNCP 2025/9 e 2025/18 como prova da dupla 003187/027823; busca por identificador exato no título do arquivo; auditoria de mismatch nos atos FMS dos 15 casos."
+  },
+  "casos": [
+    {
+      "id": "diretas-grupo-942163c550e8",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "DROGARIA EXODOS LTDA",
+        "atos_localizados": [
+          {
+            "dispensa": "000019/2026",
+            "processo": "007377/2026",
+            "ug": "PREFEITURA MUNICIPAL DE COLATINA",
+            "objeto": "A presente contratacao, por meio de dispensa de licitacao,  tem por objetivo a realizacao de recarga e manutencao de extintores de incendio instalados no Centro de Ciencias Joao Vitor Oliveira Balestrassi, R. Jose Jacinto de Assis, s/n   Esplanada Colatina   ES   CEP 29702-650, garantindo que os equipamentos estejam em condicoes adequadas de funcionamento para utilizacao em situacoes de emergencia .",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 1230.0,
+            "abertura": "2026-03-17T00:00:00",
+            "homologacao": "2026-04-17T00:00:00",
+            "ano_mes_portaltp": "2026-04",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=04"
+          },
+          {
+            "dispensa": "000017/2026",
+            "processo": "022504/2026",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "AQUISICAO DE MEDICAMENTOS PARA ATENDIMENTO DE DEMANDA JUDICIAL",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 18241.68,
+            "abertura": "2026-07-28T00:00:00",
+            "homologacao": "2026-08-18T00:00:00",
+            "ano_mes_portaltp": "2026-08",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=08"
+          },
+          {
+            "dispensa": "000002/2026",
+            "processo": "000765/2026",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "AQUISICAO DE MEDICAMENTO PARA DEMANDA JUDICIAL",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso III",
+            "valor_homologado": 13386.2,
+            "abertura": "2026-02-05T00:00:00",
+            "homologacao": "2026-03-10T00:00:00",
+            "ano_mes_portaltp": "2026-03",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=03"
+          },
+          {
+            "dispensa": "000002/2026",
+            "processo": "017572/2026",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao de 02 (dois) inscricoes, por meio de inexigibilidade de licitacao, se enquadrando no Art. 74 inciso III, f da Lei Federal no 14.133/2021 para participacao do Secretario Municipal de Saude, os Secretarios Adjunto Municipal de Saude e servidor da Secretaria Municipal de Saude, que participarao do XXXIX Congresso CONASEMS,  que acontecera nos dias 12 a 15 de julho de 2026, no Municipio de Porto Alegre, capital do Rio Grande do Sul.",
+            "base_legal": "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Inciso IIIf",
+            "valor_homologado": 800.0,
+            "abertura": "2026-06-18T00:00:00",
+            "homologacao": null,
+            "fornecedor_cruzamentos": "CONSELHO NACIONAL DE SECRETARIAS MUNICIPAIS DE SAUDE",
+            "cnpj_cruzamentos": "33484825000188",
+            "pncp_controle_cruzamentos": "14578805000121-1-000012/2026",
+            "aviso": "fornecedor/PNCP de cruzamentos pode estar com score incorreto; validar por título de arquivo/processo"
+          }
+        ],
+        "bases_legais": [
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso III",
+          "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Inciso IIIf"
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Grupo DROGARIA EXODOS LTDA: 4 ato(s) localizado(s) em fontes públicas. Concentração de fornecedor em diretas é indício de triagem, não prova de fracionamento; exige soma por exercício/UG/natureza só para Art. 75 I/II e leitura de PDFs restantes. Sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PortalTP dispensas (API pública)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        },
+        {
+          "titulo": "PortalTP / PNCP (url da evidência)",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/33",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "PDFs de todos os atos do grupo não foram integralmente lidos nesta entrega (exceto os do mapa PNCP corrigido quando aplicável).",
+        "PortalTP dispensas não publica CNPJ/fornecedor; PNCP resultados são necessários para fornecedor real."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000024/2026', '000019/2026', '000017/2026', '000002/2026']; atos FMS/outros localizados: 4."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-072c44652d01",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "FENIXMED COMERCIAL LTDA",
+        "atos_localizados": [
+          {
+            "dispensa": "000036/2026",
+            "processo": "019151/2026",
+            "ug": "PREFEITURA MUNICIPAL DE COLATINA",
+            "objeto": "Contratacao emergencial de empresa especializada para manutencao corretiva no aparelho de ar condicionado central da sede da Prefeitura Municipal de Colatina/ES.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso VIII",
+            "valor_homologado": 113150.0,
+            "abertura": "2026-06-26T00:00:00",
+            "homologacao": "2026-07-14T00:00:00",
+            "ano_mes_portaltp": "2026-07",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=07"
+          },
+          {
+            "dispensa": "000023/2026",
+            "processo": "012416/2026",
+            "ug": "PREFEITURA MUNICIPAL DE COLATINA",
+            "objeto": "O presente termo tem como objeto a contratacao de empresa especializada para inspecao e elaboracao de ART (Anotacao de Responsabilidade Tecnica), laudo de inspecao do sistema de iluminacao de emergencia, bem como, instalacao de placas e luminarias de saida de emergencia e manutencao e recarga dos extintores de incendio, visando a regularizacao exigida pelo Relatorio de Vistoria do Corpo de Bombeiros, referente ao Estadio Municipal Justiniano de Mello e Silva, conhecido como Estadio da ADEMC. A a",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 2070.0,
+            "abertura": "2026-05-07T00:00:00",
+            "homologacao": "2026-05-22T00:00:00",
+            "ano_mes_portaltp": "2026-05",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=05"
+          },
+          {
+            "dispensa": "000006/2026",
+            "processo": "003014/2026",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Objeto: Aquisicao de equipamentos para utilizacao no Programa Ovitrampas da Vigilancia Ambiental.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 1160.0,
+            "abertura": "2026-03-05T00:00:00",
+            "homologacao": "2026-04-16T00:00:00",
+            "ano_mes_portaltp": "2026-04",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=04"
+          },
+          {
+            "dispensa": "000003/2026",
+            "processo": "003623/2026",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao de materiais para utilizacao no Pronto Atendimento Municipal.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 18956.56,
+            "abertura": "2026-02-12T00:00:00",
+            "homologacao": "2026-04-07T00:00:00",
+            "ano_mes_portaltp": "2026-04",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=04"
+          }
+        ],
+        "bases_legais": [
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso VIII"
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Grupo FENIXMED COMERCIAL LTDA: atos localizados no PortalTP com fundamentos mistos ['Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II', 'Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso VIII']. Hipóteses autônomas (VIII emergência/judicial; XI consórcio) afastam soma automática ao teto do Art. 75 II. Sem decisão competente; permanece indício de concentração a monitorar, sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PortalTP dispensas (API pública)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        },
+        {
+          "titulo": "PortalTP / PNCP (url da evidência)",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/46",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "PDFs de todos os atos do grupo não foram integralmente lidos nesta entrega (exceto os do mapa PNCP corrigido quando aplicável).",
+        "PortalTP dispensas não publica CNPJ/fornecedor; PNCP resultados são necessários para fornecedor real."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000036/2026', '000023/2026', '000006/2026', '000003/2026']; atos FMS/outros localizados: 4."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-77ca65d04329",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "BRUNETTIS FARMAS LTDA ME",
+        "atos_localizados": [
+          {
+            "dispensa": "000022/2025",
+            "processo": "022271/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao por dispensa de licitacao de medicamentos para atendimento das demandas da Unidade de Vigilancia de Zoonoses   UVZ do Municipio de Colatina/ES.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 2574.0,
+            "abertura": "2025-10-20T00:00:00",
+            "homologacao": "2025-12-01T00:00:00",
+            "ano_mes_portaltp": "2025-12",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=12",
+            "pncp_correto": {
+              "ano": 2025,
+              "seq": 30,
+              "controle": "14578805000121-1-000030/2025",
+              "arquivo_titulo": "decisao_processo_022271_2025",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/30/arquivos/1",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/30"
+            },
+            "pncp_homolog": {
+              "itens": [
+                {
+                  "descricao": "ITRACONAZOL 100 MG",
+                  "quantidade": 2800.0,
+                  "valor_estimado": 29176.0,
+                  "valor_homologado": 2128.0,
+                  "fornecedor": "DIMEVA DISTRIBUIDORA E IMPORTADORA LTDA",
+                  "cnpj": "76386283000113"
+                },
+                {
+                  "descricao": "IODETO DE POTASSIO 5MG",
+                  "quantidade": 80.0,
+                  "valor_estimado": 28.8,
+                  "valor_homologado": null,
+                  "fornecedor": null,
+                  "cnpj": null
+                },
+                {
+                  "descricao": "ACEPROMAZINA 10MG/ML",
+                  "quantidade": 1.0,
+                  "valor_estimado": 47.6,
+                  "valor_homologado": 101.0,
+                  "fornecedor": "CASA DAS RAÇÕES LTDA",
+                  "cnpj": "05006318000101"
+                },
+                {
+                  "descricao": "SELAMECTINA 6%",
+                  "quantidade": 5.0,
+                  "valor_estimado": 280.0,
+                  "valor_homologado": 345.0,
+                  "fornecedor": "CASA DAS RAÇÕES LTDA",
+                  "cnpj": "05006318000101"
+                }
+              ],
+              "total_homologado": 2574.0,
+              "fornecedores": [
+                "CASA DAS RAÇÕES LTDA|05006318000101",
+                "DIMEVA DISTRIBUIDORA E IMPORTADORA LTDA|76386283000113"
+              ]
+            }
+          },
+          {
+            "dispensa": "000006/2025",
+            "processo": "008237/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "AQUISICAO DE MEDICAMENTOS PARA ATENDIMENTO DE DEMANDA JUDICIAL",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 2740.8,
+            "abertura": "2025-04-24T00:00:00",
+            "homologacao": "2025-06-02T00:00:00",
+            "ano_mes_portaltp": "2025-06",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=06",
+            "pncp_correto": {
+              "ano": 2025,
+              "seq": 9,
+              "controle": "14578805000121-1-000009/2025",
+              "arquivo_titulo": "8237-2025",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/9"
+            },
+            "pncp_homolog": {
+              "itens": [
+                {
+                  "descricao": "NIFEDIPINO 20MG",
+                  "quantidade": 360.0,
+                  "valor_estimado": 342.0,
+                  "valor_homologado": 262.8,
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj": "10950966000143"
+                },
+                {
+                  "descricao": "MEDICAMENTO A BASE DE CANABIDIOL 79,14 MG/ML",
+                  "quantidade": 3.0,
+                  "valor_estimado": 2569.02,
+                  "valor_homologado": 2478.0,
+                  "fornecedor": "DROGARIA PAI & FILHO LTDA - EPP",
+                  "cnpj": "39407358000179"
+                }
+              ],
+              "total_homologado": 2740.8,
+              "fornecedores": [
+                "BRUNETTIS FARMAS LTDA ME|10950966000143",
+                "DROGARIA PAI & FILHO LTDA - EPP|39407358000179"
+              ]
+            }
+          },
+          {
+            "dispensa": "000006/2025",
+            "processo": "009193/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Locacao de imovel localizado no bairro Maria Ortiz, Colatina/ES, destinado ao funcionamento do Ponto de Apoio do bairro Maria Ortiz no Municipio de Colatina/ES.",
+            "base_legal": "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Caput",
+            "valor_homologado": 20040.0,
+            "abertura": "2025-12-17T00:00:00",
+            "homologacao": null,
+            "fornecedor_cruzamentos": "NILDO DE SOUSA SANTOS",
+            "cnpj_cruzamentos": "02258209781",
+            "pncp_controle_cruzamentos": "14578805000121-1-000033/2025",
+            "aviso": "fornecedor/PNCP de cruzamentos pode estar com score incorreto; validar por título de arquivo/processo"
+          },
+          {
+            "dispensa": "000001/2025",
+            "processo": "003187/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "AQUISICAO DE MEDICAMENTOS PARA ATENDIMENTO DE DEMANDA JUDICIAL.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso VIII",
+            "valor_homologado": 2173.5,
+            "abertura": "2025-02-24T00:00:00",
+            "homologacao": "2025-04-02T00:00:00",
+            "ano_mes_portaltp": "2025-04",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=04",
+            "pncp_correto": {
+              "ano": 2025,
+              "seq": 4,
+              "controle": "14578805000121-1-000004/2025",
+              "arquivo_titulo": "3187-2025",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/4/arquivos/1",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/4"
+            },
+            "pncp_homolog": {
+              "itens": [
+                {
+                  "descricao": "NUTRICAL D",
+                  "quantidade": 360.0,
+                  "valor_estimado": 612.0,
+                  "valor_homologado": 554.4,
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj": "10950966000143"
+                },
+                {
+                  "descricao": "LACTULOSE 667 MG/ML FRASCO COM 120 ML",
+                  "quantidade": 90.0,
+                  "valor_estimado": 1980.9,
+                  "valor_homologado": 1619.1,
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj": "10950966000143"
+                }
+              ],
+              "total_homologado": 2173.5,
+              "fornecedores": [
+                "BRUNETTIS FARMAS LTDA ME|10950966000143"
+              ]
+            }
+          },
+          {
+            "dispensa": "000001/2025",
+            "processo": "006520/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Contratacao, por inexigibilidade de licitacao, da atracao musical  Breno Tardin Santana , para realizar 01 (uma) atracao musical com 3 horas de duracao durante programacao do evento  Conferencia da Saude do Trabalhador e da Trabalhadora como Direito Humano , que acontecera na Camara Municipal de Vereadores de Colatina/ES.",
+            "base_legal": "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Inciso II",
+            "valor_homologado": 600.0,
+            "abertura": "2025-03-28T00:00:00",
+            "homologacao": null,
+            "fornecedor_cruzamentos": "BRENO TARDIN SANTANA 14714405756",
+            "cnpj_cruzamentos": "44905398000180",
+            "pncp_controle_cruzamentos": "14578805000121-1-000002/2025",
+            "aviso": "fornecedor/PNCP de cruzamentos pode estar com score incorreto; validar por título de arquivo/processo"
+          },
+          {
+            "dispensa": "000024/2024",
+            "processo": "027823/2024",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "AQUISICAO DE MEDICAMENTOS PARA ATENDIMENTO DE DEMANDA JUDICIAL.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 396.0,
+            "abertura": "2024-12-17T00:00:00",
+            "homologacao": "2025-03-25T00:00:00",
+            "ano_mes_portaltp": "2025-03",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=03",
+            "pncp_correto": {
+              "ano": 2024,
+              "seq": 34,
+              "controle": "14578805000121-1-000034/2024",
+              "arquivo_titulo": "27823-2024",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2024/34/arquivos/1",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2024/34"
+            },
+            "pncp_homolog": {
+              "itens": [
+                {
+                  "descricao": "LANCETA ACCU-CHEK SOFTCLIX",
+                  "quantidade": 360.0,
+                  "valor_estimado": 424.8,
+                  "valor_homologado": 396.0,
+                  "fornecedor": "DROGARIA SANTA URSULA LTDA ME",
+                  "cnpj": "39402763000102"
+                }
+              ],
+              "total_homologado": 396.0,
+              "fornecedores": [
+                "DROGARIA SANTA URSULA LTDA ME|39402763000102"
+              ]
+            }
+          }
+        ],
+        "bases_legais": [
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso VIII",
+          "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Caput",
+          "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Inciso II"
+        ],
+        "imputa_irregularidade": false,
+        "fornecedores_pncp_corrigidos": {
+          "000001/2025": "BRUNETTIS FARMAS LTDA ME|10950966000143",
+          "000006/2025": "BRUNETTIS FARMAS LTDA ME|10950966000143 e DROGARIA PAI & FILHO LTDA - EPP|39407358000179",
+          "000022/2025": "CASA DAS RAÇÕES LTDA|05006318000101 e DIMEVA DISTRIBUIDORA E IMPORTADORA LTDA|76386283000113",
+          "000024/2024": "DROGARIA SANTA URSULA LTDA ME|39402763000102"
+        }
+      },
+      "conclusao": "Grupo BRUNETTIS FARMAS LTDA ME: a lista do achado (000022/2025, 000006/2025, 000001/2025, 000024/2024) mistura ao menos um ato de outro fornecedor — 000024/2024/proc.027823/2024 homologado no PNCP a Drogaria Santa Úrsula. 000001/2025 (proc.003187) e parte de 000006/2025 (proc.008237) confirmam Brunettis no PNCP; 000022/2025/proc.022271 homologou Casa das Rações/Dimeva, não Brunettis. Concentração do achado fica parcialmente invalidada; sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PortalTP dispensas (API pública)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        },
+        {
+          "titulo": "PNCP 14578805000121-1-000030/2025 arquivo decisao_processo_022271_2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/30",
+          "pagina": "decisao_processo_022271_2025"
+        },
+        {
+          "titulo": "PNCP 14578805000121-1-000009/2025 arquivo 8237-2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/9",
+          "pagina": "8237-2025"
+        },
+        {
+          "titulo": "PNCP 14578805000121-1-000004/2025 arquivo 3187-2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/4",
+          "pagina": "3187-2025"
+        },
+        {
+          "titulo": "PNCP 14578805000121-1-000034/2024 arquivo 27823-2024",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2024/34",
+          "pagina": "27823-2024"
+        }
+      ],
+      "lacunas": [
+        "PDFs de todos os atos do grupo não foram integralmente lidos nesta entrega (exceto os do mapa PNCP corrigido quando aplicável).",
+        "PortalTP dispensas não publica CNPJ/fornecedor; PNCP resultados são necessários para fornecedor real.",
+        "Grupo de concentração Brunettis no achado inclui 000024/2024 indevidamente; recalcular concentração sem esse ato."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000022/2025', '000006/2025', '000001/2025', '000024/2024']; atos FMS/outros localizados: 6."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Validar se 000024/2024 do grupo Brunettis é realmente Brunettis",
+          "resultado": "Não. PNCP 14578805000121-1-000034/2024 (arquivo 27823-2024) homologou LANCETA ACCU-CHEK a DROGARIA SANTA URSULA LTDA ME (CNPJ 39402763000102). O achado/cruzamentos atribuiu Brunettis por vínculo PNCP incorreto."
+        },
+        {
+          "acao": "Excluir 2025/9 e 2025/18 como se fossem anexos de 000001/2025 e 000024/2024 no grupo",
+          "resultado": "000001/2025 usa 2025/4 (3187); 000024/2024 usa 2024/34 (27823). 2025/9=008237/000006; 2025/18=012885/000011."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-4750f968db37",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+        "atos_localizados": [
+          {
+            "dispensa": "000008/2026",
+            "processo": "010379/2026",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Formalizacao de Contrato de Programa com o CIM Noroeste para gestao associada de servicos publicos de saude constantes da TVSPS, incluindo consultas especializadas, exames laboratoriais, exames de imagem, procedimentos diagnosticos e apoio assistencial, a serem executados no ambito da SEMUS e/ou por prestadores credenciados pelo Consorcio.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso XI",
+            "valor_homologado": 8000000.0,
+            "abertura": "2026-05-27T00:00:00",
+            "homologacao": "2026-05-27T00:00:00",
+            "ano_mes_portaltp": "2026-05",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=05"
+          },
+          {
+            "dispensa": "000007/2026",
+            "processo": "012372/2026",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "O presente instrumento tem por objeto a formalizacao de Contrato de Prestacao de Servicos para prestacao de servicos medicos, a serem executados nas Unidades Basicas de Saude, Policlinica e no Pronto Atendimento do Municipio de Colatina/ES, de acordo com a Tabela de Servicos Medicos do CIM NOROESTE/ES (valor liquido), vigente.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso XI",
+            "valor_homologado": 5974999.9968,
+            "abertura": "2026-05-13T00:00:00",
+            "homologacao": "2026-05-13T00:00:00",
+            "ano_mes_portaltp": "2026-05",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=05"
+          },
+          {
+            "dispensa": "000007/2025",
+            "processo": "004851/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "O presente instrumento tem por objeto a formalizacao de Contrato de Programa para prestacao de servicos medicos, em nivel ambulatorial e hospitalar, a serem executados na Policlinica do Municipio de Colatina/ES, de acordo com a Tabela de Servicos Medicos do CIM NOROESTE/ES (valor liquido), vigente.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso XI",
+            "valor_homologado": 10000000.0,
+            "abertura": "2025-04-29T00:00:00",
+            "homologacao": "2025-04-29T00:00:00",
+            "ano_mes_portaltp": "2025-04",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=04"
+          }
+        ],
+        "bases_legais": [
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso XI"
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Grupo CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE: atos localizados no PortalTP com fundamentos mistos ['Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso XI']. Hipóteses autônomas (VIII emergência/judicial; XI consórcio) afastam soma automática ao teto do Art. 75 II. Sem decisão competente; permanece indício de concentração a monitorar, sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PortalTP dispensas (API pública)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "PDFs de todos os atos do grupo não foram integralmente lidos nesta entrega (exceto os do mapa PNCP corrigido quando aplicável).",
+        "PortalTP dispensas não publica CNPJ/fornecedor; PNCP resultados são necessários para fornecedor real."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000008/2026', '000007/2026', '000007/2025']; atos FMS/outros localizados: 3."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-940da24813f8",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "REOVEIRA BRASIL HEALTHCARE LTDA",
+        "atos_localizados": [
+          {
+            "dispensa": "000022/2026",
+            "processo": "007874/2026",
+            "ug": "PREFEITURA MUNICIPAL DE COLATINA",
+            "objeto": "Aquisicao de materiais para 4ª  Premiacao do Concurso Cultural do Projeto Primeira infancia com arte - PIARTE, atraves de dispensa de licitacao.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 2264.7,
+            "abertura": "2026-04-15T00:00:00",
+            "homologacao": "2026-08-19T00:00:00",
+            "ano_mes_portaltp": "2026-08",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=08"
+          },
+          {
+            "dispensa": "000016/2026",
+            "processo": "003320/2026",
+            "ug": "PREFEITURA MUNICIPAL DE COLATINA",
+            "objeto": "Aquisicao de aventais destinados as cozinheiras que atuam nas unidades escolares da rede municipal de ensino do Municipio de Colatina/ES, com a finalidade de atender as necessidades de higiene, seguranca e padronizacao no preparo e manuseio de alimentos.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 38700.0,
+            "abertura": "2026-03-05T00:00:00",
+            "homologacao": "2026-06-10T00:00:00",
+            "ano_mes_portaltp": "2026-06",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=06"
+          }
+        ],
+        "bases_legais": [
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II"
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Grupo REOVEIRA BRASIL HEALTHCARE LTDA: 2 ato(s) localizado(s) em fontes públicas. Concentração de fornecedor em diretas é indício de triagem, não prova de fracionamento; exige soma por exercício/UG/natureza só para Art. 75 I/II e leitura de PDFs restantes. Sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PortalTP dispensas (API pública)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        },
+        {
+          "titulo": "PortalTP / PNCP (url da evidência)",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/35",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "PDFs de todos os atos do grupo não foram integralmente lidos nesta entrega (exceto os do mapa PNCP corrigido quando aplicável).",
+        "PortalTP dispensas não publica CNPJ/fornecedor; PNCP resultados são necessários para fornecedor real."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000022/2026', '000016/2026']; atos FMS/outros localizados: 2."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-b3fd5c7308a2",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "GLOBO PRODUTOS HOSPITALARES LTDA",
+        "atos_localizados": [
+          {
+            "dispensa": "000020/2026",
+            "processo": "009757/2026",
+            "ug": "PREFEITURA MUNICIPAL DE COLATINA",
+            "objeto": "Aquisicao de plaquetas de patrimonio para atendimento das demandas da Secretaria Municipal de Administracao do Municipio de Colatina/ES.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 1960.0,
+            "abertura": "2026-04-15T00:00:00",
+            "homologacao": "2026-05-22T00:00:00",
+            "ano_mes_portaltp": "2026-05",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=05"
+          },
+          {
+            "dispensa": "000011/2026",
+            "processo": "014071/2026",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Considerando a decisao judicial proferida nos autos do Processo nº 5012466-26.2025.8.08.0014, que   determinou ao Municipio de Colatina, solidariamente com o Estado do Espirito Santo, o fornecimento de   insumos, equipamentos e servicos de home care a paciente Maria Luiza Passagem Ventura;   Considerando que a referida decisao judicial abrange, alem dos itens expressamente listados, todos os   insumos necessarios a manutencao da vida, a higiene e aos cuidados continuos da paciente, conforme   pr",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso VIII",
+            "valor_homologado": 13630.8,
+            "abertura": "2026-06-03T00:00:00",
+            "homologacao": "2026-06-22T00:00:00",
+            "ano_mes_portaltp": "2026-06",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=06"
+          }
+        ],
+        "bases_legais": [
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso VIII"
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Grupo GLOBO PRODUTOS HOSPITALARES LTDA: atos localizados no PortalTP com fundamentos mistos ['Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II', 'Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso VIII']. Hipóteses autônomas (VIII emergência/judicial; XI consórcio) afastam soma automática ao teto do Art. 75 II. Sem decisão competente; permanece indício de concentração a monitorar, sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PortalTP dispensas (API pública)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        },
+        {
+          "titulo": "PortalTP / PNCP (url da evidência)",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/28",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "PDFs de todos os atos do grupo não foram integralmente lidos nesta entrega (exceto os do mapa PNCP corrigido quando aplicável).",
+        "PortalTP dispensas não publica CNPJ/fornecedor; PNCP resultados são necessários para fornecedor real."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000020/2026', '000011/2026']; atos FMS/outros localizados: 2."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-37e91d444495",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "CLINICA DE VACINAS E PEDIATRIA DE COLATINA LTDA",
+        "atos_localizados": [
+          {
+            "dispensa": "000019/2025",
+            "processo": "020625/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao de vacina meningococica b, vacina contra o virus sincicial respiratorio e contra herpes-zoster para atendimento de decisao judicial.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 4315.0,
+            "abertura": "2025-09-12T00:00:00",
+            "homologacao": "2025-10-10T00:00:00",
+            "ano_mes_portaltp": "2025-10",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=10"
+          },
+          {
+            "dispensa": "000010/2025",
+            "processo": "009495/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao de vacina contra herpes-zoster para atendimento de decisao judicial.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 1880.0,
+            "abertura": "2025-06-30T00:00:00",
+            "homologacao": "2025-08-06T00:00:00",
+            "ano_mes_portaltp": "2025-08",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=08"
+          }
+        ],
+        "bases_legais": [
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II"
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Grupo CLINICA DE VACINAS E PEDIATRIA DE COLATINA LTDA: 2 ato(s) localizado(s) em fontes públicas. Concentração de fornecedor em diretas é indício de triagem, não prova de fracionamento; exige soma por exercício/UG/natureza só para Art. 75 I/II e leitura de PDFs restantes. Sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PortalTP dispensas (API pública)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "PDFs de todos os atos do grupo não foram integralmente lidos nesta entrega (exceto os do mapa PNCP corrigido quando aplicável).",
+        "PortalTP dispensas não publica CNPJ/fornecedor; PNCP resultados são necessários para fornecedor real."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000019/2025', '000010/2025']; atos FMS/outros localizados: 2."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-1a839bc6fb7b",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "CONSELHO NACIONAL DE SECRETARIAS MUNICIPAIS DE SAUDE",
+        "atos_localizados": [
+          {
+            "dispensa": "000002/2026",
+            "processo": "000765/2026",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "AQUISICAO DE MEDICAMENTO PARA DEMANDA JUDICIAL",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso III",
+            "valor_homologado": 13386.2,
+            "abertura": "2026-02-05T00:00:00",
+            "homologacao": "2026-03-10T00:00:00",
+            "ano_mes_portaltp": "2026-03",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=03"
+          },
+          {
+            "dispensa": "000002/2026",
+            "processo": "017572/2026",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao de 02 (dois) inscricoes, por meio de inexigibilidade de licitacao, se enquadrando no Art. 74 inciso III, f da Lei Federal no 14.133/2021 para participacao do Secretario Municipal de Saude, os Secretarios Adjunto Municipal de Saude e servidor da Secretaria Municipal de Saude, que participarao do XXXIX Congresso CONASEMS,  que acontecera nos dias 12 a 15 de julho de 2026, no Municipio de Porto Alegre, capital do Rio Grande do Sul.",
+            "base_legal": "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Inciso IIIf",
+            "valor_homologado": 800.0,
+            "abertura": "2026-06-18T00:00:00",
+            "homologacao": null,
+            "fornecedor_cruzamentos": "CONSELHO NACIONAL DE SECRETARIAS MUNICIPAIS DE SAUDE",
+            "cnpj_cruzamentos": "33484825000188",
+            "pncp_controle_cruzamentos": "14578805000121-1-000012/2026",
+            "aviso": "fornecedor/PNCP de cruzamentos pode estar com score incorreto; validar por título de arquivo/processo"
+          },
+          {
+            "dispensa": "000003/2025",
+            "processo": "002805/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Contratacao de empresa para prestacao de servico de videoeletroencefalograma CM registro prolongado para cumprimento do Despacho do Processo nº 5000806-35.2025.8.08.0014 do Juizo da Vara da Infancia e Juventude de Colatina/ES.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 2200.0,
+            "abertura": "2025-03-11T00:00:00",
+            "homologacao": "2025-03-20T00:00:00",
+            "ano_mes_portaltp": "2025-03",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=03"
+          },
+          {
+            "dispensa": "000003/2025",
+            "processo": "010719/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao de 03 (tres) inscricoes, por meio de inexigibilidade de licitacao, se enquadrando no Art. 74 inciso III, f da Lei Federal no 14.133/2021 para participacao do Secretario Municipal de Saude, Secretario Adjunto Municipal de Saude e servidor da Secretaria Municipal de Saude, que participarao do XXXVIII Congresso CONASEMS,  ue acontecera nos dias 15 a 18 de junho de 2025, no Municipio de Belo Horizonte/MG.",
+            "base_legal": "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Inciso IIIf",
+            "valor_homologado": 1200.0,
+            "abertura": "2025-06-09T00:00:00",
+            "homologacao": null,
+            "fornecedor_cruzamentos": "CONSELHO NACIONAL DE SECRETARIAS MUNICIPAIS DE SAUDE",
+            "cnpj_cruzamentos": "33484825000188",
+            "pncp_controle_cruzamentos": "14578805000121-1-000012/2025",
+            "aviso": "fornecedor/PNCP de cruzamentos pode estar com score incorreto; validar por título de arquivo/processo"
+          },
+          {
+            "inexigibilidade": "000002/2026",
+            "processo": "017572/2026",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao de 02 (dois) inscricoes, por meio de inexigibilidade de licitacao, se enquadrando no Art. 74 inciso III, f da Lei Federal no 14.133/2021 para participacao do Secretario Municipal de Saude, os Secretarios Adjunto Municipal de Saude e servidor da Secretaria Municipal de Saude, que participarao do XXXIX Congresso CONASEMS,  que acontecera nos dias 12 a 15 de julho de 2026, no Municipio de Porto Alegre, capital do Rio Grande do Sul.",
+            "base_legal": "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Inciso IIIf",
+            "valor": 800.0,
+            "abertura": "2026-06-18T00:00:00",
+            "ano_mes": "2026-06"
+          },
+          {
+            "inexigibilidade": "000003/2025",
+            "processo": "010719/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao de 03 (tres) inscricoes, por meio de inexigibilidade de licitacao, se enquadrando no Art. 74 inciso III, f da Lei Federal no 14.133/2021 para participacao do Secretario Municipal de Saude, Secretario Adjunto Municipal de Saude e servidor da Secretaria Municipal de Saude, que participarao do XXXVIII Congresso CONASEMS,  ue acontecera nos dias 15 a 18 de junho de 2025, no Municipio de Belo Horizonte/MG.",
+            "base_legal": "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Inciso IIIf",
+            "valor": 1200.0,
+            "abertura": "2025-06-09T00:00:00",
+            "ano_mes": "2025-06"
+          }
+        ],
+        "bases_legais": [
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso III",
+          "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Inciso IIIf"
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Grupo CONSELHO NACIONAL DE SECRETARIAS MUNICIPAIS DE SAUDE: 6 ato(s) localizado(s) em fontes públicas. Concentração de fornecedor em diretas é indício de triagem, não prova de fracionamento; exige soma por exercício/UG/natureza só para Art. 75 I/II e leitura de PDFs restantes. Sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PortalTP dispensas (API pública)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        },
+        {
+          "titulo": "PortalTP / PNCP (url da evidência)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/inexibilidades.aspx",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "PDFs de todos os atos do grupo não foram integralmente lidos nesta entrega (exceto os do mapa PNCP corrigido quando aplicável).",
+        "PortalTP dispensas não publica CNPJ/fornecedor; PNCP resultados são necessários para fornecedor real."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000002/2026', '000003/2025']; atos FMS/outros localizados: 6."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-5123bd7c3cea",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "Siconcard Admninistradora e Serviços LTDA",
+        "atos_localizados": [
+          {
+            "dispensa": "000006/2025",
+            "processo": "008237/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "AQUISICAO DE MEDICAMENTOS PARA ATENDIMENTO DE DEMANDA JUDICIAL",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 2740.8,
+            "abertura": "2025-04-24T00:00:00",
+            "homologacao": "2025-06-02T00:00:00",
+            "ano_mes_portaltp": "2025-06",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=06",
+            "pncp_correto": {
+              "ano": 2025,
+              "seq": 9,
+              "controle": "14578805000121-1-000009/2025",
+              "arquivo_titulo": "8237-2025",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/9"
+            },
+            "pncp_homolog": {
+              "itens": [
+                {
+                  "descricao": "NIFEDIPINO 20MG",
+                  "quantidade": 360.0,
+                  "valor_estimado": 342.0,
+                  "valor_homologado": 262.8,
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj": "10950966000143"
+                },
+                {
+                  "descricao": "MEDICAMENTO A BASE DE CANABIDIOL 79,14 MG/ML",
+                  "quantidade": 3.0,
+                  "valor_estimado": 2569.02,
+                  "valor_homologado": 2478.0,
+                  "fornecedor": "DROGARIA PAI & FILHO LTDA - EPP",
+                  "cnpj": "39407358000179"
+                }
+              ],
+              "total_homologado": 2740.8,
+              "fornecedores": [
+                "BRUNETTIS FARMAS LTDA ME|10950966000143",
+                "DROGARIA PAI & FILHO LTDA - EPP|39407358000179"
+              ]
+            }
+          },
+          {
+            "dispensa": "000006/2025",
+            "processo": "009193/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Locacao de imovel localizado no bairro Maria Ortiz, Colatina/ES, destinado ao funcionamento do Ponto de Apoio do bairro Maria Ortiz no Municipio de Colatina/ES.",
+            "base_legal": "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Caput",
+            "valor_homologado": 20040.0,
+            "abertura": "2025-12-17T00:00:00",
+            "homologacao": null,
+            "fornecedor_cruzamentos": "NILDO DE SOUSA SANTOS",
+            "cnpj_cruzamentos": "02258209781",
+            "pncp_controle_cruzamentos": "14578805000121-1-000033/2025",
+            "aviso": "fornecedor/PNCP de cruzamentos pode estar com score incorreto; validar por título de arquivo/processo"
+          }
+        ],
+        "bases_legais": [
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+          "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Caput"
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Grupo Siconcard Admninistradora e Serviços LTDA: 2 ato(s) localizado(s) em fontes públicas. Concentração de fornecedor em diretas é indício de triagem, não prova de fracionamento; exige soma por exercício/UG/natureza só para Art. 75 I/II e leitura de PDFs restantes. Sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PortalTP dispensas (API pública)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        },
+        {
+          "titulo": "PNCP 14578805000121-1-000009/2025 arquivo 8237-2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/9",
+          "pagina": "8237-2025"
+        }
+      ],
+      "lacunas": [
+        "PDFs de todos os atos do grupo não foram integralmente lidos nesta entrega (exceto os do mapa PNCP corrigido quando aplicável).",
+        "PortalTP dispensas não publica CNPJ/fornecedor; PNCP resultados são necessários para fornecedor real."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000006/2025']; atos FMS/outros localizados: 2."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-grupo-3113807b728f",
+      "resultado": {
+        "status": "parcial",
+        "fornecedor_rotulo_achado": "MED CENTER COMERCIAL LTDA",
+        "atos_localizados": [
+          {
+            "dispensa": "000014/2025",
+            "processo": "013986/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao emergencial de medicamentos para a implantacao do Pronto Atendimento Municipal e para a Unidade de Vigilancia de Zoonoses - UVZ do Municipio de Colatina/ES.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso VIII",
+            "valor_homologado": 5215776.8,
+            "abertura": "2025-07-15T00:00:00",
+            "homologacao": "2025-08-15T00:00:00",
+            "ano_mes_portaltp": "2025-08",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=08"
+          }
+        ],
+        "bases_legais": [
+          "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso VIII"
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Grupo MED CENTER COMERCIAL LTDA: atos localizados no PortalTP com fundamentos mistos ['Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso VIII']. Hipóteses autônomas (VIII emergência/judicial; XI consórcio) afastam soma automática ao teto do Art. 75 II. Sem decisão competente; permanece indício de concentração a monitorar, sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PortalTP dispensas (API pública)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "PDFs de todos os atos do grupo não foram integralmente lidos nesta entrega (exceto os do mapa PNCP corrigido quando aplicável).",
+        "PortalTP dispensas não publica CNPJ/fornecedor; PNCP resultados são necessários para fornecedor real."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000014/2025']; atos FMS/outros localizados: 1."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-par-efdd80ed8852",
+      "resultado": {
+        "status": "descartado",
+        "atos_localizados": [
+          {
+            "dispensa": "000031/2026",
+            "processo": "011077/2026",
+            "ug": "PREFEITURA MUNICIPAL DE COLATINA",
+            "objeto": "A presente contratacao, por meio de DISPENSA DE LICITACAO, tem por objetivo a  contratacao de empresa especializada para fornecimento, producao e instalacao de TOTEM de sinalizacao nas dependencias do Centro de Ciencias Joao Vitor Oliveira Balestrassi, instalado na Rua Jose Jacinto de Assis, s/n   Esplanada Colatina   ES   CEP 29702-650, garantindo a adequada sinalizacao dos espacos fisicos, facilitando a circulacao e localizacao de ambientes, melhorando a comunicacao institucional.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 15180.0,
+            "abertura": "2026-05-29T00:00:00",
+            "homologacao": "2026-07-03T00:00:00",
+            "ano_mes_portaltp": "2026-07",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=07"
+          },
+          {
+            "dispensa": "000018/2026",
+            "processo": "005832/2026",
+            "ug": "PREFEITURA MUNICIPAL DE COLATINA",
+            "objeto": "Constitui objeto do presente instrumento a aquisicao de redes de protecao, com fornecimento de materiais e servico de instalacao, a serem instaladas nas laterais da rampa de acesso da EMEIEF  Amelio Forechi , unidade escolar do municipio de Colatina/ES. A contratacao devera ocorrer por meio de dispensa de licitacao, em sua modalidade presencial, conforme disposto No art. 75, inciso II, da Lei nº 14.133/2021.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 19760.0,
+            "abertura": "2026-03-17T00:00:00",
+            "homologacao": "2026-06-15T00:00:00",
+            "ano_mes_portaltp": "2026-06",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2026&mes=06"
+          }
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Par 000031/2026↔000018/2026 descartado como objetos comparáveis: PortalTP mostra objetos distintos (“A presente contratacao, por meio de DISPENSA DE LICITACAO, tem por obj” vs “Constitui objeto do presente instrumento a aquisicao de redes de prote”). A similaridade da triagem veio de texto de TR truncado. Sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PortalTP dispensas (API pública)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        },
+        {
+          "titulo": "Fonte da evidência",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2026/36",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "Confirmar no PNCP 2026/36 o processo/UG exatos ligados ao edital da evidência."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000031/2026', '000018/2026']; atos FMS/outros localizados: 2."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-par-7c944851ed99",
+      "resultado": {
+        "status": "parcial",
+        "atos_localizados": [
+          {
+            "dispensa": "000023/2025",
+            "processo": "023373/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao de fraldas descartaveis para atendimento de decisao judicial.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 10224.0,
+            "abertura": "2025-10-21T00:00:00",
+            "homologacao": "2025-12-12T00:00:00",
+            "ano_mes_portaltp": "2025-12",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=12"
+          },
+          {
+            "dispensa": "000024/2025",
+            "processo": "025897/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao de fraldas descartaveis para atendimento de decisao judicial.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 9398.4,
+            "abertura": "2025-11-17T00:00:00",
+            "homologacao": "2025-12-11T00:00:00",
+            "ano_mes_portaltp": "2025-12",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=12"
+          }
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Par fraldas 000023/2025 (proc.023373/2025 → PNCP 2025/32) e 000024/2025 (proc.025897/2025 → PNCP 2025/31): anexos do cruzamentos estavam trocados entre si; corrigido pelo identificador exato no título. Objetos judiciais semelhantes, Art.75 II no PortalTP; sem prova de fracionamento. Sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PNCP EXATO 000023/2025 proc.023373 = 2025/32 (não 31)",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/32",
+          "pagina": "decisao_processo_023373_2025"
+        },
+        {
+          "titulo": "PNCP EXATO 000024/2025 proc.025897 = 2025/31 (não 32)",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/31",
+          "pagina": "decisao_processo_25897_2025"
+        },
+        {
+          "titulo": "PortalTP dispensas",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "PDF das decisões de fraldas: apenas metadado de título confirmado; conteúdo não lido integralmente.",
+        "CNPJ/fornecedor exige PNCP resultados (PortalTP sem fornecedor).",
+        "Conteúdo integral dos PDFs de fraldas ainda não lido; apenas amarração por identificador/título."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000023/2025', '000024/2025']; atos FMS/outros localizados: 2."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Corrigir troca de anexos PNCP entre 000023/2025 e 000024/2025",
+          "resultado": "Cruzamentos invertia: 023373→seq31 e 025897→seq32; títulos exatos apontam 023373→2025/32 e 025897→2025/31."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-par-89d9ea6f6326",
+      "resultado": {
+        "status": "parcial",
+        "atos_localizados": [
+          {
+            "dispensa": "000011/2025",
+            "processo": "012885/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "AQUISICAO DE MEDICAMENTOS PARA ATENDIMENTO DE DEMANDA JUDICIAL",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 12133.52,
+            "abertura": "2025-07-01T00:00:00",
+            "homologacao": "2025-07-29T00:00:00",
+            "ano_mes_portaltp": "2025-07",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=07",
+            "pncp_correto": {
+              "ano": 2025,
+              "seq": 18,
+              "controle": "14578805000121-1-000018/2025",
+              "arquivo_titulo": "decisao_proc0128852025",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/18/arquivos/1",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/18"
+            },
+            "pncp_homolog": {
+              "itens": [
+                {
+                  "descricao": "DIOVAN 160MG",
+                  "quantidade": 728.0,
+                  "valor_estimado": 3676.4,
+                  "valor_homologado": 3487.12,
+                  "fornecedor": "BRUNETTIS FARMA LTDA",
+                  "cnpj": "10950966000143"
+                },
+                {
+                  "descricao": "ZANIDIP 10MG",
+                  "quantidade": 1080.0,
+                  "valor_estimado": 5194.8,
+                  "valor_homologado": 4989.6,
+                  "fornecedor": "BRUNETTIS FARMA LTDA",
+                  "cnpj": "10950966000143"
+                },
+                {
+                  "descricao": "DIOVAN HCT 160 / 12,5 MG",
+                  "quantidade": 364.0,
+                  "valor_estimado": 1947.4,
+                  "valor_homologado": 1892.8,
+                  "fornecedor": "BRUNETTIS FARMA LTDA",
+                  "cnpj": "10950966000143"
+                },
+                {
+                  "descricao": "GALVUS MET 50/850 MG",
+                  "quantidade": 392.0,
+                  "valor_estimado": 1983.52,
+                  "valor_homologado": 1764.0,
+                  "fornecedor": "ADRIENE CAMATTA",
+                  "cnpj": "06279991000170"
+                }
+              ],
+              "total_homologado": 12133.52,
+              "fornecedores": [
+                "ADRIENE CAMATTA|06279991000170",
+                "BRUNETTIS FARMA LTDA|10950966000143"
+              ]
+            }
+          },
+          {
+            "dispensa": "000006/2025",
+            "processo": "008237/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "AQUISICAO DE MEDICAMENTOS PARA ATENDIMENTO DE DEMANDA JUDICIAL",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 2740.8,
+            "abertura": "2025-04-24T00:00:00",
+            "homologacao": "2025-06-02T00:00:00",
+            "ano_mes_portaltp": "2025-06",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=06",
+            "pncp_correto": {
+              "ano": 2025,
+              "seq": 9,
+              "controle": "14578805000121-1-000009/2025",
+              "arquivo_titulo": "8237-2025",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/9"
+            },
+            "pncp_homolog": {
+              "itens": [
+                {
+                  "descricao": "NIFEDIPINO 20MG",
+                  "quantidade": 360.0,
+                  "valor_estimado": 342.0,
+                  "valor_homologado": 262.8,
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj": "10950966000143"
+                },
+                {
+                  "descricao": "MEDICAMENTO A BASE DE CANABIDIOL 79,14 MG/ML",
+                  "quantidade": 3.0,
+                  "valor_estimado": 2569.02,
+                  "valor_homologado": 2478.0,
+                  "fornecedor": "DROGARIA PAI & FILHO LTDA - EPP",
+                  "cnpj": "39407358000179"
+                }
+              ],
+              "total_homologado": 2740.8,
+              "fornecedores": [
+                "BRUNETTIS FARMAS LTDA ME|10950966000143",
+                "DROGARIA PAI & FILHO LTDA - EPP|39407358000179"
+              ]
+            }
+          },
+          {
+            "dispensa": "000006/2025",
+            "processo": "009193/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Locacao de imovel localizado no bairro Maria Ortiz, Colatina/ES, destinado ao funcionamento do Ponto de Apoio do bairro Maria Ortiz no Municipio de Colatina/ES.",
+            "base_legal": "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Caput",
+            "valor_homologado": 20040.0,
+            "abertura": "2025-12-17T00:00:00",
+            "homologacao": null,
+            "fornecedor_cruzamentos": "NILDO DE SOUSA SANTOS",
+            "cnpj_cruzamentos": "02258209781",
+            "pncp_controle_cruzamentos": "14578805000121-1-000033/2025",
+            "aviso": "fornecedor/PNCP de cruzamentos pode estar com score incorreto; validar por título de arquivo/processo"
+          }
+        ],
+        "documentos_lidos": [
+          "PNCP 2025/18 proc.012885",
+          "PNCP 2025/9 proc.008237"
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Par 000011/2025 (proc.012885/2025, PNCP 2025/18) e 000006/2025 (proc.008237/2025, PNCP 2025/9): identificadores exatos confirmados; PDFs lidos Art.75 II, demanda judicial, autoridades/datas distintas, itens distintos. Estes anexos NÃO provam a dupla Brunettis 003187/027823. Sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PNCP EXATO 000006/2025 proc.008237 = 2025/9 arquivo 8237-2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/9",
+          "pagina": "8237-2025"
+        },
+        {
+          "titulo": "PNCP PDF 8237-2025",
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1",
+          "pagina": "DECISÃO Prefeito 30/05/2025 Art.75 II"
+        },
+        {
+          "titulo": "PNCP EXATO 000011/2025 proc.012885 = 2025/18 arquivo decisao_proc0128852025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/18",
+          "pagina": "decisao_proc0128852025"
+        },
+        {
+          "titulo": "PNCP PDF 012885",
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/18/arquivos/1",
+          "pagina": "DECISÃO Secretário 28/07/2025 Art.75 II"
+        },
+        {
+          "titulo": "PortalTP dispensas (API pública)",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "Autos judiciais individuais não lidos.",
+        "Razão da escolha/pesquisa de preços além da DECISÃO não extraídas."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000011/2025', '000006/2025']; atos FMS/outros localizados: 3."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Ler PDFs PNCP dos dois processos",
+          "resultado": "Lidos (imagem): ambos Art. 75 II e demanda judicial; autoridades e datas distintas; itens homologados distintos."
+        },
+        {
+          "acao": "Confirmar que PNCP 2025/9 e 2025/18 servem a ESTE par (006/2025 e 011/2025), não ao par Brunettis",
+          "resultado": "Sim: 2025/9 = proc.008237/2025 = dispensa 000006/2025; 2025/18 = proc.012885/2025 = dispensa 000011/2025. São a prova correta deste par e foram indevidamente reutilizados pelo cruzamentos como se fossem 003187/027823."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-par-0982a3bc7b3f",
+      "resultado": {
+        "status": "parcial",
+        "atos_localizados": [
+          {
+            "dispensa": "000022/2025",
+            "processo": "022271/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao por dispensa de licitacao de medicamentos para atendimento das demandas da Unidade de Vigilancia de Zoonoses   UVZ do Municipio de Colatina/ES.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 2574.0,
+            "abertura": "2025-10-20T00:00:00",
+            "homologacao": "2025-12-01T00:00:00",
+            "ano_mes_portaltp": "2025-12",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=12",
+            "pncp_correto": {
+              "ano": 2025,
+              "seq": 30,
+              "controle": "14578805000121-1-000030/2025",
+              "arquivo_titulo": "decisao_processo_022271_2025",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/30/arquivos/1",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/30"
+            },
+            "pncp_homolog": {
+              "itens": [
+                {
+                  "descricao": "ITRACONAZOL 100 MG",
+                  "quantidade": 2800.0,
+                  "valor_estimado": 29176.0,
+                  "valor_homologado": 2128.0,
+                  "fornecedor": "DIMEVA DISTRIBUIDORA E IMPORTADORA LTDA",
+                  "cnpj": "76386283000113"
+                },
+                {
+                  "descricao": "IODETO DE POTASSIO 5MG",
+                  "quantidade": 80.0,
+                  "valor_estimado": 28.8,
+                  "valor_homologado": null,
+                  "fornecedor": null,
+                  "cnpj": null
+                },
+                {
+                  "descricao": "ACEPROMAZINA 10MG/ML",
+                  "quantidade": 1.0,
+                  "valor_estimado": 47.6,
+                  "valor_homologado": 101.0,
+                  "fornecedor": "CASA DAS RAÇÕES LTDA",
+                  "cnpj": "05006318000101"
+                },
+                {
+                  "descricao": "SELAMECTINA 6%",
+                  "quantidade": 5.0,
+                  "valor_estimado": 280.0,
+                  "valor_homologado": 345.0,
+                  "fornecedor": "CASA DAS RAÇÕES LTDA",
+                  "cnpj": "05006318000101"
+                }
+              ],
+              "total_homologado": 2574.0,
+              "fornecedores": [
+                "CASA DAS RAÇÕES LTDA|05006318000101",
+                "DIMEVA DISTRIBUIDORA E IMPORTADORA LTDA|76386283000113"
+              ]
+            }
+          },
+          {
+            "dispensa": "000005/2025",
+            "processo": "004993/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao por dispensa de licitacao de medicamentos para atendimento das demandas da Unidade de Vigilancia de Zoonoses   UVZ do Municipio de Colatina/ES.",
+            "base_legal": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "valor_homologado": 12233.9,
+            "abertura": "2025-03-19T00:00:00",
+            "homologacao": "2025-06-06T00:00:00",
+            "ano_mes_portaltp": "2025-06",
+            "url_api": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=06",
+            "pncp_correto": {
+              "ano": 2025,
+              "seq": 11,
+              "controle": "14578805000121-1-000011/2025",
+              "arquivo_titulo": "4993-2025",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/11/arquivos/1",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/11"
+            },
+            "pncp_homolog": {
+              "itens": [
+                {
+                  "descricao": "ITRACONAZOL 100 MG",
+                  "quantidade": 3750.0,
+                  "valor_estimado": 7500.0,
+                  "valor_homologado": 7500.0,
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj": "10950966000143"
+                },
+                {
+                  "descricao": "DOXICICLINA 100 MG",
+                  "quantidade": 20.0,
+                  "valor_estimado": 269.8,
+                  "valor_homologado": 360.0,
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj": "10950966000143"
+                },
+                {
+                  "descricao": "DOXICICLINA 200MG",
+                  "quantidade": 280.0,
+                  "valor_estimado": 5317.2,
+                  "valor_homologado": 560.0,
+                  "fornecedor": "EMPORIO ANIMAL AGROVETERINARIA LTDA",
+                  "cnpj": "44229179000129"
+                },
+                {
+                  "descricao": "IVERMECTINA 3 MG",
+                  "quantidade": 80.0,
+                  "valor_estimado": 0.0,
+                  "valor_homologado": 279.2,
+                  "fornecedor": "MERCEARIA GOBETTI LTDA EPP",
+                  "cnpj": "27504505000140"
+                },
+                {
+                  "descricao": "ANTIPARASITARIO AFOXOLANER 28,3MG",
+                  "quantidade": 15.0,
+                  "valor_estimado": 1423.5,
+                  "valor_homologado": 997.5,
+                  "fornecedor": "CASA DAS RAÇÕES LTDA",
+                  "cnpj": "05006318000101"
+                },
+                {
+                  "descricao": "CEFTRIAXONA 1 G",
+                  "quantidade": 10.0,
+                  "valor_estimado": 300.0,
+                  "valor_homologado": 290.0,
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj": "10950966000143"
+                },
+                {
+                  "descricao": "SHAMPOO A BASE DE MICONAZOL E GLUCONATO DE CLOREXIDINA",
+                  "quantidade": 10.0,
+                  "valor_estimado": 199.9,
+                  "valor_homologado": 1500.0,
+                  "fornecedor": "MEDCAO SOLUCOES VETERINARIAS LTDA",
+                  "cnpj": "58975942000175"
+                },
+                {
+                  "descricao": "PREGABALINA 75 MG",
+                  "quantidade": 150.0,
+                  "valor_estimado": 174.0,
+                  "valor_homologado": 171.0,
+                  "fornecedor": "BRUNETTIS FARMAS LTDA ME",
+                  "cnpj": "10950966000143"
+                },
+                {
+                  "descricao": "DOXICICLINA 50 MG",
+                  "quantidade": 210.0,
+                  "valor_estimado": 0.0,
+                  "valor_homologado": 298.2,
+                  "fornecedor": "EMPORIO ANIMAL AGROVETERINARIA LTDA",
+                  "cnpj": "44229179000129"
+                },
+                {
+                  "descricao": "RIBAVIRINA 60 MG",
+                  "quantidade": 300.0,
+                  "valor_estimado": 0,
+                  "valor_homologado": null,
+                  "fornecedor": null,
+                  "cnpj": null
+                }
+              ],
+              "total_homologado": 11955.900000000001,
+              "fornecedores": [
+                "BRUNETTIS FARMAS LTDA ME|10950966000143",
+                "CASA DAS RAÇÕES LTDA|05006318000101",
+                "EMPORIO ANIMAL AGROVETERINARIA LTDA|44229179000129",
+                "MEDCAO SOLUCOES VETERINARIAS LTDA|58975942000175",
+                "MERCEARIA GOBETTI LTDA EPP|27504505000140"
+              ]
+            }
+          },
+          {
+            "dispensa": "000005/2025",
+            "processo": "022254/2025",
+            "ug": "FUNDO MUNICIPAL DE SAUDE",
+            "objeto": "Aquisicao de 03 (tres) inscricoes, por meio de inexigibilidade de licitacao, se enquadrando no Art. 74 inciso III, f da Lei Federal nº 14.133/2021, para participacao das servidoras Terciany Cris Bertolini Siqueira, Marilia Castro de Oliveira e Bruna Bosi Zanotelli da Secretaria Municipal de Saude, que participarao do 19º Pregao Week, que acontecera nos dias 20 a 24 de outubro de 2025, no Municipio de Foz do Iguacu/PR.",
+            "base_legal": "Lei Nº 14.133/2021, Inexigibilidade, Art. 74, Inciso IIIf",
+            "valor_homologado": 12360.0,
+            "abertura": "2025-10-10T00:00:00",
+            "homologacao": null,
+            "fornecedor_cruzamentos": "INSTITUTO NEGOCIOS PUBLICOS DO BRASIL - ESTUDOS E PESQUISAS NA ADMINISTRACAO PUBLICA - INP - LTDA",
+            "cnpj_cruzamentos": "10498974000281",
+            "pncp_controle_cruzamentos": "14578805000121-1-000026/2025",
+            "aviso": "fornecedor/PNCP de cruzamentos pode estar com score incorreto; validar por título de arquivo/processo"
+          }
+        ],
+        "imputa_irregularidade": false
+      },
+      "conclusao": "Par UVZ 000022/2025 (proc.022271 → PNCP 2025/30) ↔ 000005/2025 (proc.004993 → PNCP 2025/11): anexos do cruzamentos estavam trocados; corrigido por identificador. Fornecedores/itens PNCP distintos; sem fracionamento comprovado. Sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PNCP EXATO 000022/2025 proc.022271 = 2025/30",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/30",
+          "pagina": "decisao_processo_022271_2025"
+        },
+        {
+          "titulo": "PNCP EXATO 000005/2025 proc.004993 = 2025/11 arquivo 4993-2025",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/11",
+          "pagina": "4993-2025"
+        },
+        {
+          "titulo": "PortalTP dispensas",
+          "url": "https://colatina-es.portaltp.com.br/consultas/compras/dispensas.aspx",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "PDF 022271: metadado PNCP 2025/30 confirmado; conteúdo não lido integralmente nesta passagem.",
+        "Confirmar itens homologados item a item no PNCP para 022271."
+      ],
+      "conferencias": [
+        {
+          "acao": "Localizar atos no PortalTP pelo número da evidência",
+          "resultado": "Números na evidência: ['000022/2025', '000005/2025']; atos FMS/outros localizados: 3."
+        },
+        {
+          "acao": "Conferir base legal, datas, valores e possível duplicidade de número entre UGs",
+          "resultado": "Números de dispensa se repetem entre UGs/meses; filtro por UG Fundo Municipal de Saúde e processo é obrigatório. Valores e Art. 75/74 lidos do PortalTP (metadados)."
+        },
+        {
+          "acao": "Checar vínculo PNCP por título de arquivo/processo",
+          "resultado": "Quando o processo estava no mapa corrigido desta revisão, homologação/itens/fornecedor PNCP foram conferidos; demais ficam com aviso de score PNCP potencialmente trocado."
+        },
+        {
+          "acao": "Conferir fornecedores reais no PNCP",
+          "resultado": "022271 ≠ Brunettis (Cruzamentos/achado). 004993 multipartes. Fornecedores e itens diferem entre os processos."
+        },
+        {
+          "acao": "Corrigir anexos cruzados 022271↔004993 no PNCP",
+          "resultado": "Cruzamentos ligava 022271 a 2025/11 (4993) e 004993 a 2025/30; títulos exatos invertem: 022271→2025/30 e 004993→2025/11."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    },
+    {
+      "id": "diretas-par-33a31779dc3d",
+      "resultado": {
+        "status": "descartado",
+        "motivo_status": "Indício de par Brunettis 000001/2025↔000024/2024 descartado quanto a mesmo fornecedor/fracionamento presumido: o homologado de 000024/2024 no PNCP é Drogaria Santa Úrsula, não Brunettis; procedimentos, exercícios de numeração, itens e CNPJs são distintos.",
+        "detalhe_par": {
+          "A": {
+            "dispensa": "000001/2025",
+            "processo": "003187/2025",
+            "exercicio_numero": 2025,
+            "abertura": "2025-02-24",
+            "homologacao": "2025-04-02",
+            "publicacao_portaltp": "2025-04",
+            "objeto_portaltp": "AQUISICAO DE MEDICAMENTOS PARA ATENDIMENTO DE DEMANDA JUDICIAL.",
+            "base_legal_portaltp": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso VIII",
+            "base_legal_pdf_lido": "Art. 75, inciso II (DECISÃO Secretário Raul Edmo Teixeira Amiti, 28/03/2025, proc. 3187/2025)",
+            "divergencia_base_legal": "PortalTP cadastra VIII; PDF da decisão lido cita II",
+            "valor_portaltp": 2173.5,
+            "valor_pncp_homologado": 2173.5,
+            "itens_pncp": [
+              {
+                "descricao": "NUTRICAL D",
+                "qtd": 360,
+                "vu": 1.54,
+                "vt": 554.4
+              },
+              {
+                "descricao": "LACTULOSE 667 MG/ML FRASCO COM 120 ML",
+                "qtd": 90,
+                "vu": 17.99,
+                "vt": 1619.1
+              }
+            ],
+            "fornecedor_pncp": "BRUNETTIS FARMAS LTDA ME",
+            "cnpj": "10950966000143",
+            "autoridade_pdf": "Raul Edmo Teixeira Amiti, Secretário Municipal de Saúde (Decreto nº 30.028/2025)",
+            "pncp": {
+              "ano": 2025,
+              "seq": 4,
+              "controle": "14578805000121-1-000004/2025",
+              "arquivo_titulo": "3187-2025",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/4/arquivos/1",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/4"
+            },
+            "documento_lido": true
+          },
+          "B": {
+            "dispensa": "000024/2024",
+            "processo": "027823/2024",
+            "exercicio_numero": 2024,
+            "abertura": "2024-12-17",
+            "homologacao": "2025-03-25",
+            "publicacao_portaltp": "2025-03",
+            "objeto_portaltp": "AQUISICAO DE MEDICAMENTOS PARA ATENDIMENTO DE DEMANDA JUDICIAL.",
+            "base_legal_portaltp": "Lei Nº 14.133/2021, Dispensa, Art. 75, Inciso II",
+            "base_legal_pdf_lido": "Art. 75, inciso II (DECISÃO Prefeito Renzo Vasconcelos, 25/03/2025, proc. 027823/2024)",
+            "valor_portaltp": 396.0,
+            "valor_pncp_homologado": 396.0,
+            "itens_pncp": [
+              {
+                "descricao": "LANCETA ACCU-CHEK SOFTCLIX",
+                "qtd": 360,
+                "vu": 1.1,
+                "vt": 396.0
+              }
+            ],
+            "fornecedor_pncp": "DROGARIA SANTA URSULA LTDA ME",
+            "cnpj": "39402763000102",
+            "fornecedor_cruzamentos_errado": "BRUNETTIS FARMA LTDA / 10950966000143 (vínculo PNCP cruzamentos apontava compra 2025/18 — arquivo decisao_proc0128852025, processo distinto)",
+            "autoridade_pdf": "Renzo Vasconcelos, Prefeito Municipal",
+            "pncp": {
+              "ano": 2024,
+              "seq": 34,
+              "controle": "14578805000121-1-000034/2024",
+              "arquivo_titulo": "27823-2024",
+              "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2024/34/arquivos/1",
+              "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2024/34"
+            },
+            "documento_lido": true
+          }
+        },
+        "limites_art75_ii_centavos": {
+          "2024": {
+            "compras_servicos": 5990602,
+            "norma": "Decreto nº 11.871/2023",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11871.htm"
+          },
+          "2025": {
+            "compras_servicos": 6272559,
+            "norma": "Decreto nº 12.343/2024",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D12343.htm"
+          }
+        },
+        "imputa_irregularidade": false,
+        "anexos_excluidos_falso_vinculo": [
+          {
+            "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1",
+            "processo_real_no_pdf": "008237/2025",
+            "nao_serve_para": "003187/2025"
+          },
+          {
+            "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/18/arquivos/1",
+            "processo_real_no_pdf": "012885/2025",
+            "nao_serve_para": "027823/2024"
+          }
+        ],
+        "identificadores_exatos": {
+          "000001/2025": {
+            "controle": "14578805000121-1-000004/2025",
+            "ano": 2025,
+            "seq": 4,
+            "titulo": "3187-2025",
+            "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/4",
+            "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/4/arquivos/1",
+            "excluir_como_prova": [
+              "https://pncp.gov.br/app/editais/14578805000121/2025/9",
+              "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1"
+            ]
+          },
+          "000024/2024": {
+            "controle": "14578805000121-1-000034/2024",
+            "ano": 2024,
+            "seq": 34,
+            "titulo": "27823-2024",
+            "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2024/34",
+            "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2024/34/arquivos/1",
+            "excluir_como_prova": [
+              "https://pncp.gov.br/app/editais/14578805000121/2025/18",
+              "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/18/arquivos/1"
+            ]
+          }
+        }
+      },
+      "conclusao": "Dupla 000001/2025 (proc.003187/2025) ↔ 000024/2024 (proc.027823/2024): anexos PNCP 2025/9 e 2025/18 EXCLUÍDOS como prova (pertencem a 008237/2025 e 012885/2025). Prova documental da dupla: arquivos exatos 3187-2025 (compra 2025/4) e 27823-2024 (compra 2024/34). Exercícios/processos/itens distintos; 000024/2024 homologado a Drogaria Santa Úrsula, não Brunettis; indício de par Brunettis descartado. Sem imputar irregularidade.",
+      "fontes": [
+        {
+          "titulo": "PNCP EXATO proc.003187/2025 = compra 2025/4 arquivo 3187-2025 (lido)",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2025/4",
+          "pagina": "arquivo 3187-2025; NÃO usar 2025/9"
+        },
+        {
+          "titulo": "PNCP PDF EXATO 3187-2025",
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/4/arquivos/1",
+          "pagina": "p.1–2 DECISÃO Secretário 28/03/2025 Art.75 II"
+        },
+        {
+          "titulo": "PNCP EXATO proc.027823/2024 = compra 2024/34 arquivo 27823-2024 (lido)",
+          "url": "https://pncp.gov.br/app/editais/14578805000121/2024/34",
+          "pagina": "arquivo 27823-2024; NÃO usar 2025/18"
+        },
+        {
+          "titulo": "PNCP PDF EXATO 27823-2024",
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2024/34/arquivos/1",
+          "pagina": "p.1–2 DECISÃO Prefeito 25/03/2025 Art.75 II"
+        },
+        {
+          "titulo": "EXCLUÍDO como prova desta dupla: PNCP 2025/9/arquivos/1",
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1",
+          "pagina": "contém proc.008237/2025 (30/05 Art.75 II), não 003187/2025"
+        },
+        {
+          "titulo": "EXCLUÍDO como prova desta dupla: PNCP 2025/18/arquivos/1",
+          "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/18/arquivos/1",
+          "pagina": "contém proc.012885/2025 (28/07 Art.75 II), não 027823/2024"
+        },
+        {
+          "titulo": "PortalTP dispensa 000001/2025 (FMS, mes 2025-04)",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=04",
+          "pagina": null
+        },
+        {
+          "titulo": "PortalTP dispensa 000024/2024 (FMS, mes 2025-03)",
+          "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_dispensas_inexigibilidades?ano=2025&mes=03",
+          "pagina": null
+        },
+        {
+          "titulo": "Limites Art. 75 II vigentes (METODOLOGIA/Decretos)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D12343.htm",
+          "pagina": null
+        }
+      ],
+      "lacunas": [
+        "Autos da(s) decisão(ões) judicial(is) citada(s) não localizados integralmente nesta conferência (só a DECISÃO administrativa).",
+        "Pesquisa de preços / razão da escolha do fornecedor (art. 72) não extraídas além da DECISÃO.",
+        "Cruzamentos.json havia associado 000024/2024 a Brunettis via score PNCP incorreto (compra 2025/18).",
+        "Qualquer citação anterior de 2025/9 ou 2025/18 como anexo de 003187/027823 está invalidada."
+      ],
+      "conferencias": [
+        {
+          "acao": "Excluir anexos PNCP 2025/9 e 2025/18 como prova da dupla 003187/2025↔027823/2024",
+          "resultado": "Confirmado: 2025/9/arquivos/1 = processo 008237/2025 (30/05, art.75 II); 2025/18/arquivos/1 = processo 012885/2025 (28/07, art.75 II). Prova da dupla fica só nos identificadores exatos 2025/4 (3187-2025) e 2024/34 (27823-2024)."
+        },
+        {
+          "acao": "Distinguir data/exercício dos números 000001/2025 e 000024/2024",
+          "resultado": "Distintos: A é dispensa 2025 (abertura 24/02/2025, homologação 02/04/2025); B é dispensa 2024 (abertura 17/12/2024, homologação/publicação PNCP 25/03/2025). Não são o mesmo exercício de numeração."
+        },
+        {
+          "acao": "Conferir Art. 75 II vs VIII",
+          "resultado": "B: PortalTP e PDF lido concordam em Art. 75 II. A: PortalTP cadastra Art. 75 VIII, mas o PDF da decisão (proc. 3187/2025) lido cita Art. 75 II — divergência documental PortalTP×PDF."
+        },
+        {
+          "acao": "Identificar ramo/objeto/itens e fornecedor real no PNCP",
+          "resultado": "A (Brunettis CNPJ 10950966000143): NUTRICAL D + LACTULOSE = R$ 2.173,50. B (Drogaria Santa Úrsula CNPJ 39402763000102): LANCETA ACCU-CHEK SOFTCLIX = R$ 396,00. Objeto textual genérico “demanda judicial” é semelhante, mas itens e fornecedores são diferentes."
+        },
+        {
+          "acao": "Verificar ordem judicial/emergência e autoridade",
+          "resultado": "Ambos os PDFs falam em atendimento a demanda judicial. Autoridades: A — Secretário Raul Edmo Teixeira Amiti (28/03/2025); B — Prefeito Renzo Vasconcelos (25/03/2025). Não lidos os autos da decisão judicial individual (só a DECISÃO administrativa)."
+        },
+        {
+          "acao": "Conferir limite vigente Art. 75 II e duplicidade",
+          "resultado": "Limite compras/serviços Art. 75 II: 2024 R$ 59.906,02; 2025 R$ 62.725,59 (Decretos 11.871/2023 e 12.343/2024). Valores individuais (R$ 396 e R$ 2.173,50) estão abaixo do teto. Não há duplicidade do mesmo procedimento: processos 027823/2024 ≠ 003187/2025. O vínculo de B a Brunettis em cruzamentos/achados era metadado incorreto (PNCP score apontava compra 2025/18 = proc. 012885)."
+        },
+        {
+          "acao": "Ler PDFs originais vs só metadados",
+          "resultado": "PDFs baixados e lidos via renderização de imagem (scans). Metadados PortalTP/PNCP itens/resultados também conferidos."
+        },
+        {
+          "acao": "Buscar pelo identificador exato do processo no título do arquivo PNCP",
+          "resultado": "003187/2025 → título 3187-2025 em compras/2025/4; 027823/2024 → título 27823-2024 em compras/2024/34."
+        },
+        {
+          "acao": "Auditar discrepância arquivo PNCP × processo em todos os 15 casos",
+          "resultado": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados. Detalhe em auditoria_vinculo_pncp no raiz do JSON."
+        }
+      ]
+    }
+  ],
+  "auditoria_vinculo_pncp": {
+    "criterio": "Título do arquivo PNCP deve conter o número do processo municipal (identificador exato); URL/seq do cruzamentos não basta.",
+    "falsos_vinculos_confirmados_coordenador": [
+      {
+        "anexo": "compras/2025/9/arquivos/1",
+        "processo_no_pdf": "008237/2025",
+        "data_pdf": "2025-05-30",
+        "art": "75 II",
+        "nao_e": "003187/2025"
+      },
+      {
+        "anexo": "compras/2025/18/arquivos/1",
+        "processo_no_pdf": "012885/2025",
+        "data_pdf": "2025-07-28",
+        "art": "75 II",
+        "nao_e": "027823/2024"
+      }
+    ],
+    "identificadores_exatos_dupla_brunettis": {
+      "003187/2025": {
+        "controle": "14578805000121-1-000004/2025",
+        "ano": 2025,
+        "seq": 4,
+        "titulo": "3187-2025",
+        "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2025/4",
+        "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/4/arquivos/1",
+        "excluir_como_prova": [
+          "https://pncp.gov.br/app/editais/14578805000121/2025/9",
+          "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1"
+        ]
+      },
+      "027823/2024": {
+        "controle": "14578805000121-1-000034/2024",
+        "ano": 2024,
+        "seq": 34,
+        "titulo": "27823-2024",
+        "url_pub": "https://pncp.gov.br/app/editais/14578805000121/2024/34",
+        "url_arq": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2024/34/arquivos/1",
+        "excluir_como_prova": [
+          "https://pncp.gov.br/app/editais/14578805000121/2025/18",
+          "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/18/arquivos/1"
+        ]
+      }
+    },
+    "atos_fms_com_mismatch_cruzamentos": [
+      {
+        "dispensa": "000017/2026",
+        "processo": "022504/2026",
+        "fornecedor_cruzamentos": "DROGARIA EXODOS LTDA",
+        "cruzamentos_pncp_arquivo_titulo": "DECIS?O ADMINISTRATIVA",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/22/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2026,
+          22
+        ],
+        "arquivo_por_identificador_exato": [],
+        "mismatch_arquivo_x_processo": true
+      },
+      {
+        "dispensa": "000011/2026",
+        "processo": "014071/2026",
+        "fornecedor_cruzamentos": "GLOBO PRODUTOS HOSPITALARES LTDA",
+        "cruzamentos_pncp_arquivo_titulo": "DECIS?O ADMINISTRATIVA - DEMANDA JUDICIAL (1)",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/13/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2026,
+          13
+        ],
+        "arquivo_por_identificador_exato": [],
+        "mismatch_arquivo_x_processo": true
+      },
+      {
+        "dispensa": "000002/2026",
+        "processo": "017572/2026",
+        "fornecedor_cruzamentos": "CONSELHO NACIONAL DE SECRETARIAS MUNICIPAIS DE SAUDE",
+        "cruzamentos_pncp_arquivo_titulo": "Decis?o dispensa",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/12/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2026,
+          12
+        ],
+        "arquivo_por_identificador_exato": [],
+        "mismatch_arquivo_x_processo": true
+      },
+      {
+        "dispensa": "000023/2025",
+        "processo": "023373/2025",
+        "fornecedor_cruzamentos": "BARRA COMERCIO DE EQUIPAMENTOS EIRELI",
+        "cruzamentos_pncp_arquivo_titulo": "decisao_processo_25897_2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/31/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          31
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            32,
+            "decisao_processo_023373_2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/32/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": true
+      },
+      {
+        "dispensa": "000024/2025",
+        "processo": "025897/2025",
+        "fornecedor_cruzamentos": "ADRIENE CAMATTA",
+        "cruzamentos_pncp_arquivo_titulo": "decisao_processo_023373_2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/32/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          32
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            31,
+            "decisao_processo_25897_2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/31/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": true
+      },
+      {
+        "dispensa": "000022/2025",
+        "processo": "022271/2025",
+        "fornecedor_cruzamentos": "BRUNETTIS FARMAS LTDA ME",
+        "cruzamentos_pncp_arquivo_titulo": "4993-2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/11/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          11
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            30,
+            "decisao_processo_022271_2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/30/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": true
+      },
+      {
+        "dispensa": "000005/2025",
+        "processo": "004993/2025",
+        "fornecedor_cruzamentos": "DIMEVA DISTRIBUIDORA E IMPORTADORA LTDA",
+        "cruzamentos_pncp_arquivo_titulo": "decisao_processo_022271_2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/30/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          30
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            11,
+            "4993-2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/11/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": true
+      },
+      {
+        "dispensa": "000006/2025",
+        "processo": "008237/2025",
+        "fornecedor_cruzamentos": "BRUNETTIS FARMAS LTDA ME",
+        "cruzamentos_pncp_arquivo_titulo": "3187-2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/4/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          4
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            9,
+            "8237-2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": true
+      },
+      {
+        "dispensa": "000001/2025",
+        "processo": "003187/2025",
+        "fornecedor_cruzamentos": "BRUNETTIS FARMAS LTDA ME",
+        "cruzamentos_pncp_arquivo_titulo": "8237-2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/9/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          9
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            4,
+            "3187-2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/4/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": true
+      },
+      {
+        "dispensa": "000024/2024",
+        "processo": "027823/2024",
+        "fornecedor_cruzamentos": "BRUNETTIS FARMA LTDA",
+        "cruzamentos_pncp_arquivo_titulo": "decisao_proc0128852025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/18/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          18
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2024,
+            34,
+            "27823-2024",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2024/34/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": true
+      }
+    ],
+    "atos_fms_ok_por_titulo": [
+      {
+        "dispensa": "000008/2026",
+        "processo": "010379/2026",
+        "fornecedor_cruzamentos": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+        "cruzamentos_pncp_arquivo_titulo": "decisao_proc_10379_2026",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/11/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2026,
+          11
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2026,
+            11,
+            "decisao_proc_10379_2026",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/11/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000007/2026",
+        "processo": "012372/2026",
+        "fornecedor_cruzamentos": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+        "cruzamentos_pncp_arquivo_titulo": "decisao_proc_12372_2026",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/10/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2026,
+          10
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2026,
+            10,
+            "decisao_proc_12372_2026",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/10/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000006/2026",
+        "processo": "003014/2026",
+        "fornecedor_cruzamentos": "FENIXMED COMERCIAL LTDA",
+        "cruzamentos_pncp_arquivo_titulo": "3014-2026",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/7/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2026,
+          7
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2026,
+            7,
+            "3014-2026",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/7/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000003/2026",
+        "processo": "003623/2026",
+        "fornecedor_cruzamentos": "FENIXMED COMERCIAL LTDA",
+        "cruzamentos_pncp_arquivo_titulo": "3623-2026",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/4/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2026,
+          4
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2026,
+            4,
+            "3623-2026",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/4/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000002/2026",
+        "processo": "000765/2026",
+        "fornecedor_cruzamentos": "DROGARIA EXODOS LTDA",
+        "cruzamentos_pncp_arquivo_titulo": "765-2026",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/1/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2026,
+          1
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2026,
+            1,
+            "765-2026",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2026/1/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000006/2025",
+        "processo": "009193/2025",
+        "fornecedor_cruzamentos": "NILDO DE SOUSA SANTOS",
+        "cruzamentos_pncp_arquivo_titulo": "decisao_processo_009193_2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/33/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          33
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            33,
+            "decisao_processo_009193_2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/33/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000005/2025",
+        "processo": "022254/2025",
+        "fornecedor_cruzamentos": "INSTITUTO NEGOCIOS PUBLICOS DO BRASIL - ESTUDOS E PESQUISAS NA ADMINISTRACAO PUBLICA - INP - LTDA",
+        "cruzamentos_pncp_arquivo_titulo": "decisao_processo_022254_2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/26/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          26
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            26,
+            "decisao_processo_022254_2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/26/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000019/2025",
+        "processo": "020625/2025",
+        "fornecedor_cruzamentos": "CLINICA DE VACINAS E PEDIATRIA DE COLATINA LTDA",
+        "cruzamentos_pncp_arquivo_titulo": "decisao_processo_020625_2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/27/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          27
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            27,
+            "decisao_processo_020625_2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/27/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000014/2025",
+        "processo": "013986/2025",
+        "fornecedor_cruzamentos": "MED CENTER COMERCIAL LTDA",
+        "cruzamentos_pncp_arquivo_titulo": "13986-2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/21/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          21
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            21,
+            "13986-2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/21/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000010/2025",
+        "processo": "009495/2025",
+        "fornecedor_cruzamentos": "CLINICA DE VACINAS E PEDIATRIA DE COLATINA LTDA",
+        "cruzamentos_pncp_arquivo_titulo": "9495_2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/19/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          19
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            19,
+            "9495_2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/19/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000011/2025",
+        "processo": "012885/2025",
+        "fornecedor_cruzamentos": null,
+        "cruzamentos_pncp_arquivo_titulo": null,
+        "cruzamentos_pncp_url": null,
+        "cruzamentos_ano_seq": null,
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            18,
+            "decisao_proc0128852025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/18/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000003/2025",
+        "processo": "010719/2025",
+        "fornecedor_cruzamentos": "CONSELHO NACIONAL DE SECRETARIAS MUNICIPAIS DE SAUDE",
+        "cruzamentos_pncp_arquivo_titulo": "10719-2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/12/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          12
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            12,
+            "10719-2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/12/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000007/2025",
+        "processo": "004851/2025",
+        "fornecedor_cruzamentos": "CONSORCIO PUBLICO DA REGIAO NOROESTE - CIM NOROESTE",
+        "cruzamentos_pncp_arquivo_titulo": "4851-2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/6/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          6
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            6,
+            "4851-2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/6/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000001/2025",
+        "processo": "006520/2025",
+        "fornecedor_cruzamentos": "BRENO TARDIN SANTANA 14714405756",
+        "cruzamentos_pncp_arquivo_titulo": "6520-2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/2/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          2
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            2,
+            "6520-2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/2/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      },
+      {
+        "dispensa": "000003/2025",
+        "processo": "002805/2025",
+        "fornecedor_cruzamentos": "NEURAD CLINICA MEDICA LTDA",
+        "cruzamentos_pncp_arquivo_titulo": "2805-2025",
+        "cruzamentos_pncp_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/1/arquivos/1",
+        "cruzamentos_ano_seq": [
+          2025,
+          1
+        ],
+        "arquivo_por_identificador_exato": [
+          [
+            2025,
+            1,
+            "2805-2025",
+            "https://pncp.gov.br/pncp-api/v1/orgaos/14578805000121/compras/2025/1/arquivos/1"
+          ]
+        ],
+        "mismatch_arquivo_x_processo": false
+      }
+    ],
+    "resumo": "10 mismatches / 25 atos FMS ligados aos números dos 15 achados"
+  }
+}

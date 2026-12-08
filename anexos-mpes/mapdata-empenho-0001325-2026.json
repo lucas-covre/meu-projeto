@@ -1,0 +1,72 @@
+{
+  "descricao": "Extrato de trabalho do projeto. Seleção de registros, com URLs de origem. Valores em centavos.",
+  "identificadores": {
+    "empenho": "0001325/2026",
+    "ano": 2026,
+    "cnpj_fornecedor": "66582784000111",
+    "fornecedor": "MAPDATA-TECNOLOGIA,INFORMATICA E COMERCIO LTDA",
+    "fonte_recurso": "189902000001 -  ACORDO SAMARCO - SAUDE",
+    "elemento_despesa": "44904000000 - SERVICOS DE TECNOLOGIA DA INFORMACAO E COMUNICACAO - PJ"
+  },
+  "PortalTP": {
+    "eventos_empenho": [
+      {
+        "data": "2026-03-31",
+        "especie": "Original",
+        "tipo_empenho": "Ordinario",
+        "valor_centavos": 1347200,
+        "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_empenhos?ano=2026&mes=03"
+      }
+    ],
+    "eventos_liquidacao": [
+      {
+        "data": "2026-08-11",
+        "numero_liquidacao": "0004112/2026",
+        "especie": "Original",
+        "tipo": "Orcamentaria",
+        "valor_centavos": 1347200,
+        "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_liquidacoes?ano=2026&mes=08"
+      }
+    ],
+    "eventos_pagamento": [
+      {
+        "data": "2026-08-13",
+        "numero_pagamento": "0006182/2026",
+        "numero_liquidacao": "0004112/2026",
+        "especie": "Original",
+        "tipo": "Orcamentario",
+        "valor_centavos": 1282534,
+        "url": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_pagamentos?ano=2026&mes=08"
+      }
+    ]
+  },
+  "Cidades_TCE_ES": [
+    {
+      "competencia": "2026-08",
+      "tipo_valor_pago": "despesa_orcamentaria",
+      "valor_centavos": 1347200,
+      "acao_orcamentaria": "2.094 - MANUTENÇÃO DAS AÇÕES ADMINISTRATIVAS DA SEMUS",
+      "fonte_tcees": "899/0200 - RECURSOS ACORDO SAMARCO",
+      "url": "https://dados.es.gov.br/dataset/5f8003e5-77b3-4f54-ab79-2f3678ad525e/resource/5a263348-c37d-428b-afee-e686f4780ad3/download/municipios-despesas-empenhos-2-2026.zip",
+      "linha_csv": 251573
+    }
+  ],
+  "conciliacao_confirmada": {
+    "bruto_centavos": 1347200,
+    "liquido_centavos": 1282534,
+    "retencao_irrf_centavos": 64666,
+    "liquidacao": "0004112/2026",
+    "ordem_recolhimento": "0006194/2026",
+    "data_recolhimento": "2026-08-14",
+    "fonte": "https://colatina-es.portaltp.com.br/api/transparencia.asmx/json_transf_extraorcamentarias?ano=2026&mes=08"
+  },
+  "identificacao_nota": {
+    "nota_fiscal": "58947",
+    "processo": "8495/2026",
+    "objeto": "02 licenças Autodesk AutoCAD para a Coordenadoria de Compras da SEMUS",
+    "licitacao": "Pregão Eletrônico 000054/2024 / Processo 013041/2024 / ARP 000156/2024",
+    "url_ordem_cronologica_pdf": "https://s3.amazonaws.com/el.com.br/portal/uploads/1847/documentos/76/0ef0232afc1847feaf1cf989de173706.pdf",
+    "pagina": 6,
+    "observacao": "Identificação no PDF da Ordem Cronológica. Inteiro teor da NF, ateste e tombamento de 2026 não publicados."
+  }
+}
